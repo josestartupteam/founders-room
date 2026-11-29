@@ -106,13 +106,18 @@ main{max-width:1000px;margin:0 auto;padding:30px 32px 60px;display:flex;flex-dir
   main{padding:8px 16px calc(110px + env(safe-area-inset-bottom));gap:18px}
   .view-head h1{font-size:1.45rem}
   .view-head .actions .btn.primary{display:none}
-  .bottom-nav{display:grid;grid-template-columns:repeat(7,1fr);position:fixed;bottom:0;inset-inline:0;z-index:7;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 -1px 0 var(--line)}
-  .bottom-nav a{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;text-decoration:none;color:var(--muted);font-size:.68rem;font-weight:600;border-radius:12px}
-  .bottom-nav a .ic{width:22px;height:22px}
-  .bottom-nav a[aria-current="page"]{color:var(--accent)}
-  .bottom-nav a[aria-current="page"] .ic{stroke-width:2.2}
+  .subtabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -4px}
+  .subtabs a{flex:none;padding:6px 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.9rem}
+  .subtabs a[aria-current="page"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+  .lesson-row .pstats{display:none}
+  .bottom-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;inset-inline:0;z-index:7;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 -1px 0 var(--line)}
+  .bottom-nav button{border:0;background:transparent;font:inherit;cursor:pointer}
+  .bottom-nav a,.bottom-nav button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;text-decoration:none;color:var(--muted);font-size:.68rem;font-weight:600;border-radius:12px}
+  .bottom-nav .ic{width:22px;height:22px}
+  .bottom-nav [aria-current="page"]{color:var(--accent)}
+  .bottom-nav [aria-current="page"] .ic{stroke-width:2.2}
   .bottom-nav .dot{position:absolute;top:4px;inset-inline-end:calc(50% - 16px);width:7px;height:7px;border-radius:50%;background:var(--warn)}
-  .fab{display:grid;place-items:center;position:fixed;z-index:8;inset-inline-end:18px;bottom:calc(78px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:18px;border:0;cursor:pointer;background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 40%,transparent)}
+  .fab:not([hidden]){display:grid;place-items:center;position:fixed;z-index:8;inset-inline-end:18px;bottom:calc(78px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:18px;border:0;cursor:pointer;background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 40%,transparent)}
   .fab .ic{width:26px;height:26px;stroke-width:2.2}
   #modal{align-items:flex-end;padding:0}
   .sheet{border-radius:22px 22px 0 0;width:100%;max-height:92vh;overflow-y:auto;padding-bottom:calc(22px + env(safe-area-inset-bottom))}
@@ -202,6 +207,55 @@ dl.fields dd{margin:0;white-space:pre-wrap}
 .timeline .card{position:relative}
 .timeline .card::before{content:"";position:absolute;inset-inline-start:-26px;top:24px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
 .timeline .card.learning::before{background:var(--warn)}
+
+/* learning */
+.side-nav .nav-h{font-size:.72rem;font-weight:700;color:var(--muted);padding:14px 12px 4px;letter-spacing:.02em}
+.side-nav .nav-h:first-child{padding-top:0}
+@media (min-width:861px){.subtabs{display:none}}
+.journey{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;position:relative}
+.journey::before{content:"";position:absolute;inset-inline-start:17px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.station{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;position:relative}
+.station .node{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-family:var(--display);background:var(--surface);box-shadow:0 0 0 4px var(--bg),var(--shadow);color:var(--muted);z-index:1}
+.station.past .node{background:var(--accent-soft);color:var(--accent)}
+.station.now .node{background:var(--accent);color:var(--accent-ink)}
+.station.now .card{box-shadow:0 0 0 2px var(--accent),var(--shadow)}
+.station.future .card{opacity:.92}
+.pstats{display:flex;gap:4px;flex:none}
+.pstat{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:700;background:var(--bg-2);color:var(--muted)}
+.pstat.read{background:var(--sky-soft);color:var(--ink)}
+.pstat.applied{background:var(--accent);color:var(--accent-ink)}
+.pstats-row{display:flex;flex-wrap:wrap;gap:12px}
+.lesson-row{flex-direction:row;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.lesson-row:hover{box-shadow:var(--shadow-lift)}
+.lnum{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-family:var(--display);font-weight:700}
+.prog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.prog-card{gap:8px;padding:14px}
+@media (max-width:560px){.prog-card .small{font-size:.75rem}.prog-card{padding:12px}}
+.avatar-sm{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:700}
+.lesson{display:flex;flex-direction:column;gap:16px;max-width:760px}
+.lesson>h1{font-size:1.9rem}
+.lesson .step{position:relative;padding-top:22px}
+.step-n{position:absolute;top:-12px;inset-inline-start:18px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.lesson-body{font-size:1.02rem;line-height:1.75}
+.lesson-body h4{font-size:1.08rem;margin-top:10px}
+.source{text-decoration:none;color:inherit;background:var(--bg);box-shadow:none;padding:14px 16px;gap:6px}
+.source:hover{background:var(--bg-2)}
+.source.main{background:var(--accent-soft)}
+.peer{background:var(--bg);border-radius:10px;padding:8px 12px;font-size:.92rem}
+.done-bar{flex-direction:row;flex-wrap:wrap;gap:10px;justify-content:center;background:linear-gradient(135deg,var(--accent-soft),var(--sky-soft));box-shadow:none}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.gterm{gap:6px;padding:16px}
+.gterm[hidden]{display:none}
+.gt{color:var(--ink);font-size:1.02rem}
+.note{font-size:.92rem;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.note-form{display:flex;gap:8px;flex-direction:row}
+.note-form input{flex:1;border:1.5px solid transparent;border-radius:999px;padding:7px 14px;background:var(--bg)}
+.note-form input:focus{outline:none;border-color:var(--accent);background:var(--surface)}
+.lesson-next{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:var(--accent-soft);border-radius:12px;padding:12px 14px}
+.more-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.more-grid a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 6px;border-radius:16px;background:var(--bg);text-decoration:none;color:var(--ink);font-weight:600;font-size:.85rem;text-align:center}
+.more-grid .ic{width:24px;height:24px;color:var(--accent)}
 
 /* ai output */
 .ai-out{background:var(--bg);border-radius:12px;padding:14px 16px;max-height:55vh;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
@@ -304,7 +358,7 @@ const RESEARCH_KINDS = { competitor: "מתחרה", review: "ביקורות ות�
 const TALK_KINDS = { customer: "לקוח פוטנציאלי", advisor: "יועץ / מנטור", investor: "משקיע", weekly: "פגישה שבועית" };
 const TASK_STATUS = { todo: "לביצוע", doing: "בעבודה", done: "בוצע" };
 const LOG_KINDS = { decision: "החלטה", learning: "למידה" };
-const COLS = ["problems", "scores", "research", "talks", "tasks", "log"];
+const COLS = ["problems", "scores", "research", "talks", "tasks", "log", "progress", "libnotes", "library", "meta"];
 const TARGET = 40;
 
 const VIEWS = {
@@ -314,11 +368,16 @@ const VIEWS = {
   research: { label: "מחקר", short: "מחקר" },
   talks: { label: "שיחות ופגישות", short: "שיחות" },
   tasks: { label: "משימות", short: "משימות" },
-  log: { label: "יומן החלטות", short: "יומן" }
+  log: { label: "יומן החלטות", short: "יומן" },
+  map: { label: "מפת הדרך", short: "מפה", group: "learn" },
+  lessons: { label: "שיעורים", short: "למידה", group: "learn" },
+  glossary: { label: "מילון מושגים", short: "מילון", group: "learn" },
+  library: { label: "ספרייה", short: "ספרייה", group: "learn" }
 };
 const ICONS = {"home": "<path d=\"M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z\"/>", "problems": "<path d=\"M22 12h-6l-2 3h-4l-2-3H2\"/><path d=\"M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"/>", "ideas": "<path d=\"m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z\"/>", "research": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/>", "talks": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>", "tasks": "<path d=\"m9 11 3 3L22 4\"/><path d=\"M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11\"/>", "log": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/>", "out": "<path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/><path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/>", "user": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21a8 8 0 0 1 16 0\"/>", "plus": "<path d=\"M12 5v14M5 12h14\"/>"};
+Object.assign(ICONS, {"map": "<path d=\"M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z\"/><path d=\"M9 4v14M15 6v14\"/>", "lessons": "<path d=\"M2 7l10-4 10 4-10 4z\"/><path d=\"M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9\"/>", "glossary": "<path d=\"M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z\"/><path d=\"M8 9h8M8 13h5\"/>", "library": "<path d=\"M4 3h4v18H4zM10 3h4v18h-4z\"/><path d=\"m16 4 3.8-1 3 17-3.8 1z\"/>", "more": "<circle cx=\"5\" cy=\"12\" r=\"1.3\"/><circle cx=\"12\" cy=\"12\" r=\"1.3\"/><circle cx=\"19\" cy=\"12\" r=\"1.3\"/>"});
 function icon(name) { return `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ""}</svg>`; }
-const FAB_ACTION = { home: ["problems"], problems: ["problems"], ideas: ["problems"], research: ["research"], talks: ["talks", "weekly"], tasks: ["tasks"], log: ["log"] };
+const FAB_ACTION = { home: ["problems"], problems: ["problems"], ideas: ["problems"], research: ["research"], talks: ["talks", "weekly"], tasks: ["tasks"], log: ["log"], library: ["library"] };
 
 const state = {
   me: null,
@@ -503,7 +562,14 @@ const logFields = () => [
   { id: "why", label: "למה", type: "textarea", hint: "בעוד חצי שנה תרצו לזכור למה, לא רק מה" },
   { id: "problemId", label: "קשור לבעיה", type: "select", options: problemOptions(false), optional: true }
 ];
-const FIELDS = { problems: problemFields, research: researchFields, tasks: taskFields, log: logFields };
+const libraryFields = () => [
+  { id: "title", label: "שם המקור", req: true, ph: "למשל: הרצאה של YC על תמחור" },
+  { id: "url", label: "קישור", type: "url", ph: "https://" },
+  { id: "type", label: "סוג", ph: "מאמר / וידאו / ספר / פודקאסט" },
+  { id: "minutes", label: "זמן משוער בדקות" },
+  { id: "why", label: "למה כדאי", type: "textarea", ph: "מה למדתי או למה זה חשוב לנו" }
+];
+const FIELDS = { library: libraryFields, problems: problemFields, research: researchFields, tasks: taskFields, log: logFields };
 
 function addOrEdit(col, id, preset) {
   const existing = id ? state.data[col].find(x => x.id === id) : null;
@@ -514,7 +580,7 @@ function addOrEdit(col, id, preset) {
     title = kind === "weekly" ? (existing ? "עריכת פגישה שבועית" : "סיכום פגישה שבועית") : (existing ? "עריכת שיחה" : "סיכום שיחה");
   } else {
     fields = FIELDS[col]();
-    title = { problems: "בעיה", research: "פריט מחקר", tasks: "משימה", log: "רשומה ביומן" }[col];
+    title = { problems: "בעיה", research: "פריט מחקר", tasks: "משימה", log: "רשומה ביומן", library: "מקור לספרייה" }[col];
     title = (existing ? "עריכת " : "הוספת ") + title;
   }
   if (col === "research" && !Object.keys(problemOptions(true)).length) {
@@ -564,6 +630,14 @@ function openScore(pid) {
   });
 }
 
+function openMore() {
+  const m = document.getElementById("modal");
+  const items = ["ideas", "research", "talks", "log", "map", "glossary", "library"];
+  m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="sheet-head"><h2 id="m-title">עוד</h2><button class="icon" type="button" data-close aria-label="סגירה">✕</button></div>
+    <div class="more-grid">${items.map(k => `<a href="#${k}" data-closelink>${icon(k)}<span>${VIEWS[k].label}</span></a>`).join("")}</div></div>`;
+  m.hidden = false;
+}
 function pickMe() {
   const m = document.getElementById("modal");
   m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
@@ -726,6 +800,7 @@ function viewHome() {
     </section>
   </div>
   <div class="grid">
+    ${homeLearnCard()}
     <section class="card"><h2>המשימות שלי</h2>${myTasks.length ? `<div class="list">${myTasks.slice(0, 6).map(t => `<div class="meta"><span class="chip ${t.status === "doing" ? "accent" : ""}">${TASK_STATUS[t.status] || ""}</span><span style="color:var(--ink)">${esc(t.title)}</span>${t.due ? `<span class="num">${fmtDate(t.due)}</span>` : ""}</div>`).join("")}</div>` : `<p class="muted">אין משימות פתוחות.</p>`}<div><a href="#tasks" class="btn small">לכל המשימות</a></div></section>
     <section class="card"><h2>הבעיות המובילות</h2>${ranked.length ? `<ol class="list" style="margin:0;padding-inline-start:20px">${ranked.map(p => `<li><b>${esc(p.title)}</b> <span class="muted num">${rankOf(p).toFixed(1)}</span></li>`).join("")}</ol>` : `<p class="muted">עוד לא דירגתם בעיות.</p>`}<div><a href="#ideas" class="btn small">לדירוג</a></div></section>
   </div>`;
@@ -858,7 +933,485 @@ function viewLog() {
     : `<div class="empty"><p>היומן ריק. החלטה ראשונה טובה: מתי נפגשים כל שבוע.</p></div>`}`;
 }
 
-const RENDER = { home: viewHome, problems: viewProblems, ideas: viewIdeas, research: viewResearch, talks: viewTalks, tasks: viewTasks, log: viewLog };
+/* ---------- LEARNING CONTENT (generated into index.html) ---------- */
+const G = q => "https://www.google.com/search?q=" + encodeURIComponent(q);
+const YT = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
+
+const STAGES = [
+  { id: 0, title: "יסודות", sub: "מה זה סטרטאפ ואיך הוא עובד", lesson: "l0" },
+  { id: 1, title: "צוות מייסדים", sub: "תפקידים, אמון והסכם מייסדים", lesson: "l1" },
+  { id: 2, title: "רעיון ובעיה", sub: "למצוא בעיה ששווה לפתור", lesson: "l2" },
+  { id: 3, title: "אימות מול לקוחות", sub: "לבדוק שהבעיה אמיתית", lesson: "l3" },
+  { id: 4, title: "פתרון ו-MVP", sub: "לבנות את הדבר הקטן ביותר שמלמד", lesson: "l4" },
+  { id: 5, title: "מודל עסקי ושוק", sub: "מי משלם, כמה, ולמה זה יכול לגדול", lesson: "l5" },
+  { id: 6, title: "הקמה ובירוקרטיה", sub: "חברה, מס, בנק וקניין רוחני", lesson: "l6" },
+  { id: 7, title: "לקוחות ו-PMF", sub: "לקוחות ראשונים, מדדים והתאמה לשוק", lesson: "l7" },
+  { id: 8, title: "גיוס הון", sub: "מענקים, משקיעים ומסמכים", lesson: "l8" }
+];
+
+const LESSONS = [
+{
+  id: "l0", stage: 0, week: 1, minutes: 75,
+  title: "מה זה סטרטאפ, ובמה הוא שונה מעסק רגיל",
+  goal: "להבין את ההגדרה, את מחזור החיים של סטרטאפ ואת הסיכון שאתם לוקחים",
+  body: `## ההגדרה שכדאי לזכור
+סטרטאפ הוא **חברה שנבנתה כדי לגדול מהר**. לא כל עסק חדש הוא סטרטאפ: מספרה חדשה היא עסק, אפליקציה שמנסה להגיע למיליון משתמשים היא סטרטאפ. Paul Graham, מייסד YC, מגדיר: "סטרטאפ = צמיחה". כל שאר ההחלטות (גיוס, גיוס עובדים, מוצר) נגזרות מהרצון לצמוח מהר.
+
+## למה זה חשוב לכם
+- **עסק רגיל** מרוויח מהיום הראשון, גדל לאט, ובדרך כלל לא צריך משקיעים.
+- **סטרטאפ** מפסיד כסף בהתחלה כדי לגדול מהר, ולכן לרוב צריך משקיעים. המשקיעים מצפים שרוב הסטרטאפים ייכשלו ומעטים יחזירו להם פי 10–100.
+- המשמעות: סטרטאפ מתאים רק לבעיה ש**הרבה** אנשים או חברות חווים, ושאפשר לפתור בצורה שמתרחבת (בדרך כלל עם טכנולוגיה).
+
+## מחזור החיים, בקצרה
+- **רעיון ← אימות:** מוצאים בעיה ומוכיחים שהיא אמיתית.
+- **MVP ← לקוחות ראשונים:** בונים גרסה מינימלית ומוצאים מי שמוכן להשתמש ולשלם.
+- **Product-Market Fit:** הרגע שבו השוק "מושך" את המוצר מכם. לקוחות חוזרים, ממליצים, משלמים.
+- **צמיחה:** רק אחרי PMF שופכים כסף על שיווק וגיוס עובדים.
+- **גיוס כסף** קורה לאורך הדרך: Pre-Seed, Seed, Series A ואילך.
+
+## הטעות הנפוצה ביותר
+להתחיל מפתרון ("בואו נבנה אפליקציה ל...") במקום מבעיה. רוב הסטרטאפים לא מתים כי לא הצליחו לבנות, אלא כי בנו משהו שאף אחד לא צריך.`,
+  source: { title: "Paul Graham — Startup = Growth", url: "https://paulgraham.com/growth.html", minutes: 30, type: "מאמר" },
+  extra: [{ title: "Sam Altman — How to Start a Startup, הרצאה 1 (Stanford)", url: "https://startupclass.samaltman.com/", minutes: 50, type: "הרצאה" }],
+  task: "כל אחד כותב פסקה: למה אני רוצה להקים סטרטאפ ולא עסק רגיל? מה אני מוכן להקריב בשנה הקרובה? בפגישה השבועית משווים. בנוסף: 5 בעיות חדשות לתיבה.",
+  questions: ["מה ההבדל המהותי בין סטרטאפ לעסק קטן?", "למה משקיעים מוכנים שרוב ההשקעות שלהם ייכשלו?", "מה זה Product-Market Fit, במילים שלך?"]
+},
+{
+  id: "l1", stage: 1, week: 1, minutes: 80,
+  title: "צוות מייסדים, תפקידים והסכם מייסדים",
+  goal: "להבין למה צוות הוא הסיבה מספר אחת לכישלון מוקדם, ומה צריך לסגור ביניכם",
+  body: `## למה זה קריטי
+מחקרים ושיחות עם משקיעים מראים שוב ושוב: אחת הסיבות הנפוצות להתפרקות סטרטאפ בשנה הראשונה היא **סכסוך בין מייסדים**, לא המוצר. אתם שלושה חברים, וזה יתרון (אמון) וגם סיכון (קשה לדבר על דברים לא נעימים).
+
+## חלוקת תפקידים
+בשלב הזה אין "מנכ"ל" אמיתי, אבל חשוב שלכל אחד יהיה **תחום אחריות ברור**:
+- **מוצר וטכנולוגיה** (CTO): מי מחליט מה נבנה ואיך.
+- **לקוחות ועסקים** (CEO/מכירות): מי מדבר עם לקוחות, משקיעים ושותפים.
+- **תפעול** (COO): כספים, בירוקרטיה, ניהול המשימות.
+כשיש שלושה מייסדים, חשוב להחליט **איך מכריעים במחלוקת**: רוב? תחום אחריות? מנכ"ל מכריע?
+
+## הסכם מייסדים: מה הוא סוגר
+- **חלוקת מניות:** חלוקה שווה היא פשוטה, אבל לא תמיד הוגנת אם ההשקעה שונה.
+- **וסטינג (Vesting):** המניות "מבשילות" לאורך זמן, בדרך כלל 4 שנים עם **Cliff** של שנה. מי שעוזב אחרי חצי שנה לא לוקח איתו שליש מהחברה.
+- **מחויבות זמן**, קניין רוחני (הקוד והרעיון שייכים לחברה), סודיות, ומה קורה כשמישהו עוזב.
+
+## מה חשוב לדעת בישראל
+החוק לא מחייב הסכם מייסדים, אבל משקיעים יבקשו אותו. אם אין הסכם, הם עלולים לדרוש להתחיל את ספירת הוסטינג מיום ההשקעה. ההמלצה: השיחות עכשיו, ההסכם המשפטי עם עורך דין כשיש רעיון שנבדק.`,
+  source: { title: "YC Startup School למייסדים לעתיד — מודול Co-Founders", url: "https://www.startupschool.org/future-founders", minutes: 45, type: "קורס" },
+  extra: [{ title: "Startup for Startup — על החשיבות של הסכם מייסדים", url: "https://startupforstartup.com/blog/%D7%A2%D7%9C-%D7%94%D7%97%D7%A9%D7%99%D7%91%D7%95%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A1%D7%9B%D7%9D-%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99%D7%9D", minutes: 10, type: "מאמר בעברית" }],
+  task: "שיחת מייסדים של שעה: כל אחד עונה לבד ואז משווים — כמה שעות בשבוע אני משקיע בחצי השנה הקרובה? מה התפקיד שאני רוצה? איך נכריע במחלוקת? מה יקרה אם אחד מאיתנו עוזב? תעדו את ההחלטות ביומן.",
+  questions: ["מה זה וסטינג ו-Cliff, ולמה הם מגינים על כולם?", "איך תכריעו במחלוקת בין שלושתכם?", "מה הסיכון בחלוקה שווה כשההשקעה לא שווה?"]
+},
+{
+  id: "l2", stage: 2, week: 1, minutes: 75,
+  title: "איך מוצאים רעיון",
+  goal: "לדעת מאיפה מגיעים רעיונות טובים ואיך מזהים רעיון חלש",
+  body: `## העיקרון
+רעיונות טובים לא מגיעים מסיעור מוחות של "מה נבנה". הם מגיעים מ**בעיות שאתם רואים מקרוב**. Paul Graham קורא לזה "לחיות בעתיד ולבנות את מה שחסר".
+
+## שלושה סימנים לרעיון טוב
+- **מישהו מרגיש את הבעיה חזק**, לא רק "היה נחמד אם".
+- **יש לכם יתרון לא הוגן:** ידע, גישה ללקוחות, או ניסיון שאחרים אין להם.
+- **"למה עכשיו?":** משהו השתנה (טכנולוגיה, רגולציה, הרגלים) שפותח חלון שלא היה קודם.
+
+## סימני אזהרה
+- **פתרון שמחפש בעיה:** "בואו נעשה משהו עם AI".
+- **בעיה שרק אתם חווים**, ולא בדקתם אם עוד אנשים חווים אותה.
+- **"Tarpit ideas":** רעיונות שנראים קלים ומושכים, ולכן אלפים כבר ניסו ונכשלו (רשת חברתית לחברים, אפליקציה לתכנון ערבים).
+
+## איך זה מתחבר למה שכבר עשיתם
+תיבת הבעיות באפליקציה והפורמט "מי מתקשה במה, מתי, ואיך מתמודד היום" הם בדיוק הכלי. המשפך: איסוף ← קיבוץ ← דירוג ← מחקר ← 3 מובילות.`,
+  source: { title: "Paul Graham — How to Get Startup Ideas", url: "https://paulgraham.com/startupideas.html", minutes: 45, type: "מאמר" },
+  extra: [{ title: "YC — How to Get and Evaluate Startup Ideas (Jared Friedman)", url: YT("YC How to Get and Evaluate Startup Ideas Jared Friedman"), minutes: 35, type: "וידאו" }],
+  task: "כל אחד מוסיף 5 בעיות לתיבה, לפחות 2 מהן מהתחום שבו יש לו יתרון לא הוגן. בפגישה: כל אחד מציג בעיה אחת ב-2 דקות.",
+  questions: ["מה זה Tarpit idea, ואיך מזהים אחד?", "מה היתרון הלא הוגן של כל אחד משלושתנו?", "תן דוגמה ל'למה עכשיו' שרלוונטי לתחום שמעניין אותך."]
+},
+{
+  id: "l3", stage: 3, week: 2, minutes: 90,
+  title: "אימות מול לקוחות (The Mom Test)",
+  goal: "ללמוד לנהל שיחה עם לקוח שמגלה את האמת ולא מחמאות",
+  body: `## הבעיה עם "מה דעתך על הרעיון שלי?"
+אנשים נחמדים. אם תשאלו אם הרעיון טוב, הם יגידו שכן. זה לא שקר, זה נימוס, אבל זה הורס לכם את המידע. Rob Fitzpatrick קרא לזה **The Mom Test**: שאלה טובה היא כזו שאפילו אמא שלך לא יכולה לשקר לך בתשובה עליה.
+
+## שלושה כללים
+- **לדבר על החיים שלהם, לא על הרעיון שלכם.**
+- **לשאול על העבר, לא על העתיד.** "מתי בפעם האחרונה זה קרה לך?" במקום "היית משתמש ב...?"
+- **להקשיב יותר מלדבר.** אם דיברתם יותר מ-20% מהזמן, משהו לא בסדר.
+
+## שאלות טובות
+- "ספר לי על הפעם האחרונה שזה קרה."
+- "מה עשית כדי לפתור את זה?"
+- "כמה זה עולה לך היום, בזמן או בכסף?"
+- "חיפשת פתרון? מה לא עבד?"
+- "עם מי עוד כדאי שאדבר?"
+
+## מה נחשב הוכחה
+מחמאה זה לא הוכחה. **התחייבות** זו הוכחה: זמן (פגישה נוספת, ניסוי), מוניטין (היכרות עם הבוס), או כסף (מקדמה, מכתב כוונות).
+
+## כמה שיחות?
+כלל אצבע: 10–15 שיחות לכל בעיה מובילה. אחרי 5 שיחות כבר רואים דפוסים.`,
+  source: { title: "The Mom Test — Rob Fitzpatrick (ספר, פרקים 1–3)", url: "https://www.momtestbook.com/", minutes: 90, type: "ספר" },
+  extra: [{ title: "YC — How to Talk to Users (Eric Migicovsky)", url: YT("YC How to Talk to Users Eric Migicovsky"), minutes: 20, type: "וידאו" }],
+  task: "כל אחד מנהל שיחת ניסיון אחת (גם עם חבר שחווה אחת הבעיות מהתיבה) לפי הכללים, ומתעד אותה במסך השיחות. בפגישה: מה הייתה השאלה הכי טובה ששאלתם, ומה הטעות.",
+  questions: ["למה השאלה 'היית משתמש בזה?' כמעט חסרת ערך?", "מה ההבדל בין מחמאה להתחייבות? תן דוגמה לכל אחד.", "נסח 3 שאלות על העבר לבעיה המובילה אצלנו."]
+},
+{
+  id: "l4", stage: 4, week: 2, minutes: 70,
+  title: "פתרון ו-MVP",
+  goal: "להבין מה זה MVP, למה הוא צריך להיות קטן ממה שנדמה, ואיך בונים אותו",
+  body: `## מה זה MVP
+**Minimum Viable Product**: הגרסה הקטנה ביותר של המוצר שמאפשרת **ללמוד** משהו אמיתי מלקוחות. המטרה היא לא מוצר יפה. המטרה היא תשובה לשאלה "האם מישהו באמת ישתמש בזה?"
+
+## לולאת הלמידה
+**Build ← Measure ← Learn** (מתוך The Lean Startup של Eric Ries): בונים משהו קטן, מודדים מה אנשים עושים בפועל, לומדים, ומשנים. ככל שהלולאה מהירה יותר, אתם לומדים מהר יותר מהמתחרים.
+
+## סוגי MVP, מהזול ליקר
+- **דף נחיתה** שמסביר את המוצר ובודק כמה נרשמים.
+- **Concierge MVP:** עושים את השירות **ידנית** ללקוחות הראשונים, בלי קוד.
+- **Wizard of Oz:** נראה כמו מוצר אוטומטי, אבל מאחורי הקלעים אתם עושים הכל ביד.
+- **No-code / אב טיפוס** בכלים כמו Figma, Bubble, Glide או Google Forms.
+- **קוד אמיתי:** רק כשכבר ברור מה בדיוק בונים.
+
+## הכלל של Michael Seibel (YC)
+אם אתם לא מתביישים בגרסה הראשונה, השקתם מאוחר מדי. MVP צריך לקחת **שבועות**, לא חודשים.
+
+## למה זה רלוונטי אליכם עכשיו
+האפליקציה הזו היא בעצמה MVP: קטנה, ידנית בחלקה, ומשתפרת לפי השימוש שלכם.`,
+  source: { title: "YC — How to Plan an MVP (Michael Seibel)", url: YT("YC How to Plan an MVP Michael Seibel"), minutes: 30, type: "וידאו" },
+  extra: [{ title: "The Lean Startup — Eric Ries (פרקים 1–6)", url: G("The Lean Startup Eric Ries book"), minutes: 180, type: "ספר" }],
+  task: "לבעיה המובילה שלכם: כל אחד מציע 2 רעיונות ל-MVP שאפשר לבנות בפחות משבועיים, כולל אחד בלי קוד בכלל. אל תבנו עדיין, רק תכננו.",
+  questions: ["מה המטרה של MVP, במשפט אחד?", "מה ההבדל בין Concierge ל-Wizard of Oz?", "למה כדאי להתבייש בגרסה הראשונה?"]
+},
+{
+  id: "l5", stage: 5, week: 2, minutes: 80,
+  title: "מודל עסקי, שוק ותמחור",
+  goal: "לדעת להעריך גודל שוק, לבנות מודל עסקי בעמוד אחד, ולהבין כלכלת יחידה",
+  body: `## גודל שוק: TAM, SAM, SOM
+- **TAM** (Total Addressable Market): כל השוק בעולם, אם כולם היו קונים.
+- **SAM** (Serviceable): החלק שאתם באמת יכולים לשרת (אזור, שפה, סוג לקוח).
+- **SOM** (Obtainable): מה שריאלי לתפוס בשנים הקרובות.
+משקיעים מעדיפים חישוב **מלמטה למעלה**: "יש 8,000 בניינים עם ועד בית בעיר, כל אחד ישלם 50 ₪ בחודש" עדיף על "השוק הוא 10 מיליארד דולר".
+
+## Lean Canvas: מודל עסקי בעמוד אחד
+9 משבצות: בעיה, פלח לקוחות, הצעת ערך ייחודית, פתרון, ערוצים, מקורות הכנסה, מבנה עלויות, מדדי מפתח, יתרון לא הוגן. ממלאים בשעה, ומעדכנים כל פעם שלומדים משהו.
+
+## כלכלת יחידה
+- **CAC:** כמה עולה להשיג לקוח אחד.
+- **LTV:** כמה כסף לקוח מכניס לאורך כל התקופה שהוא איתכם.
+- **הכלל:** LTV צריך להיות לפחות פי 3 מ-CAC. אחרת כל לקוח חדש מפסיד לכם כסף.
+
+## מודלים נפוצים
+מנוי (SaaS), עמלה (Marketplace), פרסום, תשלום לפי שימוש, Freemium.
+
+## תמחור
+אל תתמחרו לפי עלות. תמחרו לפי **הערך** ללקוח: כמה הבעיה עולה לו היום? המחיר צריך להיות חלק קטן מזה.`,
+  source: { title: "Lean Canvas — LEANSTACK", url: "https://leanstack.com/lean-canvas", minutes: 30, type: "כלי ומדריך" },
+  extra: [{ title: "YC — Business Models & Metrics (Startup Library)", url: "https://www.ycombinator.com/library", minutes: 40, type: "ספרייה" }],
+  task: "ממלאים יחד Lean Canvas לבעיה המובילה, ומחשבים TAM/SAM/SOM מלמטה למעלה. תעדו במסך המחקר.",
+  questions: ["למה חישוב מלמטה למעלה אמין יותר?", "מה זה LTV ו-CAC, ולמה היחס ביניהם קריטי?", "איך מתמחרים לפי ערך ולא לפי עלות?"]
+},
+{
+  id: "l6", stage: 6, week: 3, minutes: 75,
+  title: "הקמה ובירוקרטיה בישראל",
+  goal: "להבין מתי ואיך מקימים חברה, מה עולה כמה, ומה חשוב לסגור מוקדם",
+  body: `## מתי מקימים חברה?
+**לא ביום הראשון.** הקמת חברה עולה כסף ומחייבת דיווחים כל שנה. הזמן הנכון: כשיש רעיון שנבדק מול לקוחות, כשמגיע כסף (מענק או משקיע), או כשמתחילים לגבות תשלום. עד אז, הסכם מייסדים בסיסי מספיק.
+
+## חברה בע"מ, עוסק או דלאוור?
+- **עוסק פטור / מורשה:** לעסק של אדם אחד. לא מתאים לשלושה שותפים ולמשקיעים.
+- **חברה בע"מ ישראלית:** המבנה הנפוץ להתחלה. מתאים למענקי רשות החדשנות.
+- **חברת דלאוור (ארה"ב):** משקיעים אמריקאים מעדיפים אותה. הרבה סטרטאפים ישראליים עושים "Flip" (מעבר לדלאוור) בהמשך. לא צריך להחליט עכשיו.
+
+## רישום חברה בישראל (נכון ל-2026)
+- נעשה **אונליין** באתר רשות התאגידים, עם הזדהות לאומית.
+- אגרת רישום מקוון מופחתת: **2,559 ₪**.
+- אגרה שנתית: **1,338 ₪** אם משלמים עד 31.3, **1,777 ₪** אחר כך.
+- כדאי עורך דין שמכיר סטרטאפים: הון מניות, תקנון, ומניות למייסדים עם וסטינג.
+
+## אחרי הרישום
+- פתיחת **תיק במע"מ ובמס הכנסה**, ותיק בביטוח לאומי כשיש עובדים.
+- **חשבון בנק** עסקי.
+- **רואה חשבון** לדוחות השנתיים.
+- **קניין רוחני:** כל מייסד מעביר לחברה את הזכויות על הקוד והרעיון. משקיעים יבדקו את זה.`,
+  source: { title: "gov.il — בקשה לרישום חברה (רשות התאגידים)", url: "https://www.gov.il/he/service/company_registration", minutes: 15, type: "אתר ממשלתי" },
+  extra: [{ title: "Shibolet — מה חשוב לכלול בהסכם מייסדים", url: "https://www.shibolet.com/?p=3880", minutes: 15, type: "מאמר בעברית" }, { title: "YC — Startup Mechanics (Kirsty Nathoo & Carolynn Levy)", url: YT("YC Startup Mechanics Kirsty Nathoo Carolynn Levy"), minutes: 30, type: "וידאו" }],
+  task: "רשימת 'מה נצטרך כשנקים חברה': מי יהיה דירקטור, איזה עורך דין ורואה חשבון (בקשו המלצות מאנשים שהקימו סטרטאפ), ומה התקציב. לא מקימים עדיין.",
+  questions: ["למה לא כדאי להקים חברה מיד?", "מה ההבדל בין חברה ישראלית לחברת דלאוור, ולמה זה משנה למשקיעים?", "למה העברת קניין רוחני לחברה חשובה?"]
+},
+{
+  id: "l7", stage: 7, week: 3, minutes: 75,
+  title: "לקוחות ראשונים, מדדים ו-Product-Market Fit",
+  goal: "להבין איך משיגים את 10 הלקוחות הראשונים ואיך יודעים שיש PMF",
+  body: `## Do Things That Don't Scale
+Paul Graham: הלקוחות הראשונים לא מגיעים משיווק. הם מגיעים מכך **שאתם הולכים אליהם אחד-אחד**, מגייסים אותם ידנית, ונותנים להם שירות מוגזם. Airbnb צילמו בעצמם את הדירות של המארחים הראשונים.
+
+## מאיפה מגיעים 10 הלקוחות הראשונים
+- האנשים שראיינתם בשלב האימות.
+- קהילות שבהן הלקוחות נמצאים (קבוצות פייסבוק, פורומים, LinkedIn).
+- היכרויות: "עם מי עוד כדאי שאדבר?"
+
+## Product-Market Fit
+Marc Andreessen: PMF הוא כשאתם בשוק טוב, עם מוצר שמספק את השוק הזה. **מרגישים את זה**: לקוחות מגיעים מעצמם, השרתים לא עומדים בעומס, והבעיה הופכת ל"איך עומדים בביקוש".
+**מבחן Sean Ellis:** שואלים משתמשים "כמה תתאכזב אם המוצר ייעלם?". אם 40% ומעלה עונים "מאוד", כנראה שיש PMF.
+
+## מדדים שחשובים בהתחלה
+- **שימור (Retention):** כמה משתמשים חוזרים אחרי שבוע, חודש. זה המדד הכי חשוב.
+- **צמיחה שבועית:** YC מכוונת ל-5%–7% בשבוע בשלב המוקדם.
+- **מדד מוביל אחד (North Star):** מספר אחד שמשקף ערך אמיתי ללקוח.
+
+## מדדי יוהרה (Vanity Metrics)
+מספר הורדות, לייקים או כניסות לאתר נראים טוב אבל לא אומרים כלום על ערך. היזהרו מהם.`,
+  source: { title: "Paul Graham — Do Things that Don't Scale", url: "https://paulgraham.com/ds.html", minutes: 35, type: "מאמר" },
+  extra: [{ title: "Marc Andreessen — The Only Thing That Matters", url: "https://pmarchive.com/guide_to_startups_part4.html", minutes: 20, type: "מאמר" }],
+  task: "לבעיה המובילה: כתבו מי יהיו 10 הלקוחות הראשונים, בשמות או בתיאור מדויק, ואיך תגיעו לכל אחד. מה יהיה מדד ה-North Star שלכם?",
+  questions: ["למה דווקא בהתחלה צריך לעשות דברים שלא מתרחבים?", "מה מבחן ה-40% של Sean Ellis?", "מה ההבדל בין שימור למדד יוהרה?"]
+},
+{
+  id: "l8", stage: 8, week: 3, minutes: 90,
+  title: "גיוס הון: מענקים, משקיעים ו-SAFE",
+  goal: "להכיר את מקורות הכסף, את המונחים הבסיסיים ואת הסדר הנכון",
+  body: `## קודם כל: האם בכלל צריך לגייס?
+גיוס לוקח חודשים ומדלל אתכם. מגייסים רק כשהכסף **מאיץ** משהו שכבר עובד. הרבה חברות מתחילות ב-**Bootstrapping**: מממנות את עצמן עד שיש הוכחה.
+
+## מקורות הכסף, לפי הסדר הטיפוסי
+- **כסף שלכם + חברים ומשפחה.**
+- **מענקים:** **מסלול תנופה של רשות החדשנות** מיועד ליזמים בראשית דרכם ומממן עד 80% מהתקציב המאושר לשלב הוכחת ההיתכנות ואב הטיפוס. זה כסף שלא דורש מניות.
+- **אקסלרטורים:** כמו YC. נותנים כסף, ליווי וקשרים תמורת אחוזים.
+- **משקיעי אנג'לים:** אנשים פרטיים שמשקיעים בשלב מוקדם.
+- **קרנות הון סיכון (VC):** Pre-Seed, Seed, Series A ואילך.
+
+## מונחים שחייבים להכיר
+- **Pre-money / Post-money valuation:** שווי החברה לפני ואחרי ההשקעה.
+- **דילול (Dilution):** כל גיוס מקטין את האחוז שלכם. 20% לסבב זה מקובל.
+- **SAFE:** מסמך של YC. המשקיע נותן כסף עכשיו, והכסף הופך למניות בגיוס הבא. **Valuation Cap** קובע את המחיר המקסימלי להמרה.
+- **Term Sheet:** מסמך עקרונות לפני ההסכם המלא. מה שנקבע בו בדרך כלל נשאר.
+- **Pitch Deck:** מצגת של 10–12 שקפים: בעיה, פתרון, שוק, מוצר, הוכחות, צוות, הבקשה.
+
+## מה משקיעים מחפשים בשלב מוקדם
+צוות חזק, בעיה גדולה ואמיתית, והוכחה שאתם לומדים ומתקדמים מהר. לכן כל מה שאתם מתעדים באפליקציה (שיחות, החלטות, למידה) הוא חומר גלם למצגת עתידית.`,
+  source: { title: "YC — A Guide to Seed Fundraising (Geoff Ralston)", url: G("YC A Guide to Seed Fundraising Geoff Ralston"), minutes: 25, type: "מאמר" },
+  extra: [{ title: "רשות החדשנות — מסלול תנופה", url: "https://innovationisrael.org.il/programs/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%aa%d7%a0%d7%95%d7%a4%d7%94/", minutes: 15, type: "אתר רשמי" }, { title: "YC — מסמכי SAFE הרשמיים", url: "https://www.ycombinator.com/documents", minutes: 20, type: "מסמכים" }],
+  task: "בדקו את מסלול תנופה: מה התנאים, מתי מגישים, ומה צריך להראות. כתבו ביומן: האם זה רלוונטי לרעיונות שלנו, ומה חסר לנו כדי להגיש.",
+  questions: ["למה לא כדאי לגייס כסף מוקדם מדי?", "מה זה SAFE ו-Valuation Cap, במילים פשוטות?", "מה ההבדל בין מענק להשקעה?"]
+}
+];
+
+const PHASE_B = [
+  { stage: 2, title: "העמקה: גילוי בעיות", when: "שבועות 4–5", goal: "להגיע ל-30–50 בעיות, לקבץ, לדרג ולבחור 3 מובילות", sources: ["Paul Graham — Schlep Blindness", "YC — Startup Ideas (Startup School)"] },
+  { stage: 3, title: "העמקה: 15 שיחות עם לקוחות", when: "שבועות 6–8", goal: "לאמת או לפסול את 3 הבעיות המובילות", sources: ["The Mom Test, כל הספר", "Steve Blank — The Four Steps to the Epiphany (פרקי Customer Discovery)"] },
+  { stage: 4, title: "העמקה: בניית MVP", when: "אחרי אימות", goal: "MVP ראשון בתוך שבועיים עד ארבעה", sources: ["The Lean Startup", "YC — How to Launch (Again and Again)"] },
+  { stage: 1, title: "העמקה: הסכם מייסדים", when: "כשיש רעיון שנבדק", goal: "הסכם חתום עם עורך דין: מניות, וסטינג ותפקידים", sources: ["Startup School — Co-Founders", "ייעוץ עם עורך דין חברות"] },
+  { stage: 6, title: "העמקה: הקמת חברה", when: "לפני כסף או לקוח משלם", goal: "חברה רשומה, בנק, רואה חשבון ותיקי מס", sources: ["gov.il — רישום חברה", "פגישה עם רואה חשבון"] },
+  { stage: 8, title: "העמקה: גיוס ראשון", when: "אחרי לקוחות ראשונים", goal: "בקשת תנופה או גיוס Pre-Seed", sources: ["YC — A Guide to Seed Fundraising", "Venture Deals — Brad Feld"] }
+];
+
+const GLOSSARY = [
+  ["סטרטאפ", "Startup", "חברה שנבנתה כדי לגדול מהר, בדרך כלל בעזרת טכנולוגיה ומשקיעים.", "l0"],
+  ["Product-Market Fit", "PMF", "המצב שבו המוצר עונה על צורך אמיתי בשוק גדול מספיק, והלקוחות מושכים אותו מכם.", "l7"],
+  ["MVP", "Minimum Viable Product", "הגרסה הקטנה ביותר של המוצר שמאפשרת ללמוד משהו אמיתי מלקוחות.", "l4"],
+  ["פיבוט", "Pivot", "שינוי כיוון מהותי (קהל, בעיה או מוצר) על סמך מה שלמדתם.", "l4"],
+  ["לולאת Build–Measure–Learn", "Lean Startup", "לבנות משהו קטן, למדוד מה קורה בפועל, ללמוד ולשנות. כמה שיותר מהר.", "l4"],
+  ["Customer Discovery", "גילוי לקוחות", "שיחות עם לקוחות פוטנציאליים כדי לבדוק שהבעיה אמיתית לפני שבונים.", "l3"],
+  ["The Mom Test", "", "כללים לשיחה עם לקוחות: לדבר על החיים שלהם, על העבר, ולא על הרעיון שלכם.", "l3"],
+  ["יתרון לא הוגן", "Unfair Advantage", "משהו שיש לכם ולמתחרים קשה להשיג: ידע, גישה, קשרים או טכנולוגיה.", "l2"],
+  ["Tarpit Idea", "רעיון בור זפת", "רעיון שנראה קל ומושך, ולכן הרבה ניסו ונכשלו בו.", "l2"],
+  ["למה עכשיו", "Why Now", "השינוי בעולם שמאפשר לרעיון להצליח היום, ולא היה אפשרי קודם.", "l2"],
+  ["פלח לקוחות", "Customer Segment", "קבוצה מוגדרת של לקוחות עם אותה בעיה ואותם מאפיינים.", "l5"],
+  ["הצעת ערך", "Value Proposition", "המשפט שמסביר למה הלקוח יבחר בכם: איזה ערך הוא מקבל.", "l5"],
+  ["TAM / SAM / SOM", "גודל שוק", "כל השוק / החלק שאפשר לשרת / החלק שריאלי לתפוס.", "l5"],
+  ["Lean Canvas", "", "מודל עסקי בעמוד אחד עם 9 משבצות, מבעיה ועד יתרון לא הוגן.", "l5"],
+  ["CAC", "Customer Acquisition Cost", "כמה עולה להשיג לקוח אחד.", "l5"],
+  ["LTV", "Lifetime Value", "כמה כסף לקוח מכניס לאורך כל התקופה שהוא איתכם.", "l5"],
+  ["כלכלת יחידה", "Unit Economics", "הרווח או ההפסד על כל לקוח או עסקה בודדים.", "l5"],
+  ["SaaS", "Software as a Service", "תוכנה שנמכרת כמנוי חודשי או שנתי.", "l5"],
+  ["Marketplace", "זירת מסחר", "פלטפורמה שמחברת קונים ומוכרים ולוקחת עמלה.", "l5"],
+  ["Freemium", "", "מוצר חינמי בבסיס, עם תשלום על יכולות מתקדמות.", "l5"],
+  ["MRR / ARR", "הכנסה חוזרת", "הכנסה חודשית או שנתית קבועה ממנויים.", "l7"],
+  ["Churn", "נטישה", "אחוז הלקוחות שעוזבים בכל תקופה.", "l7"],
+  ["Retention", "שימור", "כמה משתמשים ממשיכים להשתמש לאורך זמן. המדד החשוב ביותר בהתחלה.", "l7"],
+  ["North Star Metric", "מדד מוביל", "מספר אחד שמשקף את הערך האמיתי שהלקוחות מקבלים.", "l7"],
+  ["מדדי יוהרה", "Vanity Metrics", "מספרים שנראים טוב (הורדות, לייקים) אבל לא מעידים על ערך.", "l7"],
+  ["Go-to-Market", "GTM", "התוכנית איך להגיע ללקוחות ולמכור להם.", "l7"],
+  ["Burn Rate", "קצב שריפה", "כמה כסף החברה מוציאה בחודש.", "l8"],
+  ["Runway", "מסלול המראה", "כמה חודשים החברה יכולה לשרוד עם הכסף שיש לה.", "l8"],
+  ["Bootstrapping", "מימון עצמי", "לבנות את החברה בלי משקיעים, מהכסף שלכם או מההכנסות.", "l8"],
+  ["Pre-Seed / Seed", "סבבי גיוס מוקדמים", "הכסף הראשון מבחוץ, לבנייה ולהוכחת היתכנות.", "l8"],
+  ["Series A", "סבב A", "גיוס גדול יותר אחרי שיש הוכחה (בדרך כלל PMF), כדי לצמוח.", "l8"],
+  ["אנג'ל", "Angel Investor", "משקיע פרטי שמשקיע את כספו בחברות בשלב מוקדם.", "l8"],
+  ["VC", "Venture Capital", "קרן הון סיכון שמשקיעה כסף של אחרים בסטרטאפים.", "l8"],
+  ["אקסלרטור", "Accelerator", "תוכנית קצרה (כמו YC) שנותנת כסף, ליווי וקשרים תמורת אחוזים.", "l8"],
+  ["Pre-money / Post-money", "שווי לפני / אחרי", "שווי החברה לפני ההשקעה, ושווי החברה כולל הכסף החדש.", "l8"],
+  ["דילול", "Dilution", "הירידה באחוז הבעלות שלכם כשמונפקות מניות חדשות למשקיעים.", "l8"],
+  ["SAFE", "Simple Agreement for Future Equity", "הסכם של YC: כסף עכשיו, שהופך למניות בגיוס הבא.", "l8"],
+  ["Valuation Cap", "תקרת שווי", "השווי המקסימלי שלפיו ה-SAFE יומר למניות.", "l8"],
+  ["Term Sheet", "מסמך עקרונות", "סיכום תנאי ההשקעה לפני ההסכם המלא.", "l8"],
+  ["Pitch Deck", "מצגת משקיעים", "10–12 שקפים שמציגים את החברה למשקיעים.", "l8"],
+  ["Cap Table", "טבלת הון", "טבלה שמראה מי מחזיק כמה מניות בחברה.", "l8"],
+  ["ESOP", "אופציות לעובדים", "מאגר מניות שמוקצה לעובדים כדי לתגמל ולשמר אותם.", "l8"],
+  ["תנופה", "Tnufa", "מסלול של רשות החדשנות: מענק ליזמים בתחילת הדרך, להוכחת היתכנות ואב טיפוס.", "l8"],
+  ["הסכם מייסדים", "Founders Agreement", "הסכם בין המייסדים על מניות, תפקידים, וסטינג ומה קורה כשמישהו עוזב.", "l1"],
+  ["וסטינג", "Vesting", "המניות של מייסד 'מבשילות' בהדרגה לאורך זמן, בדרך כלל 4 שנים.", "l1"],
+  ["Cliff", "צוק", "תקופה ראשונה (בדרך כלל שנה) שלפניה לא מבשילה אף מניה.", "l1"],
+  ["CEO / CTO / COO", "תפקידי מייסדים", "מנכ\"ל (חזון, לקוחות, משקיעים) / טכנולוגיה / תפעול.", "l1"],
+  ["חברה בע\"מ", "Ltd.", "חברה שהאחריות של בעליה מוגבלת לכסף שהשקיעו. המבנה הנפוץ לסטרטאפ בישראל.", "l6"],
+  ["חברת דלאוור", "Delaware C-Corp", "חברה אמריקאית שמשקיעים בארה\"ב מעדיפים. ישראלים רבים עוברים אליה בהמשך (Flip).", "l6"],
+  ["קניין רוחני", "IP", "הזכויות על הקוד, הרעיון, העיצוב והפטנטים. צריכות להיות שייכות לחברה.", "l6"],
+  ["POC", "Proof of Concept", "הוכחה שהרעיון הטכנולוגי בכלל אפשרי.", "l4"],
+  ["Concierge MVP", "", "לתת את השירות ידנית ללקוחות הראשונים, בלי לבנות מוצר.", "l4"]
+];
+
+const LIBRARY = [
+  { id: "s1", title: "YC Startup School — למייסדים לעתיד", url: "https://www.startupschool.org/future-founders", type: "קורס", minutes: 300, lesson: "l1", why: "הקורס החינמי של YC, מותאם למי שעוד אין לו רעיון. מקור הבסיס של התוכנית." },
+  { id: "s2", title: "YC Startup Library", url: "https://www.ycombinator.com/library", type: "ספרייה", minutes: 0, lesson: "l5", why: "מאות הרצאות ומאמרים לפי נושא. המקום לחפש כשנתקעים." },
+  { id: "s3", title: "Paul Graham — Startup = Growth", url: "https://paulgraham.com/growth.html", type: "מאמר", minutes: 30, lesson: "l0", why: "ההגדרה הכי ברורה למה זה סטרטאפ." },
+  { id: "s4", title: "Paul Graham — How to Get Startup Ideas", url: "https://paulgraham.com/startupideas.html", type: "מאמר", minutes: 45, lesson: "l2", why: "המאמר הקלאסי על איך מוצאים רעיונות." },
+  { id: "s5", title: "Paul Graham — Do Things that Don't Scale", url: "https://paulgraham.com/ds.html", type: "מאמר", minutes: 35, lesson: "l7", why: "איך משיגים לקוחות ראשונים." },
+  { id: "s6", title: "The Mom Test — Rob Fitzpatrick", url: "https://www.momtestbook.com/", type: "ספר", minutes: 180, lesson: "l3", why: "הספר על שיחות עם לקוחות. חובה לפני שלב האימות." },
+  { id: "s7", title: "The Lean Startup — Eric Ries", url: G("The Lean Startup Eric Ries book"), type: "ספר", minutes: 400, lesson: "l4", why: "המקור של MVP ושל Build–Measure–Learn." },
+  { id: "s8", title: "Sam Altman — How to Start a Startup (Stanford)", url: "https://startupclass.samaltman.com/", type: "סדרת הרצאות", minutes: 1200, lesson: "l0", why: "20 הרצאות של מייסדים ומשקיעים מובילים. לבחור לפי נושא." },
+  { id: "s9", title: "Lean Canvas — LEANSTACK", url: "https://leanstack.com/lean-canvas", type: "כלי", minutes: 30, lesson: "l5", why: "תבנית למודל עסקי בעמוד אחד." },
+  { id: "s10", title: "Marc Andreessen — The Only Thing That Matters", url: "https://pmarchive.com/guide_to_startups_part4.html", type: "מאמר", minutes: 20, lesson: "l7", why: "המאמר שטבע את המושג Product-Market Fit." },
+  { id: "s11", title: "YC — מסמכי SAFE", url: "https://www.ycombinator.com/documents", type: "מסמכים", minutes: 20, lesson: "l8", why: "המסמכים הרשמיים והסבר על SAFE." },
+  { id: "s12", title: "רשות החדשנות — מסלול תנופה", url: "https://innovationisrael.org.il/programs/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%aa%d7%a0%d7%95%d7%a4%d7%94/", type: "אתר רשמי", minutes: 15, lesson: "l8", why: "המענק הראשון שרלוונטי ליזמים בישראל." },
+  { id: "s13", title: "gov.il — רישום חברה", url: "https://www.gov.il/he/service/company_registration", type: "אתר ממשלתי", minutes: 15, lesson: "l6", why: "השירות הרשמי לרישום חברה אונליין." },
+  { id: "s14", title: "Startup for Startup — בלוג", url: "https://startupforstartup.com/", type: "בלוג בעברית", minutes: 0, lesson: "l1", why: "תוכן ישראלי של Monday.com למייסדים: מוצר, צוות, גיוס." },
+  { id: "s15", title: "YC Startup Playbook — Sam Altman", url: "https://playbook.samaltman.com/", type: "מדריך", minutes: 40, lesson: "l0", why: "תמצית של כל עצות YC במדריך אחד." }
+];
+
+/* ---------- LEARNING VIEWS ---------- */
+const LESSON_BY_ID = Object.fromEntries(LESSONS.map(l => [l.id, l]));
+function progOf(lid, person) { return state.data.progress.find(p => p.lessonId === lid && p.person === person); }
+function lessonState(lid, person) { const p = progOf(lid, person); return p ? (p.applied ? "applied" : p.read ? "read" : "none") : "none"; }
+function personDone(person) { return LESSONS.filter(l => lessonState(l.id, person) !== "none").length; }
+function nextLessonFor(person) { return LESSONS.find(l => lessonState(l.id, person) === "none") || null; }
+function currentStage() { const j = state.data.meta.find(m => m.id === "journey"); return j && Number.isInteger(j.current) ? j.current : 2; }
+function stateChip(st) { return st === "applied" ? `<span class="chip accent">יישם ✓</span>` : st === "read" ? `<span class="chip sky">קרא</span>` : `<span class="chip">עוד לא</span>`; }
+function peopleStatus(lid) { return PEOPLE.map(n => { const st = lessonState(lid, n); return `<span class="pstat ${st}" title="${esc(n)}: ${st === "applied" ? "קרא ויישם" : st === "read" ? "קרא" : "עוד לא"}">${esc(n[0])}</span>`; }).join(""); }
+
+function learnTabs() {
+  const t = [["map", "מפת הדרך"], ["lessons", "שיעורים"], ["glossary", "מילון"], ["library", "ספרייה"]];
+  return `<nav class="subtabs" aria-label="למידה">${t.map(([k, l]) => `<a href="#${k}"${state.view === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
+}
+
+function viewMap() {
+  const cur = currentStage();
+  return `${learnTabs()}
+  <div class="view-head"><div><h1>מפת הדרך</h1><p class="lead">תשע התחנות של סטרטאפ, מהיסודות ועד גיוס. כל תחנה מקושרת לשיעור שלה, ומתחתיה ההעמקה המתוכננת לשלב ב'.</p></div></div>
+  <ol class="journey">${STAGES.map(s => {
+    const l = LESSON_BY_ID[s.lesson], deep = PHASE_B.filter(b => b.stage === s.id);
+    const cls = s.id < cur ? "past" : s.id === cur ? "now" : "future";
+    return `<li class="station ${cls}">
+      <span class="node" aria-hidden="true">${s.id}</span>
+      <div class="card">
+        <div class="idea-top"><div><div class="meta">${s.id === cur ? `<span class="chip accent">אנחנו כאן</span>` : ""}<span>תחנה ${s.id}</span></div><h3>${esc(s.title)}</h3><p class="muted small">${esc(s.sub)}</p></div>
+          <div class="pstats">${peopleStatus(s.lesson)}</div></div>
+        <div class="row-actions"><a class="btn small" href="#lesson-${s.lesson}">לשיעור: ${esc(l.title)}</a>${s.id !== cur ? `<button type="button" class="btn small ghost" data-stage="${s.id}">אנחנו כאן</button>` : ""}</div>
+        ${deep.length ? `<div class="linked">${deep.map(b => `<div class="meta"><span class="chip violet">שלב ב'</span><b style="color:var(--ink)">${esc(b.title)}</b><span>${esc(b.when)}</span></div><p class="small muted">${esc(b.goal)}</p>`).join("")}</div>` : ""}
+      </div></li>`;
+  }).join("")}</ol>`;
+}
+
+function viewLessons() {
+  const weeks = [1, 2, 3];
+  return `${learnTabs()}
+  <div class="view-head"><div><h1>שיעורים</h1><p class="lead">שלב א': התמונה המלאה, 3 שבועות ו-9 שיעורים. כל שיעור: קריאה קצרה ממני, מקור חיצוני אחד, משימה על הסטרטאפ ושאלות סיכום.</p></div></div>
+  <div class="prog-grid">${PEOPLE.map(n => { const d = personDone(n); return `<section class="card prog-card"><div class="meta"><span class="avatar-sm">${esc(n[0])}</span><b style="color:var(--ink)">${esc(n)}</b></div><div class="f-bar"><i style="width:${d / LESSONS.length * 100}%"></i></div><p class="small muted num">${d} מתוך ${LESSONS.length} שיעורים</p></section>`; }).join("")}</div>
+  ${weeks.map(w => `<section class="list"><h2 class="section-title">שבוע ${w}</h2>${LESSONS.filter(l => l.week === w).map(l => {
+    const mine = lessonState(l.id, state.me);
+    return `<a class="card lesson-row" href="#lesson-${l.id}">
+      <span class="lnum">${l.stage}</span>
+      <div style="flex:1;min-width:0"><h3>${esc(l.title)}</h3><p class="small muted">${esc(l.goal)} · כ-${l.minutes} דק'</p></div>
+      <div class="pstats">${peopleStatus(l.id)}</div>${stateChip(mine)}</a>`;
+  }).join("")}</section>`).join("")}
+  <section class="list"><h2 class="section-title">שלב ב': העמקה תוך כדי עשייה</h2>
+    ${PHASE_B.map(b => `<div class="card"><div class="meta"><span class="chip violet">${esc(b.when)}</span><span>תחנה ${b.stage}</span></div><h3>${esc(b.title)}</h3><p class="small">${esc(b.goal)}</p><p class="small muted">מקורות: ${b.sources.map(esc).join(" · ")}</p></div>`).join("")}
+    <p class="small muted">את השיעורים של שלב ב' נכתוב יחד, כל אחד כשמגיעים אליו.</p></section>`;
+}
+
+function sourceCard(s, main) {
+  return `<a class="card source${main ? " main" : ""}" href="${esc(s.url)}" target="_blank" rel="noopener">
+    <div class="meta"><span class="chip ${main ? "accent" : ""}">${main ? "המקור המרכזי" : "להעשרה"}</span><span>${esc(s.type)}</span>${s.minutes ? `<span class="num">כ-${s.minutes} דק'</span>` : ""}</div>
+    <b>${esc(s.title)} ↗</b></a>`;
+}
+function viewLesson() {
+  const l = LESSON_BY_ID[state.lessonId];
+  if (!l) return `<div class="empty"><p>השיעור לא נמצא.</p><a class="btn" href="#lessons">לכל השיעורים</a></div>`;
+  const p = progOf(l.id, state.me) || {};
+  const answers = p.answers || [];
+  const iAnswered = answers.some(a => a && a.trim());
+  const idx = LESSONS.indexOf(l), prev = LESSONS[idx - 1], next = LESSONS[idx + 1];
+  const others = PEOPLE.filter(n => n !== state.me);
+  return `${learnTabs()}
+  <article class="lesson">
+    <div class="meta"><a href="#lessons">שיעורים</a><span>›</span><span>שבוע ${l.week} · תחנה ${l.stage}</span><span class="num">כ-${l.minutes} דק'</span></div>
+    <h1>${esc(l.title)}</h1>
+    <p class="lead">${esc(l.goal)}</p>
+    <div class="pstats-row">${PEOPLE.map(n => `<span class="meta">${esc(n)} ${stateChip(lessonState(l.id, n))}</span>`).join("")}</div>
+    <section class="card step"><span class="step-n">1</span><h2>השיעור</h2><div class="ai-text lesson-body">${md(l.body)}</div></section>
+    <section class="card step"><span class="step-n">2</span><h2>המקור החיצוני</h2>${sourceCard(l.source, true)}${(l.extra || []).map(s => sourceCard(s, false)).join("")}</section>
+    <section class="card step"><span class="step-n">3</span><h2>המשימה לשבוע</h2><p>${esc(l.task)}</p></section>
+    <section class="card step"><span class="step-n">4</span><h2>שאלות סיכום</h2>
+      <p class="small muted">ענו במילים שלכם, בלי להסתכל בחומר. לשלוף מהזיכרון זה מה שמקבע את הידע. התשובות של השותפים נחשפות אחרי שעניתם.</p>
+      <form id="answers-form" data-lid="${l.id}">${l.questions.map((q, i) => `
+        <div class="field"><label for="ans-${l.id}-${i}">${i + 1}. ${esc(q)}</label><textarea id="ans-${l.id}-${i}" data-i="${i}">${esc(answers[i] || "")}</textarea>
+        ${iAnswered ? others.map(n => { const a = ((progOf(l.id, n) || {}).answers || [])[i]; return a && a.trim() ? `<div class="peer"><b>${esc(n)}:</b> ${esc(a)}</div>` : ""; }).join("") : ""}</div>`).join("")}
+        <div class="form-err" id="ans-msg"></div>
+        <div class="form-actions"><button type="submit" class="btn">שמירת התשובות</button></div>
+      </form></section>
+    <section class="card done-bar">
+      <button type="button" class="btn ${p.read ? "" : "primary"}" data-prog="read" data-lid="${l.id}">${p.read ? "✓ קראתי" : "סיימתי לקרוא"}</button>
+      <button type="button" class="btn ${p.applied ? "" : p.read ? "primary" : ""}" data-prog="applied" data-lid="${l.id}">${p.applied ? "✓ יישמתי את המשימה" : "יישמתי את המשימה"}</button>
+    </section>
+    <nav class="pager">${prev ? `<a class="btn ghost" href="#lesson-${prev.id}">→ ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a class="btn ghost" href="#lesson-${next.id}">${esc(next.title)} ←</a>` : ""}</nav>
+  </article>`;
+}
+
+function viewGlossary() {
+  return `${learnTabs()}
+  <div class="view-head"><div><h1>מילון מושגים</h1><p class="lead">${GLOSSARY.length} מושגים בסיסיים, בעברית פשוטה. כל מושג מקושר לשיעור שבו הוא מוסבר.</p></div></div>
+  <div class="field"><label for="g-search">חיפוש</label><input id="g-search" type="search" placeholder="למשל: SAFE, וסטינג, שימור"></div>
+  <div class="gloss">${GLOSSARY.map(([t, en, d, lid]) => `<div class="card gterm" data-q="${esc((t + " " + en + " " + d).toLowerCase())}">
+    <div class="meta"><b class="gt">${esc(t)}</b>${en ? `<span dir="ltr">${esc(en)}</span>` : ""}</div><p>${esc(d)}</p>
+    ${LESSON_BY_ID[lid] ? `<a class="small" href="#lesson-${lid}">בשיעור: ${esc(LESSON_BY_ID[lid].title)}</a>` : ""}</div>`).join("")}</div>
+  <p class="empty" id="g-empty" hidden>לא נמצא מושג. אפשר לשאול אותי בשיחה ואוסיף אותו.</p>`;
+}
+
+function viewLibrary() {
+  const custom = state.data.library.slice().sort(byNewest).map(s => ({ ...s, custom: true }));
+  const all = [...LIBRARY, ...custom];
+  return `${learnTabs()}
+  <div class="view-head"><div><h1>ספרייה</h1><p class="lead">כל המקורות במקום אחד, ולכל אחד מקום לתובנות של כל מייסד. תובנה טובה היא משפט אחד שמשנה איך תעבדו.</p></div>
+    <div class="actions"><button type="button" class="btn primary" data-add="library">מקור חדש</button></div></div>
+  <div class="list">${all.map(s => {
+    const notes = state.data.libnotes.filter(n => n.sourceId === s.id).sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+    const u = safeUrl(s.url);
+    return `<article class="card">
+      <div class="meta"><span class="chip ${s.custom ? "violet" : ""}">${esc(s.type || "מקור")}</span>${s.minutes ? `<span class="num">כ-${s.minutes} דק'</span>` : ""}${s.lesson && LESSON_BY_ID[s.lesson] ? `<a href="#lesson-${s.lesson}">${esc(LESSON_BY_ID[s.lesson].title)}</a>` : ""}${s.custom ? `<span>הוסיף/ה: ${esc(s.createdBy || "")}</span>` : ""}</div>
+      <h3>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>` : esc(s.title)}</h3>
+      ${s.why ? `<p class="small muted">${esc(s.why)}</p>` : ""}
+      ${notes.length ? `<div class="linked">${notes.map(n => `<div class="note"><b>${esc(n.person)}:</b> ${esc(n.text)} ${n.person === state.me ? `<button type="button" class="btn small ghost danger" data-del="libnotes" data-id="${esc(n.id)}">מחיקה</button>` : ""}</div>`).join("")}</div>` : ""}
+      <form class="note-form" data-src="${esc(s.id)}"><input type="text" id="note-${esc(s.id)}" placeholder="התובנה שלי מהמקור הזה" aria-label="תובנה"><button type="submit" class="btn small">הוספה</button></form>
+      ${s.custom ? `<div class="row-actions">${deleteBtn("library", s.id)}</div>` : ""}
+    </article>`;
+  }).join("")}</div>`;
+}
+
+function homeLearnCard() {
+  const nx = nextLessonFor(state.me);
+  return `<section class="card"><h2>הלמידה</h2>
+    ${nx ? `<p class="small muted">השיעור הבא שלך</p><a class="lesson-next" href="#lesson-${nx.id}"><b>${esc(nx.title)}</b><span class="muted small">שבוע ${nx.week} · כ-${nx.minutes} דק'</span></a>` : `<p>סיימת את כל שיעורי שלב א'. 🎉</p>`}
+    <div class="list" style="gap:6px">${PEOPLE.map(n => `<div class="f-row"><span class="small">${esc(n)}</span><div class="f-bar"><i style="width:${personDone(n) / LESSONS.length * 100}%"></i></div><b>${personDone(n)}</b></div>`).join("")}</div>
+    <div><a class="btn small" href="#map">למפת הדרך</a></div></section>`;
+}
+
+async function saveProgress(lid, patch) {
+  const cur = progOf(lid, state.me) || { lessonId: lid, person: state.me, read: false, applied: false, answers: [] };
+  const doc = { lessonId: lid, person: state.me, read: !!cur.read, applied: !!cur.applied, answers: cur.answers || [], ...patch, updatedAt: Date.now() };
+  if (doc.applied) doc.read = true;
+  await saveDoc("progress", lid + "__" + state.me, doc);
+}
+
+const RENDER = { map: viewMap, lessons: viewLessons, lesson: viewLesson, glossary: viewGlossary, library: viewLibrary, home: viewHome, problems: viewProblems, ideas: viewIdeas, research: viewResearch, talks: viewTalks, tasks: viewTasks, log: viewLog };
 
 function viewLogin() {
   return `<section class="card" style="max-width:420px;margin:40px auto;gap:16px">
@@ -871,6 +1424,7 @@ function viewLogin() {
       <div class="form-actions"><button type="submit" class="btn primary">כניסה</button></div>
     </form></section>`;
 }
+const drafts = {};
 function render() {
   const appEl = document.getElementById("app");
   if (!state.user) {
@@ -880,11 +1434,17 @@ function render() {
   }
   appEl.classList.remove("signed-out");
   const counts = { problems: problemsActive().length, tasks: state.data.tasks.filter(t => t.status !== "done").length };
-  const cur = k => state.view === k ? ' aria-current="page"' : "";
-  document.getElementById("tabs").innerHTML = Object.entries(VIEWS).map(([k, v]) =>
-    `<a href="#${k}"${cur(k)}>${icon(k)}<span>${v.label}</span>${counts[k] ? `<span class="n">${counts[k]}</span>` : ""}</a>`).join("");
-  document.getElementById("btabs").innerHTML = Object.entries(VIEWS).map(([k, v]) =>
-    `<a href="#${k}"${cur(k)}>${icon(k)}<span>${v.short}</span>${counts[k] && k === "tasks" ? `<i class="dot" aria-hidden="true"></i>` : ""}</a>`).join("");
+  const isLearn = state.view === "lesson" || (VIEWS[state.view] && VIEWS[state.view].group === "learn");
+  const cur = k => (state.view === k || (k === "lessons" && state.view === "lesson")) ? ' aria-current="page"' : "";
+  const link = ([k, v]) => `<a href="#${k}"${cur(k)}>${icon(k)}<span>${v.label}</span>${counts[k] ? `<span class="n">${counts[k]}</span>` : ""}</a>`;
+  const entries = Object.entries(VIEWS);
+  document.getElementById("tabs").innerHTML = `<span class="nav-h">עבודה</span>` + entries.filter(([, v]) => !v.group).map(link).join("")
+    + `<span class="nav-h">למידה</span>` + entries.filter(([, v]) => v.group === "learn").map(link).join("");
+  const bottom = ["home", "problems", "lessons", "tasks"];
+  const moreActive = !bottom.includes(state.view) && !isLearn;
+  document.getElementById("btabs").innerHTML = bottom.map(k => `<a href="#${k}"${(k === "lessons" ? isLearn : state.view === k) ? ' aria-current="page"' : ""}>${icon(k)}<span>${VIEWS[k].short}</span>${counts[k] && k === "tasks" ? `<i class="dot" aria-hidden="true"></i>` : ""}</a>`).join("")
+    + `<button type="button" data-act="more"${moreActive ? ' aria-current="page"' : ""}>${icon("more")}<span>עוד</span></button>`;
+  document.getElementById("fab").hidden = !FAB_ACTION[state.view];
   document.querySelectorAll('.side-btn[data-act="me"]').forEach(b => b.innerHTML = `${icon("user")}<span>${state.me ? esc(state.me) + " · החלפה" : "מי אני?"}</span>`);
   document.querySelectorAll('.side-btn[data-act="out"]').forEach(b => b.innerHTML = `${icon("out")}<span>יציאה</span>`);
   document.querySelectorAll('.round-btn[data-act="me"]').forEach(b => b.innerHTML = state.me ? `<span class="avatar">${esc(state.me[0])}</span>` : icon("user"));
@@ -895,17 +1455,26 @@ function render() {
   else if (state.slow) banner = `<div class="banner">ייתכן שהנתונים לא מעודכנים. בודקים חיבור…</div>`;
   if (state.readOnly) banner += `<div class="banner">השמירה נחסמה. נסו להתנתק ולהתחבר מחדש.</div>`;
   const body = state.mode === "loading" && !state.loaded.size ? `<p class="muted">טוען…</p>` : RENDER[state.view]();
-  document.getElementById("view").innerHTML = banner + body;
+  const viewEl = document.getElementById("view");
+  let focusId = null, selS = null, selE = null;
+  const ae = document.activeElement;
+  if (ae && viewEl.contains(ae) && ae.id) { focusId = ae.id; try { selS = ae.selectionStart; selE = ae.selectionEnd; } catch (e) {} }
+  viewEl.innerHTML = banner + body;
+  for (const [id, v] of Object.entries(drafts)) { const el = document.getElementById(id); if (el && viewEl.contains(el)) el.value = v; }
+  if (focusId) { const el = document.getElementById(focusId); if (el) { el.focus(); try { el.setSelectionRange(selS, selE); } catch (e) {} } }
+  const gs = document.getElementById("g-search"); if (gs && gs.value) gs.dispatchEvent(new Event("input", { bubbles: true }));
 }
 
 /* ---------- events ---------- */
 const armed = new Map();
 document.addEventListener("click", async (e) => {
+  if (e.target.closest("[data-closelink]")) { closeModal(); return; }
   const t = e.target.closest("button,[data-close]");
   if (!t) return;
   if (t.hasAttribute("data-close")) { if (aiCtl) aiCtl.abort(); closeModal(); return; }
   if (t.hasAttribute("data-delrow")) { const rows = t.closest(".task-rows"); if (rows.children.length > 1) t.closest(".task-row").remove(); else t.closest(".task-row").querySelectorAll("input").forEach(i => i.value = ""); return; }
   if (t.dataset.act === "me") { pickMe(); return; }
+  if (t.dataset.act === "more") { openMore(); return; }
   if (t.dataset.act === "out") { await signOut(auth); return; }
   if (t.id === "fab") { const [c, p] = FAB_ACTION[state.view] || ["problems"]; addOrEdit(c, null, p); return; }
   const d = t.dataset;
@@ -914,6 +1483,8 @@ document.addEventListener("click", async (e) => {
     if (d.scale) { const inp = document.getElementById(d.scale); inp.value = d.v; t.parentElement.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === t))); return; }
     if (d.addrow) { document.getElementById(d.addrow).insertAdjacentHTML("beforeend", taskRowHTML()); document.getElementById(d.addrow).lastElementChild.querySelector("input").focus(); return; }
     if (d.ai) { openAI(d.ai); return; }
+    if (d.stage !== undefined) { await saveDoc("meta", "journey", { current: +d.stage, updatedAt: Date.now(), by: state.me }); return; }
+    if (d.prog) { const p = progOf(d.lid, state.me) || {}; await saveProgress(d.lid, { [d.prog]: !p[d.prog] }); return; }
     if (d.filter) { state.filters[d.filter] = d.v; render(); return; }
     if (d.add) { addOrEdit(d.add, null, d.preset); return; }
     if (d.edit) { addOrEdit(d.edit, d.id); return; }
@@ -959,15 +1530,44 @@ document.addEventListener("submit", async (e) => {
     btn.disabled = false;
   }
 });
+document.addEventListener("submit", async (e) => {
+  const f = e.target;
+  if (f.id === "answers-form") {
+    e.preventDefault();
+    const answers = [...f.querySelectorAll("textarea")].map(t => t.value.trim());
+    const msg = document.getElementById("ans-msg");
+    try { await saveProgress(f.dataset.lid, { answers }); f.querySelectorAll("textarea").forEach(t => delete drafts[t.id]); if (msg) { msg.style.color = "var(--accent)"; msg.textContent = "נשמר ✓"; } } catch (err) { if (msg) msg.textContent = errText(err); }
+    return;
+  }
+  if (f.classList.contains("note-form")) {
+    e.preventDefault();
+    const inp = f.querySelector("input"); const text = inp.value.trim(); if (!text) return;
+    inp.disabled = true;
+    try { await saveDoc("libnotes", null, { sourceId: f.dataset.src, person: state.me, text, createdAt: Date.now() }); delete drafts[inp.id]; inp.value = ""; } catch (err) { inp.disabled = false; }
+    return;
+  }
+});
+document.addEventListener("input", (e) => {
+  if (e.target.id && e.target.closest("#view") && (e.target.closest("#answers-form") || e.target.closest(".note-form") || e.target.id === "g-search")) drafts[e.target.id] = e.target.value;
+  if (e.target.id !== "g-search") return;
+  const q = e.target.value.trim().toLowerCase(); let shown = 0;
+  document.querySelectorAll(".gterm").forEach(el => { const ok = !q || el.dataset.q.includes(q); el.hidden = !ok; if (ok) shown++; });
+  const em = document.getElementById("g-empty"); if (em) em.hidden = shown > 0;
+});
 document.addEventListener("submit", (e) => { if (e.target.id === "m-form") { e.preventDefault(); if (currentSubmit) currentSubmit(); } });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !document.getElementById("modal").hidden && state.me) { if (aiCtl) aiCtl.abort(); closeModal(); } });
 
-function route() { const h = location.hash.slice(1); state.view = RENDER[h] ? h : "home"; render(); window.scrollTo(0, 0); }
+function parseHash() {
+  const h = location.hash.slice(1);
+  if (h.startsWith("lesson-")) { state.lessonId = h.slice(7); return "lesson"; }
+  return RENDER[h] && h !== "lesson" ? h : "home";
+}
+function route() { state.view = parseHash(); render(); window.scrollTo(0, 0); }
 window.addEventListener("hashchange", route);
 
 /* ---------- boot ---------- */
 state.me = PEOPLE.includes(lsGet("founders-me")) ? lsGet("founders-me") : null;
-state.view = RENDER[location.hash.slice(1)] ? location.hash.slice(1) : "home";
+state.view = parseHash();
 render();
 
 const SEED = {
