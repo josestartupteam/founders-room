@@ -445,7 +445,16 @@ export const GLOSSARY = [
   ["Liquidation Preference", "העדפת פירוק", "הזכות של משקיעים לקבל את כספם ראשונים במכירה או בסגירה.", "l8"],
   ["Priced Round", "סבב בתמחור", "סבב שבו נקבע שווי ומונפקות מניות, בניגוד ל-SAFE.", "l8"],
   ["הלוואה המירה", "Convertible Note", "הלוואה שהופכת למניות בגיוס הבא. מקובלת גם בישראל.", "l8"],
-  ["EISP", "8200 EISP", "מאיץ ישראלי ללא לקיחת מניות, פתוח לכל יזם.", "l8"]
+  ["EISP", "8200 EISP", "מאיץ ישראלי ללא לקיחת מניות, פתוח לכל יזם.", "l8"],
+  ["Pilot Purgatory", "גיהנום פיילוטים", "פיילוט שנמשך חודשים בלי החלטה לקנות, כי לא הוגדרו מראש מדד הצלחה ותנאי המשך.", "l45"],
+  ["Time to Value", "זמן עד ערך", "הזמן מהחיבור של לקוח חדש ועד שהוא מקבל ערך ראשון. בפיילוט מקצרים אותו בכל דרך.", "l45"],
+  ["החלטת מיסוי", "Tax Ruling", "אישור מראש מרשות המסים על אופן המיסוי של עסקה, למשל לדחיית מס ב-Flip.", "l6"],
+  ["מס זיכיון", "Franchise Tax", "מס שנתי שכל Delaware C-Corp משלמת למדינת דלאוור, יחד עם דוח שנתי, עד 1 במרץ.", "l6"],
+  ["קוהורטה", "Cohort", "קבוצת משתמשים או לקוחות שהתחילו באותה תקופה. עוקבים אחרי השימור של כל קבוצה בנפרד.", "l7"],
+  ["הפעלה", "Activation", "הרגע שבו משתמש חדש חווה לראשונה את הערך המרכזי של המוצר.", "l7"],
+  ["Founder-led Sales", "מכירה על ידי המייסדים", "בשנה הראשונה המייסדים מוכרים בעצמם, כדי לשמוע כל התנגדות לפני שמגייסים איש מכירות.", "l7"],
+  ["Due Diligence", "בדיקת נאותות", "הבדיקה שעורכי הדין של המשקיע עושים לחברה לפני השקעה: טבלת הון, IP, הסכמים, חוזים.", "l8"],
+  ["Lead Investor", "משקיע מוביל", "המשקיע שקובע את תנאי הסבב ושם את הסכום הגדול. אחריו השאר מצטרפים.", "l8"]
 ];
 
 export const LIBRARY = [
@@ -475,5 +484,9 @@ export const LIBRARY = [
   { id: "s24", title: "Running Lean — Ash Maurya", url: G("Running Lean Ash Maurya book"), type: "ספר", minutes: 300, lesson: "l5", why: "איך עובדים עם Lean Canvas בפועל." },
   { id: "s25", title: "The Startup Owner's Manual — Steve Blank", url: G("The Startup Owner's Manual Steve Blank"), type: "ספר", minutes: 600, lesson: "l3", why: "המדריך המלא לגילוי לקוחות. לקרוא בפרקים, לפי הצורך." },
   { id: "s26", title: "Venture Deals — Brad Feld", url: G("Venture Deals Brad Feld book"), type: "ספר", minutes: 400, lesson: "l8", why: "איך עובדים הסכמי השקעה. לקרוא לפני גיוס." },
-  { id: "s27", title: "First Round — How Superhuman Built an Engine to Find PMF", url: G("First Round Review How Superhuman Built an Engine to Find Product Market Fit"), type: "מאמר", minutes: 25, lesson: "l7", why: "איך מודדים PMF בפועל: מ-22% ל-58% במבחן Ellis." }
+  { id: "s27", title: "First Round — How Superhuman Built an Engine to Find PMF", url: G("First Round Review How Superhuman Built an Engine to Find Product Market Fit"), type: "מאמר", minutes: 25, lesson: "l7", why: "איך מודדים PMF בפועל: מ-22% ל-58% במבחן Ellis." },
+  { id: "s28", title: "First Round — How Sierra Ran Its Design Partner Program", url: "https://review.firstround.com/sierra-design-partnership/", type: "מאמר", minutes: 20, lesson: "l45", why: "תוכנית שותפי פיתוח בתשלום: מכ-40 מועמדים ל-6 שותפים, שכולם הפכו ללקוחות." },
+  { id: "s29", title: "Common Paper — Design Partner Agreement", url: "https://commonpaper.com/standards/design-partner-agreement/", type: "תבנית", minutes: 15, lesson: "l45", why: "הסכם שותפות פיתוח סטנדרטי וחינמי. נקודת התחלה להסכם שלכם." },
+  { id: "s30", title: "YC — The Y Combinator Deal", url: "https://ycombinator.com/deal", type: "מסמך", minutes: 10, lesson: "l8", why: "העסקה הסטנדרטית של YC והחישוב של ה-SAFE עם MFN." },
+  { id: "s31", title: "רשות החדשנות — מסלול Pre-Seed", url: "https://innovationisrael.org.il/programs/preseed/", type: "אתר רשמי", minutes: 15, lesson: "l8", why: "השתתפות של 60% בסבב פרה-סיד לחברות עתירות מו״פ, לצד משקיע פרטי." }
 ];

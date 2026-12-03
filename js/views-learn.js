@@ -1,11 +1,11 @@
 // Learning screens: map, lessons (incl. deep lessons and quizzes), glossary, library.
-import { PEOPLE } from "./config.js?v=202612031912";
-import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612031912";
-import { DEEP } from "./content/lessons.js?v=202612031912";
-import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612031912";
-import { checkState, quizState, state } from "./state.js?v=202612031912";
-import { saveDoc } from "./store.js?v=202612031912";
-import { deleteBtn } from "./views-work.js?v=202612031912";
+import { PEOPLE } from "./config.js?v=202612031920";
+import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612031920";
+import { DEEP } from "./content/lessons.js?v=202612031920";
+import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612031920";
+import { checkState, quizState, state } from "./state.js?v=202612031920";
+import { saveDoc } from "./store.js?v=202612031920";
+import { deleteBtn } from "./views-work.js?v=202612031920";
 
 export const LESSON_BY_ID = Object.fromEntries(LESSONS.map(l => [l.id, l]));
 export function progOf(lid, person) { return state.data.progress.find(p => p.lessonId === lid && p.person === person); }

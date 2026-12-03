@@ -1,9 +1,9 @@
 // Rendering shell and routing (hash based).
-import { FAB_ACTION, TOP, icon, topOf } from "./config.js?v=202612031912";
-import { esc, problemsActive } from "./helpers.js?v=202612031912";
-import { drafts, state } from "./state.js?v=202612031912";
-import { viewGlossary, viewLesson, viewLessons, viewLibrary, viewMap } from "./views-learn.js?v=202612031912";
-import { viewHome, viewIdeasHub, viewLog, viewMeetings, viewProblem, viewTalks, viewTasks } from "./views-work.js?v=202612031912";
+import { FAB_ACTION, TOP, icon, topOf } from "./config.js?v=202612031920";
+import { esc, problemsActive } from "./helpers.js?v=202612031920";
+import { drafts, state } from "./state.js?v=202612031920";
+import { viewGlossary, viewLesson, viewLessons, viewLibrary, viewMap } from "./views-learn.js?v=202612031920";
+import { viewHome, viewIdeasHub, viewLog, viewMeetings, viewProblem, viewTalks, viewTasks } from "./views-work.js?v=202612031920";
 
 export const RENDER = { map: viewMap, lessons: viewLessons, lesson: viewLesson, glossary: viewGlossary, library: viewLibrary, home: viewHome, ideas: viewIdeasHub, problem: viewProblem, talks: viewTalks, meetings: viewMeetings, tasks: viewTasks, log: viewLog };
 

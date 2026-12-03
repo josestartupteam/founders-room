@@ -1,9 +1,9 @@
 // Modal forms: generic form renderer and the field specs for every record type.
-import { CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, TALK_KINDS, TASK_STATUS } from "./config.js?v=202612031912";
-import { EVIDENCE } from "./content/learning.js?v=202612031912";
-import { errText, esc, opts, problemById, rankOf, scoreOf, todayISO, weekStats } from "./helpers.js?v=202612031912";
-import { state } from "./state.js?v=202612031912";
-import { saveDoc } from "./store.js?v=202612031912";
+import { CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, TALK_KINDS, TASK_STATUS } from "./config.js?v=202612031920";
+import { EVIDENCE } from "./content/learning.js?v=202612031920";
+import { errText, esc, opts, problemById, rankOf, scoreOf, todayISO, weekStats } from "./helpers.js?v=202612031920";
+import { state } from "./state.js?v=202612031920";
+import { saveDoc } from "./store.js?v=202612031920";
 
 export let currentSubmit = null;
 export function fieldHTML(f, val) {

@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 STUBS = ROOT / "tests" / "stubs"
 CHROME = sys.argv[1] if len(sys.argv) > 1 else "/usr/bin/google-chrome"
 ROUTES = ["home", "ideas", "problem-p1", "problem-p3", "talks", "meetings", "tasks", "log",
-          "lessons", "map", "glossary", "library", "lesson-l0", "lesson-l3", "lesson-l5", "problems", "research"]
+          "lessons", "map", "glossary", "library", "lesson-l0", "lesson-l3", "lesson-l5", "lesson-l45", "lesson-l6", "lesson-l7", "lesson-l8", "problems", "research"]
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
