@@ -348,14 +348,38 @@ Marc Andreessen: PMF הוא כשאתם בשוק טוב, עם מוצר שמספק
   extra: [{ title: "רשות החדשנות — מסלול תנופה", url: "https://innovationisrael.org.il/programs/%d7%9e%d7%a1%d7%9c%d7%95%d7%9c-%d7%aa%d7%a0%d7%95%d7%a4%d7%94/", minutes: 15, type: "אתר רשמי" }, { title: "YC — מסמכי SAFE הרשמיים", url: "https://www.ycombinator.com/documents", minutes: 20, type: "מסמכים" }],
   task: "בדקו את מסלול תנופה: מה התנאים, מתי מגישים, ומה צריך להראות. כתבו ביומן: האם זה רלוונטי לרעיונות שלנו, ומה חסר לנו כדי להגיש.",
   questions: ["למה לא כדאי לגייס כסף מוקדם מדי?", "מה זה SAFE ו-Valuation Cap, במילים פשוטות?", "מה ההבדל בין מענק להשקעה?"]
+},
+{
+  id: "b1", stage: 1, phase: "B", minutes: 35,
+  title: "סדנה: מזכר עקרונות של שלושת המייסדים",
+  goal: "מהכנה אישית, דרך פגישה של 90 דקות, עד מזכר חתום ורשומות ביומן",
+  source: { title: "YC Startup School — Co-Founders", url: G("YC Startup School co-founder equity split"), minutes: 30, type: "הרצאה" },
+  extra: [],
+  task: "כל אחד ממלא את 7 שאלות ההכנה בכתב ולבד. קובעים פגישת מייסדים של 90 דקות (מנחה ורושם מראש), ופגישת חתימה שבוע אחריה. מתעדים כל החלטה מרכזית ביומן."
+},
+{
+  id: "b2", stage: 2, phase: "B", minutes: 35,
+  title: "סדנה: ספרינט גילוי בעיות של שבועיים",
+  goal: "מ-0 ל-30+ בעיות, דירוג עיוור ו-3 מובילות עם מחקר שולחני",
+  source: { title: "Paul Graham — Schlep Blindness", url: "https://paulgraham.com/schlep.html", minutes: 15, type: "מאמר" },
+  extra: [{ title: "Paul Graham — How to Get Startup Ideas", url: "https://paulgraham.com/startupideas.html", minutes: 40, type: "מאמר" }],
+  task: "מריצים את הספרינט לפי הלוח: שבוע של איסוף (10 בעיות לכל אחד), קיבוץ ורשימה קצרה, דירוג עיוור, פגישת פערים, ומחקר שולחני של בעיה אחת לכל מייסד."
+},
+{
+  id: "b3", stage: 3, phase: "B", minutes: 35,
+  title: "סדנה: 15 הראיונות הראשונים",
+  goal: "גל ראשון של 15 ראיונות על 3 הבעיות, כדי לפסול מהר ולבחור אחת",
+  source: { title: "The Mom Test (Rob Fitzpatrick)", url: "https://www.momtestbook.com/", minutes: 180, type: "ספר" },
+  extra: [{ title: "Steve Blank — Customer Development", url: G("Steve Blank customer development customer discovery"), minutes: 20, type: "מאמר" }],
+  task: "בונים רשימת יעד של כ-65 אנשים, שולחים פניות, וכותבים תסריט לכל בעיה מההשערות. מראיינים בזוגות, ומתעדים באפליקציה תוך 10 דקות. בסוף הגל: פגישת החלטה."
 }
 ];
 
 export const PHASE_B = [
-  { stage: "2", title: "העמקה: גילוי בעיות", when: "שבועות 4–5", goal: "להגיע ל-30–50 בעיות, לקבץ, לדרג ולבחור 3 מובילות", sources: ["Paul Graham — Schlep Blindness", "YC — Startup Ideas (Startup School)"] },
-  { stage: "3", title: "העמקה: 15 שיחות עם לקוחות", when: "שבועות 6–8", goal: "לאמת או לפסול את 3 הבעיות המובילות", sources: ["The Mom Test, כל הספר", "Steve Blank — The Four Steps to the Epiphany (פרקי Customer Discovery)"] },
+  { stage: "1", lesson: "b1", title: "העמקה: הסכם מייסדים", when: "דצמבר 2026", goal: "מזכר עקרונות עכשיו, הסכם מלא עם עורך דין בהקמת החברה", sources: ["Startup School — Co-Founders", "ייעוץ עם עורך דין חברות"] },
+  { stage: "2", lesson: "b2", title: "העמקה: גילוי בעיות", when: "דצמבר 2026 – ינואר 2027", goal: "להגיע ל-30–50 בעיות, לקבץ, לדרג ולבחור 3 מובילות", sources: ["Paul Graham — Schlep Blindness", "YC — Startup Ideas (Startup School)"] },
+  { stage: "3", lesson: "b3", title: "העמקה: גל ראשון של 15 ראיונות", when: "ינואר – מרץ 2027", goal: "לאמת או לפסול את 3 הבעיות המובילות", sources: ["The Mom Test, כל הספר", "Steve Blank — The Four Steps to the Epiphany (פרקי Customer Discovery)"] },
   { stage: "4", title: "העמקה: בניית MVP", when: "אחרי אימות", goal: "MVP ראשון בתוך שבועיים עד ארבעה", sources: ["The Lean Startup", "YC — How to Launch (Again and Again)"] },
-  { stage: "1", title: "העמקה: הסכם מייסדים", when: "דצמבר 2026", goal: "מזכר עקרונות עכשיו, הסכם מלא עם עורך דין בהקמת החברה", sources: ["Startup School — Co-Founders", "ייעוץ עם עורך דין חברות"] },
   { stage: "6", title: "העמקה: הקמת חברה", when: "כשמגיע טריגר", goal: "חברה רשומה, בנק, רואה חשבון ותיקי מס", sources: ["gov.il — רישום חברה", "פגישה עם רואה חשבון"] },
   { stage: "8", title: "העמקה: גיוס ראשון", when: "אחרי לקוחות ראשונים", goal: "בקשת תנופה או גיוס Pre-Seed", sources: ["YC — A Guide to Seed Fundraising", "Venture Deals — Brad Feld"] }
 ];

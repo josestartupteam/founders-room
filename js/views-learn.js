@@ -1,13 +1,17 @@
 // Learning screens: map, lessons (incl. deep lessons and quizzes), glossary, library.
-import { PEOPLE } from "./config.js?v=202612031920";
-import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612031920";
-import { DEEP } from "./content/lessons.js?v=202612031920";
-import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612031920";
-import { checkState, quizState, state } from "./state.js?v=202612031920";
-import { saveDoc } from "./store.js?v=202612031920";
-import { deleteBtn } from "./views-work.js?v=202612031920";
+import { PEOPLE } from "./config.js?v=202612072044";
+import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612072044";
+import { DEEP } from "./content/lessons.js?v=202612072044";
+import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612072044";
+import { checkState, quizState, state } from "./state.js?v=202612072044";
+import { saveDoc } from "./store.js?v=202612072044";
+import { deleteBtn } from "./views-work.js?v=202612072044";
 
 export const LESSON_BY_ID = Object.fromEntries(LESSONS.map(l => [l.id, l]));
+// Where a lesson sits in the program: a phase-A week, or phase B.
+const lessonWhere = l => l.phase === "B" ? "שלב ב'" : "שבוע " + l.week;
+// Reading time: the deep lesson's when one exists, otherwise the short lesson's.
+const lessonMinutes = l => DEEP[l.id] ? DEEP[l.id].minutes : l.minutes;
 export function progOf(lid, person) { return state.data.progress.find(p => p.lessonId === lid && p.person === person); }
 export function lessonState(lid, person) { const p = progOf(lid, person); return p ? (p.applied ? "applied" : p.read ? "read" : "none") : "none"; }
 export function personDone(person) { return LESSONS.filter(l => lessonState(l.id, person) !== "none").length; }
@@ -52,7 +56,7 @@ export function viewMap() {
         ${idx <= curIdx + 1 ? gateList(s) : `<details class="gate-more"><summary>שער המעבר (${s.gate.length} תנאים)</summary>${gateList(s)}</details>`}
         ${s.id === "1" ? `<details class="gate-more"><summary>6 השאלות לשיחת המייסדים</summary><ol class="small">${FOUNDER_QUESTIONS.map(q => `<li>${esc(q)}</li>`).join("")}</ol></details>` : ""}
         <div class="row-actions"><a class="btn small" href="#lesson-${s.lesson}">לשיעור: ${esc(l.title)}</a>${idx !== curIdx ? `<button type="button" class="btn small ghost" data-stage="${s.id}">אנחנו כאן</button>` : ""}</div>
-        ${deep.length ? `<div class="linked">${deep.map(b => `<div class="meta"><span class="chip violet">שלב ב'</span><b style="color:var(--ink)">${esc(b.title)}</b><span>${esc(b.when)}</span></div><p class="small muted">${esc(b.goal)}</p>`).join("")}</div>` : ""}
+        ${deep.length ? `<div class="linked">${deep.map(b => `<div class="meta"><span class="chip violet">שלב ב'</span><b style="color:var(--ink)">${esc(b.title)}</b><span>${esc(b.when)}</span></div><p class="small muted">${esc(b.goal)}</p>${b.lesson ? `<a class="small" href="#lesson-${b.lesson}">לסדנה: ${esc(LESSON_BY_ID[b.lesson].title)}</a>` : ""}`).join("")}</div>` : ""}
       </div></li>`;
   }).join("")}</ol>
   <section class="card parallel"><div class="meta"><span class="chip violet">מסלול מקביל</span><span>תחנה ${PARALLEL.n}</span><span class="num">${pdone}/${PARALLEL.gate.length}</span></div>
@@ -65,22 +69,28 @@ export function viewMap() {
     <div class="card exitpts"><b>נקודות יציאה שנקבעו מראש</b><ul class="small">${EXIT_POINTS.map(e => `<li>${esc(e)}</li>`).join("")}</ul></div></section>`;
 }
 
+function lessonRow(l) {
+  const mine = lessonState(l.id, state.me);
+  const r = (progOf(l.id, state.me) || {}).quiz;
+  return `<a class="card lesson-row" href="#lesson-${l.id}">
+      <span class="lnum">${l.stage}</span>
+      <div style="flex:1;min-width:0"><h3>${esc(l.title)}</h3><p class="small muted">${esc(l.goal)} · כ-${lessonMinutes(l)} דק'${DEEP[l.id] ? " · כולל מבחן" : ""}</p></div>
+      ${r ? `<span class="chip ${r.best >= Math.ceil(r.total * 0.7) ? "accent" : "warn"}">מבחן ${r.best}/${r.total}</span>` : ""}
+      <div class="pstats">${peopleStatus(l.id)}</div>${stateChip(mine)}</a>`;
+}
+function phaseBItem(b) {
+  if (b.lesson) return lessonRow(LESSON_BY_ID[b.lesson]);
+  return `<div class="card"><div class="meta"><span class="chip violet">${esc(b.when)}</span><span>תחנה ${b.stage}</span></div><h3>${esc(b.title)}</h3><p class="small">${esc(b.goal)}</p><p class="small muted">מקורות: ${b.sources.map(esc).join(" · ")}</p></div>`;
+}
 export function viewLessons() {
   const weeks = [1, 2, 3];
   return `${learnTabs()}
-  <div class="view-head"><div><h1>שיעורים</h1><p class="lead">שלב א': התמונה המלאה, 3 שבועות ו-10 שיעורים. כל שיעור: קריאה קצרה ממני, מקור חיצוני אחד, משימה על הסטרטאפ ושאלות סיכום.</p></div></div>
+  <div class="view-head"><div><h1>שיעורים</h1><p class="lead">שלב א': התמונה המלאה, 3 שבועות ו-10 שיעורים. שלב ב': סדנאות מעשיות, שכל אחת נגמרת בתוצר באפליקציה.</p></div></div>
   <div class="prog-grid">${PEOPLE.map(n => { const d = personDone(n); return `<section class="card prog-card"><div class="meta"><span class="avatar-sm">${esc(n[0])}</span><b style="color:var(--ink)">${esc(n)}</b></div><div class="f-bar"><i style="width:${d / LESSONS.length * 100}%"></i></div><p class="small muted num">${d} מתוך ${LESSONS.length} שיעורים</p></section>`; }).join("")}</div>
-  ${weeks.map(w => `<section class="list"><h2 class="section-title">שבוע ${w}</h2>${LESSONS.filter(l => l.week === w).map(l => {
-    const mine = lessonState(l.id, state.me);
-    return `<a class="card lesson-row" href="#lesson-${l.id}">
-      <span class="lnum">${l.stage}</span>
-      <div style="flex:1;min-width:0"><h3>${esc(l.title)}</h3><p class="small muted">${esc(l.goal)} · כ-${DEEP[l.id] ? DEEP[l.id].minutes : l.minutes} דק'${DEEP[l.id] ? " · כולל מבחן" : ""}</p></div>
-      ${(() => { const r = (progOf(l.id, state.me) || {}).quiz; return r ? `<span class="chip ${r.best >= Math.ceil(r.total * 0.7) ? "accent" : "warn"}">מבחן ${r.best}/${r.total}</span>` : ""; })()}
-      <div class="pstats">${peopleStatus(l.id)}</div>${stateChip(mine)}</a>`;
-  }).join("")}</section>`).join("")}
-  <section class="list"><h2 class="section-title">שלב ב': העמקה תוך כדי עשייה</h2>
-    ${PHASE_B.map(b => `<div class="card"><div class="meta"><span class="chip violet">${esc(b.when)}</span><span>תחנה ${b.stage}</span></div><h3>${esc(b.title)}</h3><p class="small">${esc(b.goal)}</p><p class="small muted">מקורות: ${b.sources.map(esc).join(" · ")}</p></div>`).join("")}
-    <p class="small muted">את השיעורים של שלב ב' נכתוב יחד, כל אחד כשמגיעים אליו.</p></section>`;
+  ${weeks.map(w => `<section class="list"><h2 class="section-title">שבוע ${w}</h2>${LESSONS.filter(l => l.week === w).map(lessonRow).join("")}</section>`).join("")}
+  <section class="list"><h2 class="section-title">שלב ב': סדנאות תוך כדי עשייה</h2>
+    ${PHASE_B.map(phaseBItem).join("")}
+    <p class="small muted">את שאר הסדנאות נכתוב כשתגיעו לכל תחנה, על הבעיה האמיתית שבחרתם.</p></section>`;
 }
 
 export function sourceCard(s, main) {
@@ -112,7 +122,7 @@ export function viewDeepLesson(l, D) {
   const idx = LESSONS.indexOf(l), prev = LESSONS[idx - 1], next = LESSONS[idx + 1];
   return `${learnTabs()}
   <article class="lesson">
-    <div class="meta"><a href="#lessons">שיעורים</a><span>›</span><span>שבוע ${l.week} · תחנה ${l.stage}</span><span class="num">כ-${D.minutes} דק' כולל מבחן ומשימה</span></div>
+    <div class="meta"><a href="#lessons">שיעורים</a><span>›</span><span>${lessonWhere(l)} · תחנה ${l.stage}</span><span class="num">כ-${D.minutes} דק' כולל מבחן ומשימה</span></div>
     <h1>${esc(l.title)}</h1>
     <div class="pstats-row">${PEOPLE.map(n => `<span class="meta">${esc(n)} ${stateChip(lessonState(l.id, n))}</span>`).join("")}</div>
     <section class="card objectives"><h2>בסוף השיעור תדע</h2><ul>${D.objectives.map(o => `<li>${esc(o)}</li>`).join("")}</ul>
@@ -141,7 +151,7 @@ export function viewLesson() {
   const others = PEOPLE.filter(n => n !== state.me);
   return `${learnTabs()}
   <article class="lesson">
-    <div class="meta"><a href="#lessons">שיעורים</a><span>›</span><span>שבוע ${l.week} · תחנה ${l.stage}</span><span class="num">כ-${l.minutes} דק'</span></div>
+    <div class="meta"><a href="#lessons">שיעורים</a><span>›</span><span>${lessonWhere(l)} · תחנה ${l.stage}</span><span class="num">כ-${l.minutes} דק'</span></div>
     <h1>${esc(l.title)}</h1>
     <p class="lead">${esc(l.goal)}</p>
     <div class="pstats-row">${PEOPLE.map(n => `<span class="meta">${esc(n)} ${stateChip(lessonState(l.id, n))}</span>`).join("")}</div>
@@ -206,7 +216,7 @@ export function homeCycleCard() {
 export function homeLearnCard() {
   const nx = nextLessonFor(state.me);
   return `<section class="card"><h2>הלמידה</h2>
-    ${nx ? `<p class="small muted">השיעור הבא שלך</p><a class="lesson-next" href="#lesson-${nx.id}"><b>${esc(nx.title)}</b><span class="muted small">שבוע ${nx.week} · כ-${nx.minutes} דק'</span></a>` : `<p>סיימת את כל שיעורי שלב א'. 🎉</p>`}
+    ${nx ? `<p class="small muted">השיעור הבא שלך</p><a class="lesson-next" href="#lesson-${nx.id}"><b>${esc(nx.title)}</b><span class="muted small">${lessonWhere(nx)} · כ-${lessonMinutes(nx)} דק'</span></a>` : `<p>סיימת את כל השיעורים שנכתבו עד עכשיו. 🎉</p>`}
     <div class="list" style="gap:6px">${PEOPLE.map(n => `<div class="f-row"><span class="small">${esc(n)}</span><div class="f-bar"><i style="width:${personDone(n) / LESSONS.length * 100}%"></i></div><b>${personDone(n)}</b></div>`).join("")}</div>
     <div><a class="btn small" href="#map">למפת הדרך</a></div></section>`;
 }

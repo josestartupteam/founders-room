@@ -1,8 +1,8 @@
 // Firestore access: writes, deletes, live listeners and first-run seed data.
-import { render } from "./app.js?v=202612031920";
-import { COLS } from "./config.js?v=202612031920";
-import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, setDoc, writeBatch } from "./firebase.js?v=202612031920";
-import { state } from "./state.js?v=202612031920";
+import { render } from "./app.js?v=202612072044";
+import { COLS } from "./config.js?v=202612072044";
+import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, setDoc, writeBatch } from "./firebase.js?v=202612072044";
+import { state } from "./state.js?v=202612072044";
 
 /** Create or overwrite a document. Without an id, Firestore generates one. Returns the id. */
 export async function saveDoc(col, id, obj) {
