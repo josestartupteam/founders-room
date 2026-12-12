@@ -1,13 +1,13 @@
 // Delegated DOM event handlers (clicks, form submits, inputs).
-import { render } from "./app.js?v=202612121252";
-import { FAB_ACTION, PEOPLE } from "./config.js?v=202612121252";
-import { DEEP } from "./content/lessons.js?v=202612121252";
-import { auth, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612121252";
-import { addOrEdit, closeModal, currentSubmit, openForm, openScore, taskRowHTML } from "./forms.js?v=202612121252";
-import { errText, esc, lsSet, problemById, scoreOf, todayISO } from "./helpers.js?v=202612121252";
-import { checkState, drafts, quizState, state } from "./state.js?v=202612121252";
-import { exportBackup, removeDoc, saveDoc } from "./store.js?v=202612121252";
-import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612121252";
+import { render } from "./app.js?v=202612121641";
+import { FAB_ACTION, PEOPLE } from "./config.js?v=202612121641";
+import { DEEP } from "./content/lessons.js?v=202612121641";
+import { auth, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612121641";
+import { addOrEdit, closeModal, currentSubmit, openForm, openScore, taskRowHTML } from "./forms.js?v=202612121641";
+import { errText, esc, lsSet, problemById, scoreOf, todayISO } from "./helpers.js?v=202612121641";
+import { checkState, drafts, quizState, state } from "./state.js?v=202612121641";
+import { exportBackup, removeDoc, saveDoc } from "./store.js?v=202612121641";
+import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612121641";
 
 export const armed = new Map();
 document.addEventListener("click", async (e) => {

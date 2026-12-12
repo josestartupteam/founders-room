@@ -1,8 +1,8 @@
 // Firestore access: member lookup, writes, deletes and live listeners.
-import { render } from "./app.js?v=202612121252";
-import { COLS, PEOPLE } from "./config.js?v=202612121252";
-import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, setDoc } from "./firebase.js?v=202612121252";
-import { isFounder, state } from "./state.js?v=202612121252";
+import { render } from "./app.js?v=202612121641";
+import { COLS, PEOPLE } from "./config.js?v=202612121641";
+import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, setDoc } from "./firebase.js?v=202612121641";
+import { isFounder, state } from "./state.js?v=202612121641";
 
 /** Create or overwrite a document. Without an id, Firestore generates one. Returns the id. */
 export async function saveDoc(col, id, obj) {
