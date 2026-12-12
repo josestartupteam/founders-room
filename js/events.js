@@ -1,13 +1,13 @@
 // Delegated DOM event handlers (clicks, form submits, inputs).
-import { render } from "./app.js?v=202612072044";
-import { FAB_ACTION, PEOPLE } from "./config.js?v=202612072044";
-import { DEEP } from "./content/lessons.js?v=202612072044";
-import { auth, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612072044";
-import { addOrEdit, closeModal, currentSubmit, openForm, openScore, pickMe, taskRowHTML } from "./forms.js?v=202612072044";
-import { errText, esc, lsSet, problemById, scoreOf, todayISO } from "./helpers.js?v=202612072044";
-import { checkState, drafts, quizState, state } from "./state.js?v=202612072044";
-import { exportBackup, removeDoc, saveDoc } from "./store.js?v=202612072044";
-import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612072044";
+import { render } from "./app.js?v=202612121252";
+import { FAB_ACTION, PEOPLE } from "./config.js?v=202612121252";
+import { DEEP } from "./content/lessons.js?v=202612121252";
+import { auth, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612121252";
+import { addOrEdit, closeModal, currentSubmit, openForm, openScore, taskRowHTML } from "./forms.js?v=202612121252";
+import { errText, esc, lsSet, problemById, scoreOf, todayISO } from "./helpers.js?v=202612121252";
+import { checkState, drafts, quizState, state } from "./state.js?v=202612121252";
+import { exportBackup, removeDoc, saveDoc } from "./store.js?v=202612121252";
+import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612121252";
 
 export const armed = new Map();
 document.addEventListener("click", async (e) => {
@@ -18,13 +18,12 @@ document.addEventListener("click", async (e) => {
   if (!t) return;
   if (t.hasAttribute("data-close")) { closeModal(); return; }
   if (t.hasAttribute("data-delrow")) { const rows = t.closest(".task-rows"); if (rows.children.length > 1) t.closest(".task-row").remove(); else t.closest(".task-row").querySelectorAll("input").forEach(i => i.value = ""); return; }
-  if (t.dataset.act === "me") { pickMe(); return; }
+  if (t.dataset.act === "reset") { await sendReset(t); return; }
   if (t.dataset.act === "out") { await signOut(auth); return; }
   if (t.dataset.act === "backup") { exportBackup(); lsSet("founders-backup-at", String(Date.now())); render(); return; }
   if (t.id === "fab") { const [c, p] = FAB_ACTION[state.view] || ["problems"]; addOrEdit(c, null, p, state.view === "problem" ? state.problemId : undefined); return; }
   const d = t.dataset;
   try {
-    if (d.me) { state.me = d.me; lsSet("founders-me", d.me); closeModal(); render(); return; }
     if (d.scale) { const inp = document.getElementById(d.scale); inp.value = d.v; t.parentElement.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === t))); return; }
     if (d.addrow) { document.getElementById(d.addrow).insertAdjacentHTML("beforeend", taskRowHTML()); document.getElementById(d.addrow).lastElementChild.querySelector("input").focus(); return; }
     if (d.stage !== undefined) { await saveDoc("meta", "journey", { current: d.stage, updatedAt: Date.now(), by: state.me }); return; }
@@ -84,6 +83,24 @@ document.addEventListener("click", async (e) => {
     else { const v = document.getElementById("view"); v.insertAdjacentHTML("afterbegin", `<div class="banner">${esc(errText(err))}</div>`); }
   }
 });
+/** Email a link to set a new password (also used for the first sign-in of a new account).
+ * The message is the same whether or not the address has an account, so the form never reveals who is a member. */
+async function sendReset(btn) {
+  const email = document.getElementById("l-email").value.trim();
+  const msg = document.getElementById("l-msg"), errEl = document.getElementById("l-err");
+  errEl.textContent = ""; msg.textContent = "";
+  if (!email) { errEl.textContent = "כתבו קודם את המייל שלכם."; return; }
+  btn.disabled = true;
+  try {
+    await sendPasswordResetEmail(auth, email);
+    msg.textContent = "אם המייל רשום בחדר המייסדים, נשלח אליו עכשיו קישור לקביעת סיסמה. כדאי לבדוק גם בספאם.";
+  } catch (err) {
+    const c = err && err.code;
+    if (c === "auth/user-not-found") msg.textContent = "אם המייל רשום בחדר המייסדים, נשלח אליו עכשיו קישור לקביעת סיסמה. כדאי לבדוק גם בספאם.";
+    else errEl.textContent = c === "auth/invalid-email" ? "המייל לא תקין." : c === "auth/too-many-requests" ? "יותר מדי ניסיונות. חכו כמה דקות ונסו שוב." : c === "auth/network-request-failed" ? "אין חיבור לאינטרנט." : "לא הצלחנו לשלוח. נסו שוב.";
+  }
+  btn.disabled = false;
+}
 document.addEventListener("submit", async (e) => {
   if (e.target.id !== "login-form") return;
   e.preventDefault();

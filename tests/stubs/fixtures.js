@@ -17,5 +17,10 @@ export const FIXTURES = {
   tasks: [{ id: "t1", title: "משימה", owner: "Jose", status: "todo", meetingId: "w1" }],
   log: [], progress: [], libnotes: [], library: [],
   meta: [{ id: "journey", current: 2 }],
+  members: [
+    { id: "test-user", name: "Jose", role: "founder" },
+    { id: "claude-user", name: "Claude", role: "claude" },
+    { id: "bad-role", name: "Jose", role: "admin" }
+  ],
   gates: []
 };

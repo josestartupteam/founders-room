@@ -1,8 +1,8 @@
-// Firestore access: writes, deletes, live listeners and first-run seed data.
-import { render } from "./app.js?v=202612072044";
-import { COLS } from "./config.js?v=202612072044";
-import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, setDoc, writeBatch } from "./firebase.js?v=202612072044";
-import { state } from "./state.js?v=202612072044";
+// Firestore access: member lookup, writes, deletes and live listeners.
+import { render } from "./app.js?v=202612121252";
+import { COLS, PEOPLE } from "./config.js?v=202612121252";
+import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, setDoc } from "./firebase.js?v=202612121252";
+import { isFounder, state } from "./state.js?v=202612121252";
 
 /** Create or overwrite a document. Without an id, Firestore generates one. Returns the id. */
 export async function saveDoc(col, id, obj) {
@@ -16,36 +16,30 @@ export async function removeDoc(col, id) {
   await deleteDoc(doc(fdb, col, id));
 }
 
-export const SEED = {
-  "problems/example1": {"cluster":"הרשאות ואבטחה","cost":"כמה שעות בחודש, וסיכון אבטחה כשהרשאות נשארות פתוחות","createdAt":1794772600000,"createdBy":"Claude","example":true,"notes":"זו דוגמה לפורמט. אפשר למחוק אותה אחרי שמוסיפים בעיות אמיתיות.","source":"edge","status":"inbox","title":"מעקב אחרי הרשאות בענן","what":"לדעת מי קיבל גישה לאילו מערכות","when":"כשעובד עוזב או מחליף תפקיד","who":"מנהלי IT בחברות של 50–200 עובדים","workaround":"אקסל שמתעדכן ידנית ובדיקה פעם ברבעון"},
-  "tasks/t1": {"createdAt":1794772600000,"createdBy":"Claude","due":"2026-11-29","notes":"מכל 5 המקורות. בלי פתרונות.","owner":"Jose","status":"todo","title":"לאסוף 15 בעיות לתיבה"},
-  "tasks/t2": {"createdAt":1794772600001,"createdBy":"Claude","due":"2026-11-29","notes":"להתחיל ממה שלקוחות בחברת הסייבר התלוננו עליו, ממה שנעשה ידנית, ועל מה שילמו יותר מדי.","owner":"Matan","status":"todo","title":"לאסוף 15 בעיות לתיבה"},
-  "tasks/t3": {"createdAt":1794772600002,"createdBy":"Claude","due":"2026-11-18","notes":"שעה אחת בשבוע. לתעד את ההחלטה ביומן.","owner":"both","status":"todo","title":"לקבוע יום ושעה קבועים לפגישה שבועית"}
-};
-export async function seedOnce() {
-  try {
-    const meta = doc(fdb, "meta", "seed");
-    const snap = await getDoc(meta);
-    if (snap.exists()) return;
-    const batch = writeBatch(fdb);
-    for (const [path, data] of Object.entries(SEED)) { const [c, id] = path.split("/"); batch.set(doc(fdb, c, id), data); }
-    batch.set(meta, { at: Date.now() });
-    await batch.commit();
-  } catch (e) { console.warn("seed skipped", e && e.code); }
+/** The signed-in account's entry in members/{uid}: { name, role }, or null if it is not a member. */
+export async function loadMember(uid) {
+  const snap = await getDoc(doc(fdb, "members", uid));
+  if (!snap.exists()) return null;
+  const m = snap.data();
+  const ok = (m.role === "founder" && PEOPLE.includes(m.name)) || (m.role === "claude" && m.name === "Claude");
+  return ok ? { name: m.name, role: m.role } : null;
 }
 
 export let unsubs = [];
 export function stopListening() { unsubs.forEach(u => u()); unsubs = []; COLS.forEach(c => state.data[c] = []); state.loaded = new Set(); }
 export function startListening() {
   state.mode = "live";
+  state.readOnly = false;
+  // The Claude account can read problems only; listening to anything else would be refused.
+  const cols = isFounder() ? COLS : ["problems"];
   let timer = setTimeout(() => { state.slow = true; render(); }, 10000);
   const confirmed = new Set();
-  COLS.forEach(c => {
+  cols.forEach(c => {
     unsubs.push(onSnapshot(collection(fdb, c), { includeMetadataChanges: true }, snap => {
       state.data[c] = snap.docs.map(d => ({ id: d.id, ...d.data() }));
       state.loaded.add(c);
       if (!snap.metadata.fromCache) confirmed.add(c);
-      if (confirmed.size === COLS.length && timer) { clearTimeout(timer); timer = null; state.slow = false; }
+      if (confirmed.size === cols.length && timer) { clearTimeout(timer); timer = null; state.slow = false; }
       render();
     }, err => {
       state.loaded.add(c);

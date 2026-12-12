@@ -1,9 +1,9 @@
 // Work screens: home, ideas, problem page, talks, meetings, tasks, log.
-import { CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, STATUS, TALK_KINDS, TARGET, TASK_STATUS } from "./config.js?v=202612072044";
-import { COMMIT_LEVELS, EVIDENCE, INTERVIEW_SCRIPT, STAGES } from "./content/learning.js?v=202612072044";
-import { byNewest, daysSince, esc, lsGet, fmtDate, fmtTs, gapsOf, md, problemById, problemTitle, problemsActive, rankOf, safeUrl, scoreOf, stClass, todayISO, valLine, valOf } from "./helpers.js?v=202612072044";
-import { state } from "./state.js?v=202612072044";
-import { currentStage, gateList, homeCycleCard, homeLearnCard } from "./views-learn.js?v=202612072044";
+import { CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, STATUS, TALK_KINDS, TARGET, TASK_STATUS } from "./config.js?v=202612121252";
+import { COMMIT_LEVELS, EVIDENCE, INTERVIEW_SCRIPT, STAGES } from "./content/learning.js?v=202612121252";
+import { byNewest, daysSince, esc, lsGet, fmtDate, fmtTs, gapsOf, md, problemById, problemTitle, problemsActive, rankOf, safeUrl, scoreOf, stClass, todayISO, valLine, valOf } from "./helpers.js?v=202612121252";
+import { isFounder, state } from "./state.js?v=202612121252";
+import { currentStage, gateList, homeCycleCard, homeLearnCard } from "./views-learn.js?v=202612121252";
 
 export function deleteBtn(col, id) { return `<button type="button" class="btn small ghost danger" data-del="${col}" data-id="${esc(id)}">מחיקה</button>`; }
 export function editBtn(col, id) { return `<button type="button" class="btn small ghost" data-edit="${col}" data-id="${esc(id)}">עריכה</button>`; }
@@ -81,13 +81,13 @@ export function viewHome() {
 }
 
 export function ideaRow(p) {
-  const st = p.status || "inbox", mine = scoreOf(p.id, state.me), r = rankOf(p);
+  const st = p.status || "inbox", mine = scoreOf(p.id, state.me), r = rankOf(p), founder = isFounder();
   const nRes = state.data.research.filter(x => x.problemId === p.id).length, v = valOf(p.id);
   return `<a class="card idea-row" href="#problem-${esc(p.id)}">
-    <div class="idea-main"><div class="meta">${p.example ? `<span class="chip ex">דוגמה</span>` : ""}<span class="chip ${stClass(st)}">${STATUS[st]}</span>${p.cluster ? `<span class="chip">${esc(p.cluster)}</span>` : ""}${!mine && st !== "dropped" ? `<span class="chip warn">ממתין לדירוג שלך</span>` : ""}</div>
+    <div class="idea-main"><div class="meta">${p.example ? `<span class="chip ex">דוגמה</span>` : ""}<span class="chip ${stClass(st)}">${STATUS[st]}</span>${p.cluster ? `<span class="chip">${esc(p.cluster)}</span>` : ""}${founder && !mine && st !== "dropped" ? `<span class="chip warn">ממתין לדירוג שלך</span>` : ""}</div>
       <h3>${esc(p.title)}</h3>
       <div class="meta small">${PEOPLE.map(n => `<span class="pstat ${scoreOf(p.id, n) ? "applied" : ""}" title="${esc(n)}">${esc(n[0])}</span>`).join("")}<span>${nRes} פריטי מחקר</span>${v.n ? `<span>${v.n} ראיונות · ${v.commits} מחויבויות</span>` : ""}<span>${esc(p.createdBy || "")}</span></div></div>
-    ${mine && r != null ? `<div class="score-badge"><span class="big">${r.toFixed(1)}</span><small>ממוצע</small></div>` : `<div class="score-badge dim"><span class="big">?</span><small>${mine ? "" : "דרג כדי לראות"}</small></div>`}
+    ${!founder ? "" : mine && r != null ? `<div class="score-badge"><span class="big">${r.toFixed(1)}</span><small>ממוצע</small></div>` : `<div class="score-badge dim"><span class="big">?</span><small>${mine ? "" : "דרג כדי לראות"}</small></div>`}
   </a>`;
 }
 export function viewIdeasHub() {
@@ -109,13 +109,14 @@ export function viewIdeasHub() {
     <div><b class="num">${cnt("short") + cnt("top")}</b><span>רשימה קצרה</span></div><i aria-hidden="true">←</i>
     <div><b class="num">${cnt("top")}</b><span>מובילות</span></div>
   </div>
-  ${filterBar("problems", { all: "פעילות", pending: `ממתינות לדירוג שלי (${pending})`, top: STATUS.top, short: STATUS.short, inbox: STATUS.inbox, dropped: STATUS.dropped })}
+  ${filterBar("problems", { all: "פעילות", ...(isFounder() ? { pending: `ממתינות לדירוג שלי (${pending})` } : {}), top: STATUS.top, short: STATUS.short, inbox: STATUS.inbox, dropped: STATUS.dropped })}
   ${list.length ? `<div class="list">${list.map(ideaRow).join("")}</div>`
     : `<div class="empty"><p>${f === "all" ? "עוד אין בעיות. מקורות לבעיות: מה שהצוות טוב בו, כאב אישי, מה השתנה בעולם, איפה משלמים הרבה, ומטלות מעיקות שאף אחד לא רוצה לפתור." : f === "pending" ? "דירגת את כל הבעיות הפעילות. 👏" : "אין בעיות בסטטוס הזה."}</p>${f === "all" ? `<button type="button" class="btn primary" data-add="problems">הוספת הבעיה הראשונה</button>` : ""}</div>`}`;
 }
 export function viewProblem() {
   const p = problemById(state.problemId);
   if (!p) return `<div class="empty"><p>הבעיה לא נמצאה. אולי היא נמחקה.</p><a class="btn" href="#ideas">לכל הרעיונות</a></div>`;
+  if (!isFounder()) return viewProblemLimited(p);
   const st = p.status || "inbox", mine = scoreOf(p.id, state.me), others = PEOPLE.filter(n => n !== state.me), othersScored = others.filter(n => scoreOf(p.id, n));
   const r = rankOf(p), gaps = gapsOf(p.id);
   const res = state.data.research.filter(x => x.problemId === p.id).sort(byNewest);
@@ -147,6 +148,19 @@ export function viewProblem() {
     ${ints.length ? `<div class="list">${ints.map(t => `<div class="linked"><div class="meta"><span class="num">${fmtDate(t.date)}</span><b style="color:var(--ink)">${esc(t.withWhom || "")}</b>${t.role ? `<span>${esc(t.role)}</span>` : ""}${t.evidence ? `<span class="chip ${COMMIT_LEVELS.includes(t.evidence) ? "accent" : t.evidence === "compliment" ? "bad" : "sky"}">${esc(EVIDENCE[t.evidence] || "")}</span>` : ""}</div>${t.insights ? `<p class="small" style="white-space:pre-wrap">${esc(t.insights)}</p>` : ""}</div>`).join("")}</div>` : ""}
   </section>
   ${decs.length ? `<section class="card"><h2>החלטות ולמידה</h2>${decs.map(l => `<div class="meta"><span class="chip ${l.kind === "learning" ? "warn" : "accent"}">${LOG_KINDS[l.kind] || ""}</span><span class="num">${fmtDate(l.date)}</span><b style="color:var(--ink)">${esc(l.title)}</b></div>`).join("")}</section>` : ""}`;
+}
+
+/** The problem page for the Claude account: the problem itself, editable only if Claude added it. */
+function viewProblemLimited(p) {
+  const st = p.status || "inbox";
+  return `
+  <div class="meta"><a href="#ideas">רעיונות</a><span>›</span><span>${esc(p.title)}</span></div>
+  <section class="card">
+    <div class="meta"><span class="chip ${stClass(st)}">${STATUS[st]}</span><span class="chip">${esc(SOURCES[p.source] || "")}</span>${p.cluster ? `<span class="chip">${esc(p.cluster)}</span>` : ""}<span>${esc(p.createdBy || "")} · ${fmtTs(p.createdAt)}</span></div>
+    <h1>${esc(p.title)}</h1>
+    ${statement(p)}${p.notes ? `<p class="small muted" style="white-space:pre-wrap">${esc(p.notes)}</p>` : ""}
+    ${p.createdBy === state.me && !p.example ? `<div class="row-actions">${editBtn("problems", p.id)}</div>` : ""}
+  </section>`;
 }
 
 export function pips(v) { return `<span class="pips" aria-label="${v || 0} מתוך 5">${[1, 2, 3, 4, 5].map(n => `<i class="${n <= (+v || 0) ? "on" : ""}"></i>`).join("")}</span>`; }

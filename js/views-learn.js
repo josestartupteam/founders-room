@@ -1,11 +1,11 @@
 // Learning screens: map, lessons (incl. deep lessons and quizzes), glossary, library.
-import { PEOPLE } from "./config.js?v=202612072044";
-import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612072044";
-import { DEEP } from "./content/lessons.js?v=202612072044";
-import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612072044";
-import { checkState, quizState, state } from "./state.js?v=202612072044";
-import { saveDoc } from "./store.js?v=202612072044";
-import { deleteBtn } from "./views-work.js?v=202612072044";
+import { PEOPLE } from "./config.js?v=202612121252";
+import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612121252";
+import { DEEP } from "./content/lessons.js?v=202612121252";
+import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612121252";
+import { checkState, quizState, state } from "./state.js?v=202612121252";
+import { saveDoc } from "./store.js?v=202612121252";
+import { deleteBtn } from "./views-work.js?v=202612121252";
 
 export const LESSON_BY_ID = Object.fromEntries(LESSONS.map(l => [l.id, l]));
 // Where a lesson sits in the program: a phase-A week, or phase B.

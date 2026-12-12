@@ -53,7 +53,6 @@ async def main():
                 await route.fulfill(path=str(STUBS / name), content_type="text/javascript")
             await page.route("https://www.gstatic.com/**", stub)
             await page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
-            await page.add_init_script("localStorage.setItem('founders-me','Jose')")
 
             for h in ROUTES:
                 await page.goto(f"{base}#{h}")
@@ -90,6 +89,11 @@ async def main():
             explained = await page.evaluate("document.querySelectorAll('.explain').length")
             check(explained >= 2, f"check/quiz answers not revealed (explanations shown: {explained})")
 
+            # identity comes from the account, not from a picker
+            await page.goto(f"{base}#home"); await page.wait_for_timeout(250)
+            check(await page.evaluate("document.querySelector('[data-who]').textContent.includes('Jose')"), "signed-in name not shown")
+            check(await page.evaluate("!document.querySelector('[data-me]')"), "manual who-am-I picker still present")
+
             # backup download
             await page.goto(f"{base}#home"); await page.wait_for_timeout(250)
             async with page.expect_download() as dl:
@@ -97,6 +101,36 @@ async def main():
             d = await dl.value
             check(d.suggested_filename.startswith("founders-room-backup-"), "backup filename wrong")
             await page.close()
+
+            # the Claude account: ideas only, can add problems, no rating or status moves
+            page = await browser.new_page(viewport=vp)
+            page.on("pageerror", lambda e: errors.append(f"pageerror: {e}"))
+            page.on("console", lambda m: errors.append(f"console: {m.text}") if m.type == "error" else None)
+            await page.route("https://www.gstatic.com/**", stub)
+            await page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
+            await page.add_init_script("window.__uid = 'claude-user'")
+            await page.goto(f"{base}#tasks"); await page.wait_for_timeout(300)
+            check(await page.evaluate("location.hash === '#tasks' && document.querySelector('#view h1').textContent === 'רעיונות'"), "claude: not limited to ideas")
+            check(await page.evaluate("document.querySelectorAll('#btabs a').length") == 1, "claude: expected 1 nav item")
+            await page.goto(f"{base}#problem-p1"); await page.wait_for_timeout(250)
+            check(await page.evaluate("!document.querySelector('[data-score],[data-status],[data-del],[data-add]')"), "claude: founder actions shown on problem page")
+            await page.goto(f"{base}#ideas"); await page.wait_for_timeout(250)
+            await page.click('[data-add="problems"]'); await page.fill('#f-title', 'בעיה ממחקר'); await page.click('#m-form button[type=submit]')
+            await page.wait_for_timeout(200)
+            w = await page.evaluate("window.__writes.filter(w => w.col === 'problems' && w.op === 'set').pop()")
+            check(w and w["data"]["createdBy"] == "Claude" and w["data"]["status"] == "inbox", "claude: new problem not marked as Claude's")
+            await page.close()
+
+            # an account that is not a member (or has an unknown role) gets no data
+            for uid in ("stranger", "bad-role"):
+                page = await browser.new_page(viewport=vp)
+                page.on("pageerror", lambda e: errors.append(f"pageerror: {e}"))
+                await page.route("https://www.gstatic.com/**", stub)
+                await page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
+                await page.add_init_script(f"window.__uid = '{uid}'")
+                await page.goto(f"{base}#ideas"); await page.wait_for_timeout(300)
+                check(await page.evaluate("document.querySelector('#view h1').textContent === 'אין גישה עם החשבון הזה'"), f"{uid}: not shown the no-access screen")
+                await page.close()
         await browser.close()
     srv.shutdown()
     for e in errors:

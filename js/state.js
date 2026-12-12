@@ -1,8 +1,10 @@
 // The single mutable application state object, shared by all modules.
-import { COLS } from "./config.js?v=202612072044";
+import { COLS } from "./config.js?v=202612121252";
 
 export const state = {
-  me: null,
+  me: null, // the signed-in person's name, from members/{uid} ("Jose", "Matan", "Yonatan" or "Claude")
+  role: null, // "founder" | "claude", from members/{uid}
+  denied: false, // signed in, but the account is not a member
   view: "home",
   mode: "loading", // loading | live
   loaded: new Set(),
@@ -13,6 +15,9 @@ export const state = {
   data: Object.fromEntries(COLS.map(c => [c, []])),
   filters: { problems: "all", talks: "all", tasks: "all", research: "all" }
 };
+
+/** Founders use the whole app. The Claude account may only add and edit its own problems. */
+export function isFounder() { return state.role === "founder"; }
 
 // Screen-only state that is never saved to the database.
 /** Unsaved text typed into lesson answers, notes and search, keyed by element id (survives re-render). */

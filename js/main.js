@@ -1,25 +1,33 @@
-// Entry point: restores the chosen person, renders, and reacts to sign-in state.
-import { parseHash, render } from "./app.js?v=202612072044";
-import { PEOPLE } from "./config.js?v=202612072044";
-import { auth, onAuthStateChanged } from "./firebase.js?v=202612072044";
-import { pickMe } from "./forms.js?v=202612072044";
-import { lsGet } from "./helpers.js?v=202612072044";
-import { state } from "./state.js?v=202612072044";
-import "./events.js?v=202612072044";
-import { seedOnce, startListening, stopListening } from "./store.js?v=202612072044";
+// Entry point: renders, and reacts to sign-in state. Identity comes from the signed-in account.
+import { parseHash, render } from "./app.js?v=202612121252";
+import { auth, onAuthStateChanged } from "./firebase.js?v=202612121252";
+import { state } from "./state.js?v=202612121252";
+import "./events.js?v=202612121252";
+import { loadMember, startListening, stopListening } from "./store.js?v=202612121252";
 
-state.me = PEOPLE.includes(lsGet("founders-me")) ? lsGet("founders-me") : null;
 state.view = parseHash();
 render();
 
 onAuthStateChanged(auth, async (u) => {
   stopListening();
   state.user = u || null;
+  state.me = null;
+  state.role = null;
   state.loginErr = "";
+  state.denied = false;
   render();
-  if (u) {
+  if (!u) return;
+  try {
+    const m = await loadMember(u.uid);
+    if (!auth.currentUser || auth.currentUser.uid !== u.uid) return; // signed out or switched while loading
+    if (!m) { state.denied = true; render(); return; }
+    state.me = m.name;
+    state.role = m.role;
+    state.view = parseHash();
     startListening();
-    seedOnce();
-    if (!state.me) pickMe();
+    render();
+  } catch (e) {
+    state.denied = true;
+    render();
   }
 });

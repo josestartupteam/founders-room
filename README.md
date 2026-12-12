@@ -21,9 +21,20 @@ js/views-learn.js       learning screens (map, lessons, quizzes, glossary, libra
 js/app.js               render() and hash routing
 js/events.js            delegated event handlers
 js/content/             learning content (data only, no logic)
+firestore.rules         Firestore security rules (deployed by hand in the Firebase console)
 tests/smoke.py          end-to-end smoke test with Firebase replaced by in-memory stubs
+tests/rules.test.mjs    security-rules tests, run against the Firestore emulator
 tools/                  lint config and release script
 ```
+
+## Accounts and access
+- Every founder has a personal Firebase Auth account (email + password). Sign-up is disabled; accounts are added in the Firebase console.
+- An account gets in only if `members/{uid}` exists with `{ name, role }`. That document is created by hand in the console and can never be written from the app.
+  - `role: "founder"`, `name`: `Jose`, `Matan` or `Yonatan`. Full use of the app. Who added or rated something is taken from the account, never chosen by hand.
+  - `role: "claude"`, `name: "Claude"`. Read problems, add problems marked `createdBy: "Claude"`, edit only those. No ratings, status moves, deletes or other screens.
+- A new account sets its own password from the sign-in screen ("קביעת סיסמה"), which emails a reset link. Nobody else ever knows it.
+- `firestore.rules` checks identity, allowed fields, types and sizes on every write. Personal records (ratings, lesson progress, notes) can be written only by their owner.
+- The web API key is restricted in Google Cloud to `https://josestartupteam.github.io/*` and `https://founders-room-817fe.firebaseapp.com/*` (the second one serves the password-reset page).
 
 ## Code standard
 - **Security first.** Every value from the database goes through `esc()` before it reaches HTML; links go through `safeUrl()` (http/https only); markdown is rendered by `md()`, which escapes first. No inline event handlers, no `eval`, no inline scripts (the CSP blocks them). Access control lives in the Firestore rules, never in the client.
@@ -35,6 +46,9 @@ tools/                  lint config and release script
 2. `python3 tools/release.py` – stamps one version on every local import so a deploy is never a mix of old and new files.
 3. Lint: `npx eslint -c tools/eslint.config.js js` (eslint 9 + `globals`).
 4. Test: `python3 tests/smoke.py` (Python Playwright + Chrome).
+   Rules change: in a folder outside the repo, `npm i firebase-tools @firebase/rules-unit-testing firebase`, then
+   `npx firebase emulators:exec --only firestore --project founders-room-test "node <repo>/tests/rules.test.mjs <repo>/firestore.rules"` (needs Java). Must end with `0 failed`.
+   Then paste `firestore.rules` into Firebase console → Firestore → Rules → Publish.
 5. Commit and push to `main`; GitHub Pages deploys in about a minute. Hard-refresh (Ctrl+Shift+R).
 
 ## Data

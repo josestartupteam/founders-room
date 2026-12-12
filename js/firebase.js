@@ -1,9 +1,10 @@
 // Firebase setup. The only module that talks to the Firebase SDK directly.
-// The web API key below is public by design: access is enforced by Firebase Auth
-// and the Firestore security rules (only signed-in team accounts can read or write).
+// The web API key below is public by design: access is enforced by Firebase Auth and the
+// Firestore security rules (firestore.rules: only accounts listed in members/{uid} get in),
+// and the key itself is restricted to this site's domains in Google Cloud.
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import { initializeAuth, browserLocalPersistence, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import { initializeFirestore, persistentLocalCache, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot, writeBatch } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { initializeAuth, browserLocalPersistence, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { initializeFirestore, persistentLocalCache, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyCp_TJune-tTZlPIUSXHv1PnGp79GfSYmI",
@@ -19,6 +20,7 @@ const app = initializeApp(firebaseConfig);
 // Email/password only, kept signed in on this device. No popup/redirect resolver:
 // we never use social sign-in, so no third-party iframe is loaded.
 export const auth = initializeAuth(app, { persistence: browserLocalPersistence });
+auth.languageCode = "he"; // password emails in Hebrew
 
 // Offline cache when the browser supports it (IndexedDB); otherwise memory only.
 function createDb() {
@@ -27,4 +29,4 @@ function createDb() {
 }
 export const fdb = createDb();
 
-export { onAuthStateChanged, signInWithEmailAndPassword, signOut, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot, writeBatch };
+export { onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot };

@@ -1,0 +1,218 @@
+rules_version = '2';
+
+// Founders Room: Firestore security rules (security stage 2).
+//
+// Who may do what is decided here, never in the client.
+// - Every account must have a document members/{uid} = { name, role }. That document is
+//   created by hand in the Firebase console and can never be written from the app.
+// - role "founder" (Jose, Matan, Yonatan): full use of the app, but a record is always
+//   created in the founder's own name, and personal records (scores, progress, notes) can
+//   only be written by their owner.
+// - role "claude": may read problems and create/update its own problems (createdBy "Claude"),
+//   and nothing else: no scores, no deletes, no status changes, no other collection.
+// - Any other signed-in account (for example the old shared account) gets nothing.
+// Every write is checked for allowed fields, types and sizes.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---- identity ----
+    function memberPath() { return /databases/$(database)/documents/members/$(request.auth.uid); }
+    function isMember() { return request.auth != null && exists(memberPath()); }
+    function member() { return get(memberPath()).data; }
+    function isFounder() {
+      let m = isMember() ? member() : null;
+      return m != null && m.role == 'founder' && m.name in ['Jose', 'Matan', 'Yonatan'];
+    }
+    function isClaude() {
+      let m = isMember() ? member() : null;
+      return m != null && m.role == 'claude' && m.name == 'Claude';
+    }
+    function me() { return member().name; }
+
+    // ---- field helpers (d = incoming data) ----
+    function d() { return request.resource.data; }
+    function only(keys) { return d().keys().hasOnly(keys); }
+    function str(f, max) { return !(f in d()) || (d()[f] is string && d()[f].size() <= max); }
+    function reqStr(f, max) { return f in d() && d()[f] is string && d()[f].size() > 0 && d()[f].size() <= max; }
+    function num(f) { return !(f in d()) || d()[f] is number; }
+    function bool(f) { return !(f in d()) || d()[f] is bool; }
+    function oneOf(f, values) { return !(f in d()) || d()[f] in values; }
+    function list(f, max) { return !(f in d()) || (d()[f] is list && d()[f].size() <= max); }
+    function stamps() { return num('createdAt') && num('updatedAt'); }
+
+    // createdBy is set once, in the writer's own name, and never changes afterwards.
+    function createdByMe() { return d().get('createdBy', null) == me(); }
+    function creatorKept() {
+      return d().get('createdBy', null) == resource.data.get('createdBy', null)
+          && d().get('createdAt', null) == resource.data.get('createdAt', null);
+    }
+    function ownership() { return resource == null ? createdByMe() : creatorKept(); }
+    // Founders' shared records: checked in this order so nothing is evaluated for outsiders.
+    function founderWrite(collection) {
+      return isFounder() && ownership() && (
+           (collection == 'problems' && validProblem())
+        || (collection == 'research' && validResearch())
+        || (collection == 'talks' && validTalk())
+        || (collection == 'tasks' && validTask())
+        || (collection == 'log' && validLog())
+        || (collection == 'library' && validLibrary()));
+    }
+
+    // ---- members: read your own entry, never write from the app ----
+    match /members/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    // ---- problems ----
+    function validProblem() {
+      return only(['title', 'who', 'what', 'when', 'workaround', 'cost', 'source', 'cluster', 'notes',
+                   'status', 'example', 'createdBy', 'createdAt', 'updatedAt'])
+        && reqStr('title', 200)
+        && str('who', 1000) && str('what', 1000) && str('when', 1000) && str('workaround', 2000)
+        && str('cost', 1000) && str('cluster', 100) && str('notes', 5000)
+        && oneOf('source', ['pain', 'edge', 'now', 'spend', 'copy', 'other', ''])
+        && oneOf('status', ['inbox', 'short', 'top', 'dropped'])
+        && bool('example') && str('createdBy', 20) && stamps();
+    }
+    function claudeProblemCreate() {
+      return isClaude() && d().get('createdBy', null) == 'Claude'
+        && d().get('status', null) == 'inbox' && !('example' in d()) && validProblem();
+    }
+    function claudeProblemUpdate() {
+      return isClaude() && resource.data.get('createdBy', null) == 'Claude' && creatorKept()
+        && !('example' in d()) && d().get('status', null) == resource.data.get('status', null)
+        && validProblem();
+    }
+    match /problems/{id} {
+      allow read: if isFounder() || isClaude();
+      allow create: if founderWrite('problems') || claudeProblemCreate();
+      allow update: if founderWrite('problems') || claudeProblemUpdate();
+      allow delete: if isFounder();
+    }
+
+    // ---- scores: one per founder per problem, written only by that founder ----
+    function score(f) { return f in d() && d()[f] is int && d()[f] >= 1 && d()[f] <= 5; }
+    match /scores/{id} {
+      allow read: if isFounder();
+      allow create, update: if isFounder()
+        && only(['problemId', 'person', 'pain', 'freq', 'pay', 'market', 'edge', 'whynow', 'tarpit', 'updatedAt'])
+        && reqStr('problemId', 100) && d().person == me() && id == d().problemId + '__' + me()
+        && score('pain') && score('freq') && score('pay') && score('market') && score('edge')
+        && score('whynow') && score('tarpit') && num('updatedAt');
+      // Deleting a problem removes every founder's score for it.
+      allow delete: if isFounder();
+    }
+
+    // ---- research ----
+    function validResearch() {
+      return only(['problemId', 'kind', 'title', 'url', 'note', 'createdBy', 'createdAt', 'updatedAt'])
+        && reqStr('problemId', 100) && reqStr('title', 300) && str('url', 2000) && str('note', 5000)
+        && oneOf('kind', ['competitor', 'review', 'funding', 'market', 'link', 'insight', 'ai'])
+        && str('createdBy', 20) && stamps();
+    }
+    match /research/{id} {
+      allow read, delete: if isFounder();
+      allow create, update: if founderWrite('research');
+    }
+
+    // ---- talks: customer interviews, advisor/investor talks, weekly meetings ----
+    function validTalk() {
+      return only(['kind', 'date', 'withWhom', 'role', 'problemId', 'summary', 'insights', 'nextSteps',
+                   'pain', 'selfDescribed', 'spends', 'evidence', 'workaround',
+                   'collected', 'decisions', 'blockers', 'energy', 'nextWeek',
+                   'createdBy', 'createdAt', 'updatedAt'])
+        && oneOf('kind', ['customer', 'advisor', 'investor', 'weekly'])
+        && str('date', 10) && str('withWhom', 200) && str('role', 300) && str('problemId', 100)
+        && str('summary', 5000) && str('insights', 5000) && str('nextSteps', 3000) && str('workaround', 3000)
+        && str('collected', 3000) && str('decisions', 5000) && str('blockers', 3000) && str('energy', 3000) && str('nextWeek', 3000)
+        && (!('pain' in d()) || d().pain == '' || (d().pain is number && d().pain >= 1 && d().pain <= 5))
+        && oneOf('selfDescribed', ['yes', 'no']) && oneOf('spends', ['yes', 'no']) && str('evidence', 40)
+        && str('createdBy', 20) && stamps();
+    }
+    match /talks/{id} {
+      allow read, delete: if isFounder();
+      allow create, update: if founderWrite('talks');
+    }
+
+    // ---- tasks ----
+    function validTask() {
+      return only(['title', 'owner', 'due', 'status', 'notes', 'meetingId', 'meetingDate',
+                   'createdBy', 'createdAt', 'updatedAt'])
+        && reqStr('title', 300) && oneOf('owner', ['Jose', 'Matan', 'Yonatan', 'both'])
+        && str('due', 10) && oneOf('status', ['todo', 'doing', 'done']) && str('notes', 3000)
+        && str('meetingId', 100) && str('meetingDate', 10) && str('createdBy', 20) && stamps();
+    }
+    match /tasks/{id} {
+      allow read, delete: if isFounder();
+      allow create, update: if founderWrite('tasks');
+    }
+
+    // ---- decision and learning log ----
+    function validLog() {
+      return only(['kind', 'date', 'title', 'why', 'problemId', 'createdBy', 'createdAt', 'updatedAt'])
+        && oneOf('kind', ['decision', 'learning']) && str('date', 10) && reqStr('title', 300)
+        && str('why', 5000) && str('problemId', 100) && str('createdBy', 20) && stamps();
+    }
+    match /log/{id} {
+      allow read, delete: if isFounder();
+      allow create, update: if founderWrite('log');
+    }
+
+    // ---- library sources ----
+    function validLibrary() {
+      return only(['title', 'url', 'type', 'minutes', 'why', 'createdBy', 'createdAt', 'updatedAt'])
+        && reqStr('title', 300) && str('url', 2000) && str('type', 50) && str('minutes', 10)
+        && str('why', 3000) && str('createdBy', 20) && stamps();
+    }
+    match /library/{id} {
+      allow read, delete: if isFounder();
+      allow create, update: if founderWrite('library');
+    }
+
+    // ---- lesson progress: one per founder per lesson, written only by that founder ----
+    match /progress/{id} {
+      allow read: if isFounder();
+      allow create, update: if isFounder()
+        && only(['lessonId', 'person', 'read', 'applied', 'answers', 'quiz', 'updatedAt'])
+        && reqStr('lessonId', 40) && d().person == me() && id == d().lessonId + '__' + me()
+        && bool('read') && bool('applied') && list('answers', 30)
+        && (!('quiz' in d()) || d().quiz is map) && num('updatedAt');
+      allow delete: if false;
+    }
+
+    // ---- notes on library sources: written and deleted only by their author ----
+    match /libnotes/{id} {
+      allow read: if isFounder();
+      allow create: if isFounder()
+        && only(['sourceId', 'person', 'text', 'createdAt'])
+        && reqStr('sourceId', 100) && d().person == me() && reqStr('text', 2000) && num('createdAt');
+      allow update: if false;
+      allow delete: if isFounder() && resource.data.get('person', null) == me();
+    }
+
+    // ---- shared meta: current roadmap stage and 6-week cycle ----
+    match /meta/{id} {
+      allow read: if isFounder();
+      allow create, update: if isFounder() && id == 'journey'
+        && only(['current', 'updatedAt', 'by']) && (d().current is number || d().current is string)
+        && d().by == me() && num('updatedAt');
+      allow create, update: if isFounder() && id == 'cycle'
+        && only(['goal', 'r1', 'r2', 'r3', 'start', 'updatedAt', 'by'])
+        && reqStr('goal', 300) && str('r1', 300) && str('r2', 300) && str('r3', 300) && str('start', 10)
+        && d().by == me() && num('updatedAt');
+      allow delete: if false;
+    }
+
+    // ---- roadmap gate checklists ----
+    match /gates/{id} {
+      allow read: if isFounder();
+      allow create, update: if isFounder() && id.matches('g[0-9-]{1,10}')
+        && only(['checked', 'updatedAt', 'by']) && list('checked', 30) && d().by == me() && num('updatedAt');
+      allow delete: if false;
+    }
+
+    // Everything else is closed.
+  }
+}

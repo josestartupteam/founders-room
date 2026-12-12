@@ -331,8 +331,7 @@ form{display:flex;flex-direction:column;gap:14px}
 .form-actions{display:flex;gap:8px;flex-wrap:wrap}
 .form-err{color:var(--bad);font-weight:600}
 .form-err:empty{display:none}
-.who-pick{display:flex;gap:12px;flex-wrap:wrap}
-.who-pick button{flex:1;min-width:120px;padding:20px;font-size:1.2rem;border-radius:18px}
+.who,.who:hover{cursor:default;background:transparent;color:var(--muted)}
 @media (prefers-reduced-motion: no-preference){
   .btn,.filters button,nav.tabs a,.card{transition:background .18s,box-shadow .18s,color .18s}
   .sheet{animation:rise .22s ease-out}

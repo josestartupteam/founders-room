@@ -27,8 +27,10 @@ export async function deleteDoc(ref) {
   db[ref.col] = (db[ref.col] || []).filter(d => d.id !== ref.id);
   notify(ref.col);
 }
-export const getDoc = async () => ({ exists: () => true });
-export const writeBatch = () => ({ set() {}, commit: async () => {} });
+export async function getDoc(ref) {
+  const found = (db[ref.col] || []).find(d => d.id === ref.id);
+  return { exists: () => !!found, data: () => { const { id, ...rest } = found; return rest; } };
+}
 export function onSnapshot(ref, opts, cb) {
   (listeners[ref.col] || (listeners[ref.col] = [])).push(cb);
   setTimeout(() => notify(ref.col), 20);

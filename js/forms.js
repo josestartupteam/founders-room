@@ -1,9 +1,9 @@
 // Modal forms: generic form renderer and the field specs for every record type.
-import { CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, TALK_KINDS, TASK_STATUS } from "./config.js?v=202612072044";
-import { EVIDENCE } from "./content/learning.js?v=202612072044";
-import { errText, esc, opts, problemById, rankOf, scoreOf, todayISO, weekStats } from "./helpers.js?v=202612072044";
-import { state } from "./state.js?v=202612072044";
-import { saveDoc } from "./store.js?v=202612072044";
+import { CRITERIA, LOG_KINDS, OWNERS, RESEARCH_KINDS, SOURCES, TALK_KINDS, TASK_STATUS } from "./config.js?v=202612121252";
+import { EVIDENCE } from "./content/learning.js?v=202612121252";
+import { errText, esc, opts, problemById, rankOf, scoreOf, todayISO, weekStats } from "./helpers.js?v=202612121252";
+import { state } from "./state.js?v=202612121252";
+import { saveDoc } from "./store.js?v=202612121252";
 
 export let currentSubmit = null;
 export function fieldHTML(f, val) {
@@ -196,13 +196,4 @@ export function openScore(pid) {
       await saveDoc("scores", pid + "__" + state.me, doc);
     }
   });
-}
-
-export function pickMe() {
-  const m = document.getElementById("modal");
-  m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
-    <div class="sheet-head"><h2 id="m-title">מי עובד עכשיו?</h2>${state.me ? `<button class="icon" type="button" data-close aria-label="סגירה">✕</button>` : ""}</div>
-    <p class="intro">כך נדע מי הוסיף מה ומי דירג מה. הבחירה נשמרת בדפדפן הזה.</p>
-    <div class="who-pick">${PEOPLE.map(n => `<button type="button" class="btn${n === state.me ? " primary" : ""}" data-me="${n}">${n}</button>`).join("")}</div></div>`;
-  m.hidden = false;
 }
