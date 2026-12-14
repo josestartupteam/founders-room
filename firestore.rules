@@ -7,9 +7,10 @@ rules_version = '2';
 //   created by hand in the Firebase console and can never be written from the app.
 // - role "founder" (Jose, Matan, Yonatan): full use of the app, but a record is always
 //   created in the founder's own name, and personal records (scores, progress, notes) can
-//   only be written by their owner.
-// - role "claude": may read problems and create/update its own problems (createdBy "Claude"),
-//   and nothing else: no scores, no deletes, no status changes, no other collection.
+//   only be written by their owner. Ratings are sealed: see "sealed blind rating" below.
+// - role "claude": may read problems, create/update its own problems (createdBy "Claude"), and
+//   write and read its own rating (scores/<problemId>__Claude). Nothing else: no deletes, no status
+//   changes, no other collection, and never the founders' scores.
 // - Any other signed-in account (for example the old shared account) gets nothing.
 // Every write is checked for allowed fields, types and sizes.
 
@@ -92,17 +93,65 @@ service cloud.firestore {
       allow delete: if isFounder();
     }
 
-    // ---- scores: one per founder per problem, written only by that founder ----
+    // ---- sealed blind rating ----
+    // scores/{problemId}__{name}: one score per rater (the three founders and Claude) per problem.
+    // rated/{problemId}__{name}: a public marker that the rater has rated, without the score.
+    // A score and its marker are always written together in one batch (each requires the other).
+    // Who may read a score:
+    //   - its owner, always;
+    //   - a founder reading another founder's score, only after they rated that problem themselves;
+    //   - a founder reading Claude's score, only after all three founders rated that problem.
+    //   - Claude never reads the founders' scores.
+    // A score may be edited after the scores are revealed; createdAt never changes, so the app
+    // can show that it was changed. Scores and markers are deleted only together with their problem.
+    function founderNames() { return ['Jose', 'Matan', 'Yonatan']; }
+    function isRater() { return isFounder() || isClaude(); }
+    function problemPath(pid) { return /databases/$(database)/documents/problems/$(pid); }
+    function scorePath(pid, name) { return /databases/$(database)/documents/scores/$(pid + '__' + name); }
+    function ratedPath(pid, name) { return /databases/$(database)/documents/rated/$(pid + '__' + name); }
+    // A rating id is "<problemId>__<name>" with a plain problem id, so it always splits into two parts.
+    function idParts(id) { return id.split('__'); }
+    function validRatingId(id) {
+      return idParts(id).size() == 2 && idParts(id)[0].matches('[A-Za-z0-9]{1,100}')
+        && idParts(id)[1] == me() && d().problemId == idParts(id)[0] && d().person == me();
+    }
     function score(f) { return f in d() && d()[f] is int && d()[f] >= 1 && d()[f] <= 5; }
-    match /scores/{id} {
-      allow read: if isFounder();
-      allow create, update: if isFounder()
-        && only(['problemId', 'person', 'pain', 'freq', 'pay', 'market', 'edge', 'whynow', 'tarpit', 'updatedAt'])
-        && reqStr('problemId', 100) && d().person == me() && id == d().problemId + '__' + me()
+    function validScore(id) {
+      return isRater()
+        && only(['problemId', 'person', 'pain', 'freq', 'pay', 'market', 'edge', 'whynow', 'tarpit', 'createdAt', 'updatedAt'])
+        && validRatingId(id)
         && score('pain') && score('freq') && score('pay') && score('market') && score('edge')
-        && score('whynow') && score('tarpit') && num('updatedAt');
-      // Deleting a problem removes every founder's score for it.
-      allow delete: if isFounder();
+        && score('whynow') && score('tarpit') && stamps()
+        && existsAfter(ratedPath(idParts(id)[0], me()));
+    }
+    function canSeeScore(id) {
+      let parts = idParts(id);
+      return parts.size() == 2 && (
+           (isRater() && parts[1] == me())
+        || (isFounder() && parts[1] in founderNames() && exists(scorePath(parts[0], me())))
+        || (isFounder() && parts[1] == 'Claude'
+            && exists(scorePath(parts[0], 'Jose')) && exists(scorePath(parts[0], 'Matan'))
+            && exists(scorePath(parts[0], 'Yonatan'))));
+    }
+    function goneWithProblem(id) {
+      return isFounder() && idParts(id).size() == 2 && !existsAfter(problemPath(idParts(id)[0]));
+    }
+    match /scores/{id} {
+      // Reading one score: decided by the document id only, so a not-yet-existing score can be watched.
+      allow get: if canSeeScore(id);
+      // Listing: only a query limited to your own scores (where person == your name).
+      allow list: if isRater() && resource.data.person == me();
+      allow create: if validScore(id) && d().createdAt is number
+        && exists(problemPath(idParts(id)[0]));
+      allow update: if validScore(id) && d().get('createdAt', null) == resource.data.get('createdAt', null);
+      allow delete: if goneWithProblem(id);
+    }
+    match /rated/{id} {
+      allow read: if isFounder();
+      allow create, update: if isRater() && only(['problemId', 'person', 'updatedAt'])
+        && validRatingId(id) && num('updatedAt')
+        && existsAfter(scorePath(idParts(id)[0], me()));
+      allow delete: if goneWithProblem(id);
     }
 
     // ---- research ----

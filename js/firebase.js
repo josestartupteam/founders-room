@@ -4,7 +4,7 @@
 // and the key itself is restricted to this site's domains in Google Cloud.
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { initializeAuth, browserLocalPersistence, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import { initializeFirestore, persistentLocalCache, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { initializeFirestore, persistentLocalCache, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot, query, where, writeBatch } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyCp_TJune-tTZlPIUSXHv1PnGp79GfSYmI",
@@ -29,4 +29,4 @@ function createDb() {
 }
 export const fdb = createDb();
 
-export { onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot };
+export { onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, collection, doc, setDoc, deleteDoc, getDoc, onSnapshot, query, where, writeBatch };

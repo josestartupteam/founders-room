@@ -1,12 +1,12 @@
 // Delegated DOM event handlers (clicks, form submits, inputs).
 import { render } from "./app.js?v=202612121641";
-import { FAB_ACTION, PEOPLE } from "./config.js?v=202612121641";
+import { FAB_ACTION } from "./config.js?v=202612121641";
 import { DEEP } from "./content/lessons.js?v=202612121641";
 import { auth, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612121641";
 import { addOrEdit, closeModal, currentSubmit, openForm, openScore, taskRowHTML } from "./forms.js?v=202612121641";
-import { errText, esc, lsSet, problemById, scoreOf, todayISO } from "./helpers.js?v=202612121641";
+import { errText, esc, lsSet, problemById, todayISO } from "./helpers.js?v=202612121641";
 import { checkState, drafts, quizState, state } from "./state.js?v=202612121641";
-import { exportBackup, removeDoc, saveDoc } from "./store.js?v=202612121641";
+import { deleteProblem, exportBackup, removeDoc, saveDoc } from "./store.js?v=202612121641";
 import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612121641";
 
 export const armed = new Map();
@@ -74,8 +74,8 @@ document.addEventListener("click", async (e) => {
         return;
       }
       clearTimeout(armed.get(key)); armed.delete(key);
-      await removeDoc(d.del, d.id);
-      if (d.del === "problems") { for (const n of PEOPLE) { if (scoreOf(d.id, n)) await removeDoc("scores", d.id + "__" + n); } if (state.view === "problem") location.hash = "ideas"; }
+      if (d.del === "problems") { await deleteProblem(d.id); if (state.view === "problem") location.hash = "ideas"; }
+      else await removeDoc(d.del, d.id);
       return;
     }
   } catch (err) {

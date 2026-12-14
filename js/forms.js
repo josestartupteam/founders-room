@@ -3,7 +3,7 @@ import { CRITERIA, LOG_KINDS, OWNERS, RESEARCH_KINDS, SOURCES, TALK_KINDS, TASK_
 import { EVIDENCE } from "./content/learning.js?v=202612121641";
 import { errText, esc, opts, problemById, rankOf, scoreOf, todayISO, weekStats } from "./helpers.js?v=202612121641";
 import { state } from "./state.js?v=202612121641";
-import { saveDoc } from "./store.js?v=202612121641";
+import { saveDoc, saveRating } from "./store.js?v=202612121641";
 
 export let currentSubmit = null;
 export function fieldHTML(f, val) {
@@ -184,16 +184,21 @@ export function addOrEdit(col, id, preset, pid) {
 
 export function openScore(pid) {
   const p = problemById(pid); if (!p) return;
-  const mine = scoreOf(pid, state.me) || {};
+  const existing = scoreOf(pid, state.me);
+  const mine = existing || {};
   openForm({
     title: "דירוג: " + p.title,
-    intro: `מדרג/ת כ-${esc(state.me)}. דרגו לבד, בלי להתייעץ. אחרי שכולכם מדרגים, הפערים הגדולים יופיעו ותוכלו לדבר עליהם.`,
+    intro: `מדרג/ת כ-${esc(state.me)}. דרגו לבד, בלי להתייעץ. הציונים של האחרים נחשפים לך רק אחרי שתשמור את שלך, ושלך נחשף להם רק אחרי שידרגו.`,
     fields: CRITERIA.map(([k, l, h]) => ({ id: k, label: l, type: "scale", hint: h, req: true })),
     values: mine,
     onSubmit: async (vals) => {
-      const doc = { problemId: pid, person: state.me, updatedAt: Date.now() };
+      const now = Date.now();
+      const doc = { problemId: pid, person: state.me, updatedAt: now };
+      // createdAt is set once and never changes (the rules enforce it), so an edit after the reveal shows.
+      // Ratings saved before sealed rating have no createdAt and keep none.
+      if (!existing) doc.createdAt = now; else if (existing.createdAt != null) doc.createdAt = existing.createdAt;
       CRITERIA.forEach(([k]) => doc[k] = +vals[k]);
-      await saveDoc("scores", pid + "__" + state.me, doc);
+      await saveRating(doc);
     }
   });
 }

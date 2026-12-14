@@ -1,6 +1,8 @@
 // Static configuration: people, statuses, scoring criteria, navigation and icons.
 
 export const PEOPLE = ["Jose", "Matan", "Yonatan"];
+/** The Claude account rates too, but its score is kept apart: never in the average or the top problems. */
+export const CLAUDE = "Claude";
 export const OWNERS = { Jose: "Jose", Matan: "Matan", Yonatan: "Yonatan", both: "כולנו" };
 export const SOURCES = { pain: "כאב אישי", edge: "יתרון לא הוגן", now: "למה עכשיו", spend: "איפה משלמים הרבה", copy: "מודל שעבד במקום אחר", other: "אחר" };
 export const STATUS = { inbox: "בתיבה", short: "רשימה קצרה", top: "3 המובילות", dropped: "נפסלה" };
@@ -17,7 +19,7 @@ export const RESEARCH_KINDS = { competitor: "מתחרה", review: "ביקורו�
 export const TALK_KINDS = { customer: "לקוח פוטנציאלי", advisor: "יועץ / מנטור", investor: "משקיע", weekly: "פגישה שבועית" };
 export const TASK_STATUS = { todo: "לביצוע", doing: "בעבודה", done: "בוצע" };
 export const LOG_KINDS = { decision: "החלטה", learning: "למידה" };
-export const COLS = ["problems", "scores", "research", "talks", "tasks", "log", "progress", "libnotes", "library", "meta", "gates"];
+export const COLS = ["problems", "scores", "rated", "research", "talks", "tasks", "log", "progress", "libnotes", "library", "meta", "gates"];
 export const TARGET = 40;
 
 export const VIEWS = {

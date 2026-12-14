@@ -1,5 +1,5 @@
 // Pure helpers: HTML escaping, dates, scoring math, markdown rendering, error messages.
-import { CRITERIA, PEOPLE } from "./config.js?v=202612121641";
+import { CLAUDE, CRITERIA, PEOPLE } from "./config.js?v=202612121641";
 import { COMMIT_LEVELS } from "./content/learning.js?v=202612121641";
 import { state } from "./state.js?v=202612121641";
 
@@ -18,14 +18,25 @@ export function problemTitle(id) { const p = problemById(id); return p ? p.title
 export function stClass(st) { return { inbox: "sky", short: "warn", top: "accent", dropped: "bad" }[st] || ""; }
 export function opts(map, sel) { return Object.entries(map).map(([k, v]) => `<option value="${esc(k)}"${k === sel ? " selected" : ""}>${esc(v)}</option>`).join(""); }
 
+/** A rating I may read: my own, or one the rules revealed to me (see "sealed blind rating" in firestore.rules). */
 export function scoreOf(pid, person) { return state.data.scores.find(s => s.problemId === pid && s.person === person); }
+/** Whether someone rated a problem. Visible to everyone, even while the score itself is still sealed. */
+export function hasRated(pid, person) {
+  return !!scoreOf(pid, person) || state.data.rated.some(r => r.problemId === pid && r.person === person);
+}
+/** Claude's rating, once all three founders rated the problem. Never part of the average. */
+export function claudeScoreOf(pid) { return scoreOf(pid, CLAUDE); }
+/** True when a rating was changed after it was first saved (older ratings have no createdAt). */
+export function wasEdited(s) { return !!(s && s.createdAt && s.updatedAt && s.updatedAt - s.createdAt > 60000); }
 export function totalOf(s) {
   if (!s) return null;
   let sum = 0, w = 0;
   for (const [k, , , wt] of CRITERIA) { const v = +s[k] || 0; if (v > 0) { sum += v * wt; w += wt; } }
   return w ? sum / w : null;
 }
+/** The founders' average for a problem. Claude's score is never included. Only after I rated it myself. */
 export function rankOf(p) {
+  if (!scoreOf(p.id, state.me)) return null;
   const t = PEOPLE.map(n => totalOf(scoreOf(p.id, n))).filter(x => x != null);
   return t.length ? t.reduce((a, b) => a + b, 0) / t.length : null;
 }

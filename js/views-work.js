@@ -1,7 +1,7 @@
 // Work screens: home, ideas, problem page, talks, meetings, tasks, log.
-import { CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, STATUS, TALK_KINDS, TARGET, TASK_STATUS } from "./config.js?v=202612121641";
+import { CLAUDE, CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, STATUS, TALK_KINDS, TARGET, TASK_STATUS } from "./config.js?v=202612121641";
 import { COMMIT_LEVELS, EVIDENCE, INTERVIEW_SCRIPT, STAGES } from "./content/learning.js?v=202612121641";
-import { byNewest, daysSince, esc, lsGet, fmtDate, fmtTs, gapsOf, md, problemById, problemTitle, problemsActive, rankOf, safeUrl, scoreOf, stClass, todayISO, valLine, valOf } from "./helpers.js?v=202612121641";
+import { byNewest, claudeScoreOf, daysSince, esc, lsGet, fmtDate, fmtTs, gapsOf, hasRated, md, problemById, problemTitle, problemsActive, rankOf, safeUrl, scoreOf, stClass, todayISO, totalOf, valLine, valOf, wasEdited } from "./helpers.js?v=202612121641";
 import { isFounder, state } from "./state.js?v=202612121641";
 import { currentStage, gateList, homeCycleCard, homeLearnCard } from "./views-learn.js?v=202612121641";
 
@@ -19,7 +19,7 @@ export function statement(p) {
 export function nextStep() {
   const P = problemsActive().filter(p => p.status !== "dropped");
   const n = problemsActive().length;
-  const bothScored = P.filter(p => PEOPLE.every(x => scoreOf(p.id, x))).length;
+  const bothScored = P.filter(p => PEOPLE.every(x => hasRated(p.id, x))).length;
   const short = P.filter(p => p.status === "short" || p.status === "top").length;
   const top = P.filter(p => p.status === "top").length;
   if (n < 30) return { stage: "תחנה 2 · איסוף", text: `אספו עוד ${30 - n} בעיות לפחות. בלי לסנן, בלי לשפוט, ובלי לחשוב על פתרונות. היעד: 30 עד 50 בשבועיים.`, href: "#ideas", cta: "לרעיונות" };
@@ -75,7 +75,7 @@ export function viewHome() {
     ${homeLearnCard()}
     ${homeCycleCard()}
     <section class="card"><h2>המשימות שלי</h2>${myTasks.length ? `<div class="list">${myTasks.slice(0, 6).map(t => `<div class="meta"><span class="chip ${t.status === "doing" ? "accent" : ""}">${TASK_STATUS[t.status] || ""}</span><span style="color:var(--ink)">${esc(t.title)}</span>${t.due ? `<span class="num">${fmtDate(t.due)}</span>` : ""}</div>`).join("")}</div>` : `<p class="muted">אין משימות פתוחות.</p>`}<div><a href="#tasks" class="btn small">לכל המשימות</a></div></section>
-    <section class="card"><h2>הבעיות המובילות</h2>${ranked.length ? `<ol class="list" style="margin:0;padding-inline-start:20px">${ranked.map(p => `<li><a href="#problem-${esc(p.id)}"><b>${esc(p.title)}</b></a> <span class="muted num">${rankOf(p).toFixed(1)}</span></li>`).join("")}</ol>` : `<p class="muted">עוד לא דירגתם בעיות.</p>`}<div><a href="#ideas" class="btn small">לרעיונות</a></div></section>
+    <section class="card"><h2>הבעיות המובילות</h2><p class="small muted">מתוך הבעיות שכבר דירגת. ממוצע המייסדים בלבד.</p>${ranked.length ? `<ol class="list" style="margin:0;padding-inline-start:20px">${ranked.map(p => `<li><a href="#problem-${esc(p.id)}"><b>${esc(p.title)}</b></a> <span class="muted num">${rankOf(p).toFixed(1)}</span></li>`).join("")}</ol>` : `<p class="muted">עוד לא דירגתם בעיות.</p>`}<div><a href="#ideas" class="btn small">לרעיונות</a></div></section>
   </div>
   ${backupCard()}`;
 }
@@ -86,7 +86,7 @@ export function ideaRow(p) {
   return `<a class="card idea-row" href="#problem-${esc(p.id)}">
     <div class="idea-main"><div class="meta">${p.example ? `<span class="chip ex">דוגמה</span>` : ""}<span class="chip ${stClass(st)}">${STATUS[st]}</span>${p.cluster ? `<span class="chip">${esc(p.cluster)}</span>` : ""}${founder && !mine && st !== "dropped" ? `<span class="chip warn">ממתין לדירוג שלך</span>` : ""}</div>
       <h3>${esc(p.title)}</h3>
-      <div class="meta small">${PEOPLE.map(n => `<span class="pstat ${scoreOf(p.id, n) ? "applied" : ""}" title="${esc(n)}">${esc(n[0])}</span>`).join("")}<span>${nRes} פריטי מחקר</span>${v.n ? `<span>${v.n} ראיונות · ${v.commits} מחויבויות</span>` : ""}<span>${esc(p.createdBy || "")}</span></div></div>
+      <div class="meta small">${[...PEOPLE, CLAUDE].map(n => `<span class="pstat ${hasRated(p.id, n) ? "applied" : ""}" title="${esc(n)} ${hasRated(p.id, n) ? "דירג" : "עוד לא דירג"}">${esc(n[0])}</span>`).join("")}<span>${nRes} פריטי מחקר</span>${v.n ? `<span>${v.n} ראיונות · ${v.commits} מחויבויות</span>` : ""}<span>${esc(p.createdBy || "")}</span></div></div>
     ${!founder ? "" : mine && r != null ? `<div class="score-badge"><span class="big">${r.toFixed(1)}</span><small>ממוצע</small></div>` : `<div class="score-badge dim"><span class="big">?</span><small>${mine ? "" : "דרג כדי לראות"}</small></div>`}
   </a>`;
 }
@@ -117,7 +117,7 @@ export function viewProblem() {
   const p = problemById(state.problemId);
   if (!p) return `<div class="empty"><p>הבעיה לא נמצאה. אולי היא נמחקה.</p><a class="btn" href="#ideas">לכל הרעיונות</a></div>`;
   if (!isFounder()) return viewProblemLimited(p);
-  const st = p.status || "inbox", mine = scoreOf(p.id, state.me), others = PEOPLE.filter(n => n !== state.me), othersScored = others.filter(n => scoreOf(p.id, n));
+  const st = p.status || "inbox", mine = scoreOf(p.id, state.me), others = PEOPLE.filter(n => n !== state.me), othersScored = others.filter(n => hasRated(p.id, n));
   const r = rankOf(p), gaps = gapsOf(p.id);
   const res = state.data.research.filter(x => x.problemId === p.id).sort(byNewest);
   const ints = state.data.talks.filter(x => x.problemId === p.id && x.kind !== "weekly").sort((a, b) => (b.date || "").localeCompare(a.date || ""));
@@ -133,11 +133,13 @@ export function viewProblem() {
     <div class="row-actions">${moves}${editBtn("problems", p.id)}${deleteBtn("problems", p.id)}</div>
   </section>
   <section class="card"><div class="idea-top"><h2>דירוג עיוור</h2><button type="button" class="btn small ${mine ? "" : "primary"}" data-score="${esc(p.id)}">${mine ? "עדכון הדירוג שלי" : "לדרג"}</button></div>
-    <div class="meta">${PEOPLE.map(n => `<span>${esc(n)} ${scoreOf(p.id, n) ? "דירג ✓" : "עוד לא דירג"}</span>`).join(" · ")}</div>
-    ${mine ? `<div class="crit" style="--n:${PEOPLE.length}"><span class="h">קריטריון</span>${PEOPLE.map(n => `<span class="h">${esc(n)}</span>`).join("")}
-      ${CRITERIA.map(([k, l, , w]) => `<span>${l} <span class="muted small">×${w}</span></span>${PEOPLE.map(n => { const s = scoreOf(p.id, n); return s ? pips(s[k]) : `<span class="muted small">—</span>`; }).join("")}`).join("")}</div>`
+    <div class="meta">${PEOPLE.map(n => `<span>${esc(n)} ${hasRated(p.id, n) ? "דירג ✓" : "עוד לא דירג"}</span>`).join(" · ")}</div>
+    ${mine ? `<div class="crit" style="--n:${PEOPLE.length}"><span class="h">קריטריון</span>${PEOPLE.map(n => `<span class="h">${esc(n)}${wasEdited(scoreOf(p.id, n)) ? ` <span title="הדירוג עודכן אחרי שנשמר לראשונה">✎</span>` : ""}</span>`).join("")}
+      ${CRITERIA.map(([k, l, , w]) => `<span>${l} <span class="muted small">×${w}</span></span>${PEOPLE.map(n => { const s = scoreOf(p.id, n); return s ? pips(s[k]) : `<span class="muted small">—</span>`; }).join("")}`).join("")}</div>
+      ${PEOPLE.some(n => wasEdited(scoreOf(p.id, n))) ? `<p class="small muted">✎ הדירוג עודכן אחרי שנשמר לראשונה.</p>` : ""}`
       : `<p class="small muted">${othersScored.length ? `${esc(othersScored.join(" ו-"))} כבר ${othersScored.length > 1 ? "דירגו" : "דירג"}. ` : ""}הציונים של השותפים נחשפים אחרי שתדרג בעצמך.</p>`}
     ${mine && gaps.length ? `<div class="gap-note"><b>פער של יותר מ-2 נקודות:</b> ${gaps.map(esc).join(" · ")}. נושא לפגישה השבועית.</div>` : ""}
+    ${claudeBlock(p.id)}
   </section>
   <section class="card"><div class="idea-top"><h2>מחקר שולחני</h2><button type="button" class="btn small" data-add="research" data-pid="${esc(p.id)}">פריט מחקר</button></div>
     <div class="meta">${checklist.map(k => { const has = res.some(x => x.kind === k); return `<span class="chip ${has ? "accent" : ""}">${has ? "✓ " : ""}${RESEARCH_KINDS[k]}</span>`; }).join("")}</div>
@@ -151,8 +153,22 @@ export function viewProblem() {
 }
 
 /** The problem page for the Claude account: the problem itself, editable only if Claude added it. */
+/** Claude's separate rating on a founder's problem page: sealed until all three founders rated, never in the average. */
+function claudeBlock(pid) {
+  const s = claudeScoreOf(pid), total = totalOf(s);
+  if (s) {
+    return `<div class="claude-score"><div class="idea-top"><b>הדירוג של Claude</b><span class="chip violet num">${total != null ? total.toFixed(1) : "—"}</span></div>
+      <p class="small muted">דעה נפרדת להשוואה. לא נכנס לממוצע ולא לבחירת המובילות.</p>
+      <div class="crit" style="--n:1"><span class="h">קריטריון</span><span class="h">Claude</span>${CRITERIA.map(([k, l]) => `<span>${l}</span>${pips(s[k])}`).join("")}</div></div>`;
+  }
+  const text = hasRated(pid, CLAUDE)
+    ? "Claude דירג. הציון שלו ייחשף אחרי ששלושתכם תדרגו, והוא לא נכנס לממוצע."
+    : "Claude עוד לא דירג את הבעיה הזו.";
+  return `<p class="small muted">${text}</p>`;
+}
+
 function viewProblemLimited(p) {
-  const st = p.status || "inbox";
+  const st = p.status || "inbox", mine = scoreOf(p.id, state.me);
   return `
   <div class="meta"><a href="#ideas">רעיונות</a><span>›</span><span>${esc(p.title)}</span></div>
   <section class="card">
@@ -160,7 +176,11 @@ function viewProblemLimited(p) {
     <h1>${esc(p.title)}</h1>
     ${statement(p)}${p.notes ? `<p class="small muted" style="white-space:pre-wrap">${esc(p.notes)}</p>` : ""}
     ${p.createdBy === state.me && !p.example ? `<div class="row-actions">${editBtn("problems", p.id)}</div>` : ""}
-  </section>`;
+  </section>
+  ${p.example ? "" : `<section class="card"><div class="idea-top"><h2>הדירוג שלי</h2><button type="button" class="btn small ${mine ? "" : "primary"}" data-score="${esc(p.id)}">${mine ? "עדכון הדירוג שלי" : "לדרג"}</button></div>
+    <p class="small muted">הדירוג שלך נשמר בנפרד: הוא לא נכנס לממוצע של המייסדים, והם רואים אותו רק אחרי ששלושתם דירגו.</p>
+    ${mine ? `<div class="crit" style="--n:1"><span class="h">קריטריון</span><span class="h">${esc(state.me)}</span>${CRITERIA.map(([k, l]) => `<span>${l}</span>${pips(mine[k])}`).join("")}</div>` : ""}
+  </section>`}`;
 }
 
 export function pips(v) { return `<span class="pips" aria-label="${v || 0} מתוך 5">${[1, 2, 3, 4, 5].map(n => `<i class="${n <= (+v || 0) ? "on" : ""}"></i>`).join("")}</span>`; }

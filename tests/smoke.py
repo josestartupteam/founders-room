@@ -78,10 +78,35 @@ async def main():
             writes = await page.evaluate("window.__writes.filter(w => w.col === 'problems' && w.id === 'p1')")
             check(writes and writes[-1]["data"]["status"] == "short" and "id" not in writes[-1]["data"], "status move not saved correctly")
 
-            # two-step delete
+            # sealed rating: p1 rated by everyone, so partners' and Claude's scores are shown, Claude's apart
+            await page.goto(f"{base}#problem-p1"); await page.wait_for_timeout(250)
+            check(await page.evaluate("!!document.querySelector('.claude-score')"), "p1: Claude's score not shown after all three rated")
+            # the average is the founders' only (with Claude's 1s it would be 2.9)
+            check(await page.evaluate("document.querySelector('#view .score-badge .big').textContent") == "3.6", "p1: average includes Claude or is wrong")
+            check(await page.evaluate("document.querySelector('.crit').textContent.includes('✎')"), "p1: edited rating not marked")
+            check(await page.evaluate("window.__writes.some(w => w.op === 'set' && w.col === 'rated' && w.id === 'p1__Jose')"), "legacy rating: missing marker not written")
+            # p2: only Matan rated. Jose sees that he rated, but not his score, and does not even ask for it
+            await page.goto(f"{base}#problem-p2"); await page.wait_for_timeout(250)
+            check(await page.evaluate("!document.querySelector('#view .crit') && document.querySelector('#view').textContent.includes('Matan כבר דירג')"), "p2: sealed state wrong")
+            check(await page.evaluate("!(window.__docWatches || []).includes('scores/p2__Matan')"), "p2: partner's sealed score was requested")
+            # rate p2: score and marker go in one batch, createdAt is set, then partners' scores open
+            await page.click('[data-score="p2"]'); await page.wait_for_timeout(150)
+            for k in range(7):
+                await page.click(f'#m-form .scale >> nth={k} >> button[data-v="4"]')
+            await page.click('#m-form button[type=submit]'); await page.wait_for_timeout(300)
+            sw = await page.evaluate("window.__writes.filter(w => w.op === 'set' && w.id === 'p2__Jose')")
+            check(sorted(w["col"] for w in sw) == ["rated", "scores"], "p2: score and marker not both written")
+            check(any(w["col"] == "scores" and w["data"].get("createdAt") and w["data"]["pain"] == 4 for w in sw), "p2: score saved wrong")
+            check(await page.evaluate("(window.__docWatches || []).includes('scores/p2__Matan')"), "p2: partner's score not opened after rating")
+            check(await page.evaluate("!!document.querySelector('#view .crit')"), "p2: scores table not shown after rating")
+            check(await page.evaluate("!document.querySelector('.claude-score') && document.querySelector('#view').textContent.includes('Claude עוד לא דירג')"), "p2: Claude state wrong")
+
+            # two-step delete removes the problem and every rating of it in one batch
+            await page.goto(f"{base}#problem-p1"); await page.wait_for_timeout(200)
             await page.click('[data-del="problems"][data-id="p1"]'); await page.click('[data-del="problems"][data-id="p1"]')
             await page.wait_for_timeout(200)
             check(await page.evaluate("window.__writes.some(w => w.op === 'delete' && w.id === 'p1')"), "delete did not run")
+            check(await page.evaluate("['scores', 'rated'].every(c => window.__writes.some(w => w.op === 'delete' && w.col === c && w.id === 'p1__Claude'))"), "delete left ratings behind")
 
             # quiz answer + in-chapter check
             await page.goto(f"{base}#lesson-l3"); await page.wait_for_timeout(250)
@@ -102,7 +127,7 @@ async def main():
             check(d.suggested_filename.startswith("founders-room-backup-"), "backup filename wrong")
             await page.close()
 
-            # the Claude account: ideas only, can add problems, no rating or status moves
+            # the Claude account: ideas only, can add problems and rate them, no status moves or deletes
             page = await browser.new_page(viewport=vp)
             page.on("pageerror", lambda e: errors.append(f"pageerror: {e}"))
             page.on("console", lambda m: errors.append(f"console: {m.text}") if m.type == "error" else None)
@@ -113,7 +138,16 @@ async def main():
             check(await page.evaluate("location.hash === '#tasks' && document.querySelector('#view h1').textContent === 'רעיונות'"), "claude: not limited to ideas")
             check(await page.evaluate("document.querySelectorAll('#btabs a').length") == 1, "claude: expected 1 nav item")
             await page.goto(f"{base}#problem-p1"); await page.wait_for_timeout(250)
-            check(await page.evaluate("!document.querySelector('[data-score],[data-status],[data-del],[data-add]')"), "claude: founder actions shown on problem page")
+            check(await page.evaluate("!document.querySelector('[data-status],[data-del],[data-add]')"), "claude: founder actions shown on problem page")
+            check(await page.evaluate("!!document.querySelector('.crit')"), "claude: own rating not shown")
+            check(await page.evaluate("!(window.__docWatches || []).some(w => w.startsWith('scores/'))"), "claude: asked for other raters' scores")
+            await page.goto(f"{base}#problem-p3"); await page.wait_for_timeout(250)
+            await page.click('[data-score="p3"]'); await page.wait_for_timeout(150)
+            for k in range(7):
+                await page.click(f'#m-form .scale >> nth={k} >> button[data-v="2"]')
+            await page.click('#m-form button[type=submit]'); await page.wait_for_timeout(300)
+            cw = await page.evaluate("window.__writes.filter(w => w.op === 'set' && w.id === 'p3__Claude')")
+            check(sorted(w["col"] for w in cw) == ["rated", "scores"], "claude: rating not saved with its marker")
             await page.goto(f"{base}#ideas"); await page.wait_for_timeout(250)
             await page.click('[data-add="problems"]'); await page.fill('#f-title', 'בעיה ממחקר'); await page.click('#m-form button[type=submit]')
             await page.wait_for_timeout(200)
