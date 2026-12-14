@@ -1,8 +1,8 @@
 // Firestore access: member lookup, writes, deletes and live listeners.
-import { render } from "./app.js?v=202612121641";
-import { CLAUDE, COLS, PEOPLE } from "./config.js?v=202612121641";
-import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, query, setDoc, where, writeBatch } from "./firebase.js?v=202612121641";
-import { isFounder, state } from "./state.js?v=202612121641";
+import { render } from "./app.js?v=202612141808";
+import { CLAUDE, COLS, PEOPLE } from "./config.js?v=202612141808";
+import { collection, deleteDoc, doc, fdb, getDoc, onSnapshot, query, setDoc, where, writeBatch } from "./firebase.js?v=202612141808";
+import { isFounder, state } from "./state.js?v=202612141808";
 
 /** Create or overwrite a document. Without an id, Firestore generates one. Returns the id. */
 export async function saveDoc(col, id, obj) {
@@ -95,7 +95,8 @@ function syncScoreWatches() {
 function healMarkers() {
   if (!isFounder() || !state.loaded.has("rated")) return;
   for (const s of ownScores.values()) {
-    if (healed.has(s.id) || state.data.rated.some(r => r.id === s.id)) continue;
+    // Only old ratings (no createdAt) can lack a marker: new ones are saved with theirs in one batch.
+    if (s.createdAt != null || healed.has(s.id) || state.data.rated.some(r => r.id === s.id)) continue;
     healed.add(s.id);
     setDoc(doc(fdb, "rated", s.id), { problemId: s.problemId, person: state.me, updatedAt: s.updatedAt || Date.now() }).catch(() => healed.delete(s.id));
   }

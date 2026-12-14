@@ -1,5 +1,5 @@
 // The single mutable application state object, shared by all modules.
-import { COLS } from "./config.js?v=202612121641";
+import { COLS } from "./config.js?v=202612141808";
 
 export const state = {
   me: null, // the signed-in person's name, from members/{uid} ("Jose", "Matan", "Yonatan" or "Claude")

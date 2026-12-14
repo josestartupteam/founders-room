@@ -149,7 +149,8 @@ async def main():
             cw = await page.evaluate("window.__writes.filter(w => w.op === 'set' && w.id === 'p3__Claude')")
             check(sorted(w["col"] for w in cw) == ["rated", "scores"], "claude: rating not saved with its marker")
             await page.goto(f"{base}#ideas"); await page.wait_for_timeout(250)
-            await page.click('[data-add="problems"]'); await page.fill('#f-title', 'בעיה ממחקר'); await page.click('#m-form button[type=submit]')
+            # the header button is hidden on phones, where the floating + button adds a problem
+            await page.click('[data-add="problems"]:visible, #fab:visible'); await page.fill('#f-title', 'בעיה ממחקר'); await page.click('#m-form button[type=submit]')
             await page.wait_for_timeout(200)
             w = await page.evaluate("window.__writes.filter(w => w.col === 'problems' && w.op === 'set').pop()")
             check(w and w["data"]["createdBy"] == "Claude" and w["data"]["status"] == "inbox", "claude: new problem not marked as Claude's")
