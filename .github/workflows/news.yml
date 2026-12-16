@@ -23,7 +23,8 @@ jobs:
         run: python3 tools/fetch_news.py
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data/news.json; then echo "nothing new"; exit 0; fi
+          # status (not diff) so the very first, still untracked file is committed too
+          if [ -z "$(git status --porcelain -- data/news.json)" ]; then echo "nothing new"; exit 0; fi
           git config user.name "news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json
