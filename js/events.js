@@ -1,13 +1,14 @@
 // Delegated DOM event handlers (clicks, form submits, inputs).
-import { render } from "./app.js?v=202612141808";
-import { FAB_ACTION } from "./config.js?v=202612141808";
-import { DEEP } from "./content/lessons.js?v=202612141808";
-import { auth, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612141808";
-import { addOrEdit, closeModal, currentSubmit, openForm, openScore, taskRowHTML } from "./forms.js?v=202612141808";
-import { errText, esc, lsSet, problemById, todayISO } from "./helpers.js?v=202612141808";
-import { checkState, drafts, quizState, state } from "./state.js?v=202612141808";
-import { deleteProblem, exportBackup, removeDoc, saveDoc } from "./store.js?v=202612141808";
-import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612141808";
+import { render } from "./app.js?v=202612161846";
+import { FAB_ACTION } from "./config.js?v=202612161846";
+import { DEEP } from "./content/lessons.js?v=202612161846";
+import { auth, sendPasswordResetEmail, signInWithEmailAndPassword, signOut } from "./firebase.js?v=202612161846";
+import { addOrEdit, closeModal, currentSubmit, openForm, openScore, taskRowHTML } from "./forms.js?v=202612161846";
+import { errText, esc, lsSet, problemById, todayISO } from "./helpers.js?v=202612161846";
+import { checkState, drafts, quizState, state } from "./state.js?v=202612161846";
+import { deleteProblem, exportBackup, removeDoc, saveDoc } from "./store.js?v=202612161846";
+import { loadNews } from "./views-news.js?v=202612161846";
+import { gateChecked, gateDocId, progOf, saveProgress } from "./views-learn.js?v=202612161846";
 
 export const armed = new Map();
 document.addEventListener("click", async (e) => {
@@ -20,6 +21,7 @@ document.addEventListener("click", async (e) => {
   if (t.hasAttribute("data-delrow")) { const rows = t.closest(".task-rows"); if (rows.children.length > 1) t.closest(".task-row").remove(); else t.closest(".task-row").querySelectorAll("input").forEach(i => i.value = ""); return; }
   if (t.dataset.act === "reset") { await sendReset(t); return; }
   if (t.dataset.act === "out") { await signOut(auth); return; }
+  if (t.dataset.act === "news-refresh") { loadNews(true); render(); return; }
   if (t.dataset.act === "backup") { exportBackup(); lsSet("founders-backup-at", String(Date.now())); render(); return; }
   if (t.id === "fab") { const [c, p] = FAB_ACTION[state.view] || ["problems"]; addOrEdit(c, null, p, state.view === "problem" ? state.problemId : undefined); return; }
   const d = t.dataset;

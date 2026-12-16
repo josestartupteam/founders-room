@@ -1,0 +1,28 @@
+{
+ "digests": [
+  {
+   "id": "test",
+   "week": "שבוע בדיקה",
+   "summary": "סיכום לדוגמה.",
+   "items": [
+    {
+     "tag": "funding",
+     "title": "גיוס לדוגמה",
+     "what": "מה קרה.",
+     "why": "מה זה אומר לכם.",
+     "lesson": "l8",
+     "sources": [
+      {
+       "title": "מקור",
+       "url": "https://example.com/s"
+      },
+      {
+       "title": "רע",
+       "url": "javascript:alert(1)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

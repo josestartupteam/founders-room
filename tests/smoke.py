@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 STUBS = ROOT / "tests" / "stubs"
 CHROME = sys.argv[1] if len(sys.argv) > 1 else "/usr/bin/google-chrome"
 ROUTES = ["home", "ideas", "problem-p1", "problem-p3", "talks", "meetings", "tasks", "log",
-          "lessons", "map", "glossary", "library", "lesson-l0", "lesson-l3", "lesson-l5", "lesson-l45", "lesson-l6", "lesson-l7", "lesson-l8", "lesson-b1", "lesson-b2", "lesson-b3", "problems", "research"]
+          "lessons", "map", "glossary", "library", "news", "lesson-l0", "lesson-l3", "lesson-l5", "lesson-l45", "lesson-l6", "lesson-l7", "lesson-l8", "lesson-b1", "lesson-b2", "lesson-b3", "problems", "research"]
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -53,6 +53,7 @@ async def main():
                 await route.fulfill(path=str(STUBS / name), content_type="text/javascript")
             await page.route("https://www.gstatic.com/**", stub)
             await page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
+            await page.route("https://raw.githubusercontent.com/**", lambda r: r.fulfill(path=str(STUBS / r.request.url.rsplit("/", 1)[-1].split("?")[0]), content_type="application/json"))
 
             for h in ROUTES:
                 await page.goto(f"{base}#{h}")
@@ -61,6 +62,16 @@ async def main():
                 check(bool(title), f"{vp['width']} #{h}: no heading")
                 nav = await page.evaluate("document.querySelectorAll('#btabs a').length")
                 check(nav == 5, f"#{h}: expected 5 nav items, got {nav}")
+
+            # news: digest and feed render, untrusted text stays text, javascript: links never become links
+            await page.goto(f"{base}#news"); await page.wait_for_timeout(400)
+            n_rows = await page.evaluate("document.querySelectorAll('.feed-row').length")
+            check(n_rows == 2, f"news: expected 2 feed rows, got {n_rows}")
+            check(await page.evaluate("document.querySelectorAll('.news-item').length") == 1, "news: digest item missing")
+            check(await page.evaluate("!document.querySelector('#view img')"), "news: <img> from feed was rendered as HTML")
+            check(await page.evaluate("![...document.querySelectorAll('#view a')].some(a => a.href.startsWith('javascript'))"), "news: javascript: URL rendered as link")
+            await page.click('[data-filter="news"][data-v="il"]'); await page.wait_for_timeout(150)
+            check(await page.evaluate("document.querySelectorAll('.feed-row').length") == 1, "news: Israel filter wrong")
 
             # XSS fixture must render as text, unsafe URL must not become a link
             await page.goto(f"{base}#problem-p3"); await page.wait_for_timeout(200)
@@ -133,6 +144,7 @@ async def main():
             page.on("console", lambda m: errors.append(f"console: {m.text}") if m.type == "error" else None)
             await page.route("https://www.gstatic.com/**", stub)
             await page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
+            await page.route("https://raw.githubusercontent.com/**", lambda r: r.fulfill(path=str(STUBS / r.request.url.rsplit("/", 1)[-1].split("?")[0]), content_type="application/json"))
             await page.add_init_script("window.__uid = 'claude-user'")
             await page.goto(f"{base}#tasks"); await page.wait_for_timeout(300)
             check(await page.evaluate("location.hash === '#tasks' && document.querySelector('#view h1').textContent === 'רעיונות'"), "claude: not limited to ideas")
@@ -162,6 +174,7 @@ async def main():
                 page.on("pageerror", lambda e: errors.append(f"pageerror: {e}"))
                 await page.route("https://www.gstatic.com/**", stub)
                 await page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(body="", content_type="text/css"))
+                await page.route("https://raw.githubusercontent.com/**", lambda r: r.fulfill(path=str(STUBS / r.request.url.rsplit("/", 1)[-1].split("?")[0]), content_type="application/json"))
                 await page.add_init_script(f"window.__uid = '{uid}'")
                 await page.goto(f"{base}#ideas"); await page.wait_for_timeout(300)
                 check(await page.evaluate("document.querySelector('#view h1').textContent === 'אין גישה עם החשבון הזה'"), f"{uid}: not shown the no-access screen")

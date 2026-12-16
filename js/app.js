@@ -1,11 +1,12 @@
 // Rendering shell and routing (hash based).
-import { FAB_ACTION, TOP, icon, topOf } from "./config.js?v=202612141808";
-import { esc, problemsActive } from "./helpers.js?v=202612141808";
-import { drafts, isFounder, state } from "./state.js?v=202612141808";
-import { viewGlossary, viewLesson, viewLessons, viewLibrary, viewMap } from "./views-learn.js?v=202612141808";
-import { viewHome, viewIdeasHub, viewLog, viewMeetings, viewProblem, viewTalks, viewTasks } from "./views-work.js?v=202612141808";
+import { FAB_ACTION, TOP, icon, topOf } from "./config.js?v=202612161846";
+import { esc, problemsActive } from "./helpers.js?v=202612161846";
+import { drafts, isFounder, state } from "./state.js?v=202612161846";
+import { viewGlossary, viewLesson, viewLessons, viewLibrary, viewMap } from "./views-learn.js?v=202612161846";
+import { viewNews } from "./views-news.js?v=202612161846";
+import { viewHome, viewIdeasHub, viewLog, viewMeetings, viewProblem, viewTalks, viewTasks } from "./views-work.js?v=202612161846";
 
-export const RENDER = { map: viewMap, lessons: viewLessons, lesson: viewLesson, glossary: viewGlossary, library: viewLibrary, home: viewHome, ideas: viewIdeasHub, problem: viewProblem, talks: viewTalks, meetings: viewMeetings, tasks: viewTasks, log: viewLog };
+export const RENDER = { map: viewMap, lessons: viewLessons, lesson: viewLesson, glossary: viewGlossary, library: viewLibrary, news: viewNews, home: viewHome, ideas: viewIdeasHub, problem: viewProblem, talks: viewTalks, meetings: viewMeetings, tasks: viewTasks, log: viewLog };
 
 export function viewLogin() {
   return `<section class="card" style="max-width:420px;margin:40px auto;gap:16px">

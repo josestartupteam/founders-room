@@ -1,9 +1,9 @@
 // Work screens: home, ideas, problem page, talks, meetings, tasks, log.
-import { CLAUDE, CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, STATUS, TALK_KINDS, TARGET, TASK_STATUS } from "./config.js?v=202612141808";
-import { COMMIT_LEVELS, EVIDENCE, INTERVIEW_SCRIPT, STAGES } from "./content/learning.js?v=202612141808";
-import { byNewest, claudeScoreOf, daysSince, esc, lsGet, fmtDate, fmtTs, gapsOf, hasRated, md, problemById, problemTitle, problemsActive, rankOf, safeUrl, scoreOf, stClass, todayISO, totalOf, valLine, valOf, wasEdited } from "./helpers.js?v=202612141808";
-import { isFounder, state } from "./state.js?v=202612141808";
-import { currentStage, gateList, homeCycleCard, homeLearnCard } from "./views-learn.js?v=202612141808";
+import { CLAUDE, CRITERIA, LOG_KINDS, OWNERS, PEOPLE, RESEARCH_KINDS, SOURCES, STATUS, TALK_KINDS, TARGET, TASK_STATUS } from "./config.js?v=202612161846";
+import { COMMIT_LEVELS, EVIDENCE, INTERVIEW_SCRIPT, STAGES } from "./content/learning.js?v=202612161846";
+import { byNewest, claudeScoreOf, daysSince, esc, lsGet, fmtDate, fmtTs, gapsOf, hasRated, md, problemById, problemTitle, problemsActive, rankOf, safeUrl, scoreOf, stClass, todayISO, totalOf, valLine, valOf, wasEdited } from "./helpers.js?v=202612161846";
+import { isFounder, state } from "./state.js?v=202612161846";
+import { currentStage, gateList, homeCycleCard, homeLearnCard } from "./views-learn.js?v=202612161846";
 
 export function deleteBtn(col, id) { return `<button type="button" class="btn small ghost danger" data-del="${col}" data-id="${esc(id)}">מחיקה</button>`; }
 export function editBtn(col, id) { return `<button type="button" class="btn small ghost" data-edit="${col}" data-id="${esc(id)}">עריכה</button>`; }

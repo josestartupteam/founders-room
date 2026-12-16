@@ -1,0 +1,38 @@
+{
+ "updatedAt": "2026-12-16T18:44+00:00",
+ "sources": [
+  {
+   "name": "Crunchbase News",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": false,
+   "error": "URLError"
+  }
+ ],
+ "items": [
+  {
+   "title": "Cloud security startup raises $40M Series B",
+   "url": "https://example.com/a",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-16T18:44+00:00"
+  },
+  {
+   "title": "<img src=x onerror=alert(1)> סטארטאפ ישראלי נרכש",
+   "url": "javascript:alert(1)",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-15T18:44+00:00"
+  }
+ ]
+}

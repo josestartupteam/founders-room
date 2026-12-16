@@ -1,5 +1,5 @@
 // The single mutable application state object, shared by all modules.
-import { COLS } from "./config.js?v=202612141808";
+import { COLS } from "./config.js?v=202612161846";
 
 export const state = {
   me: null, // the signed-in person's name, from members/{uid} ("Jose", "Matan", "Yonatan" or "Claude")
@@ -13,7 +13,9 @@ export const state = {
   user: undefined,
   loginErr: "",
   data: Object.fromEntries(COLS.map(c => [c, []])),
-  filters: { problems: "all", talks: "all", tasks: "all", research: "all" }
+  filters: { problems: "all", talks: "all", tasks: "all", research: "all", news: "all" },
+  /** News screen data, loaded on first visit: status idle | loading | ready | error. */
+  news: { status: "idle", loadedAt: 0, feed: null, digests: [] }
 };
 
 /** Founders use the whole app. The Claude account may only add and edit its own problems. */

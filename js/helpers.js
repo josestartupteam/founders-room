@@ -1,7 +1,7 @@
 // Pure helpers: HTML escaping, dates, scoring math, markdown rendering, error messages.
-import { CLAUDE, CRITERIA, PEOPLE } from "./config.js?v=202612141808";
-import { COMMIT_LEVELS } from "./content/learning.js?v=202612141808";
-import { state } from "./state.js?v=202612141808";
+import { CLAUDE, CRITERIA, PEOPLE } from "./config.js?v=202612161846";
+import { COMMIT_LEVELS } from "./content/learning.js?v=202612161846";
+import { state } from "./state.js?v=202612161846";
 
 export function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
 export function todayISO() { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }

@@ -1,11 +1,11 @@
 // Learning screens: map, lessons (incl. deep lessons and quizzes), glossary, library.
-import { PEOPLE } from "./config.js?v=202612141808";
-import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612141808";
-import { DEEP } from "./content/lessons.js?v=202612141808";
-import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612141808";
-import { checkState, quizState, state } from "./state.js?v=202612141808";
-import { saveDoc } from "./store.js?v=202612141808";
-import { deleteBtn } from "./views-work.js?v=202612141808";
+import { PEOPLE } from "./config.js?v=202612161846";
+import { EXIT_POINTS, FOUNDER_QUESTIONS, GLOSSARY, LESSONS, LIBRARY, PARALLEL, PHASE_B, ROADMAP, STAGES } from "./content/learning.js?v=202612161846";
+import { DEEP } from "./content/lessons.js?v=202612161846";
+import { byNewest, esc, md, problemsActive, safeUrl, valLine } from "./helpers.js?v=202612161846";
+import { checkState, quizState, state } from "./state.js?v=202612161846";
+import { saveDoc } from "./store.js?v=202612161846";
+import { deleteBtn } from "./views-work.js?v=202612161846";
 
 export const LESSON_BY_ID = Object.fromEntries(LESSONS.map(l => [l.id, l]));
 // Where a lesson sits in the program: a phase-A week, or phase B.
@@ -23,7 +23,7 @@ export function stateChip(st) { return st === "applied" ? `<span class="chip acc
 export function peopleStatus(lid) { return PEOPLE.map(n => { const st = lessonState(lid, n); return `<span class="pstat ${st}" title="${esc(n)}: ${st === "applied" ? "קרא ויישם" : st === "read" ? "קרא" : "עוד לא"}">${esc(n[0])}</span>`; }).join(""); }
 
 export function learnTabs() {
-  const t = [["map", "מפת הדרך"], ["lessons", "שיעורים"], ["glossary", "מילון"], ["library", "ספרייה"]];
+  const t = [["map", "מפת הדרך"], ["lessons", "שיעורים"], ["glossary", "מילון"], ["library", "ספרייה"], ["news", "חדשות"]];
   return `<nav class="subtabs" aria-label="למידה">${t.map(([k, l]) => `<a href="#${k}"${state.view === k ? ' aria-current="page"' : ""}>${l}</a>`).join("")}</nav>`;
 }
 

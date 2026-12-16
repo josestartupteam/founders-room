@@ -1,9 +1,9 @@
 // Entry point: renders, and reacts to sign-in state. Identity comes from the signed-in account.
-import { parseHash, render } from "./app.js?v=202612141808";
-import { auth, onAuthStateChanged } from "./firebase.js?v=202612141808";
-import { state } from "./state.js?v=202612141808";
-import "./events.js?v=202612141808";
-import { loadMember, startListening, stopListening } from "./store.js?v=202612141808";
+import { parseHash, render } from "./app.js?v=202612161846";
+import { auth, onAuthStateChanged } from "./firebase.js?v=202612161846";
+import { state } from "./state.js?v=202612161846";
+import "./events.js?v=202612161846";
+import { loadMember, startListening, stopListening } from "./store.js?v=202612161846";
 
 state.view = parseHash();
 render();
