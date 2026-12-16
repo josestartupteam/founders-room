@@ -51,7 +51,7 @@ TAGS = {
 # Google News pulls from thousands of sites; keep only publishers we trust (matched case-insensitively).
 TRUSTED_PUBLISHERS = [
     "ctech", "calcalist", "כלכליסט", "globes", "גלובס", "israel business news", "themarker", "דה מרקר", "geektime",
-    "times of israel", "jerusalem post", "ynet", "haaretz", "ice", "techcrunch", "reuters", "bloomberg", "wsj",
+    "times of israel", "jerusalem post", "ynet", "haaretz", "techcrunch", "reuters", "bloomberg", "wsj",
     "wall street journal", "financial times", "cnbc", "forbes", "fortune", "axios", "business insider", "venturebeat",
     "siliconangle", "securityweek", "dark reading", "the record", "cyberscoop", "infosecurity", "crunchbase",
     "dealroom", "pitchbook", "the information", "sifted", "tech.eu", "calcalistech", "no camels", "nocamels",

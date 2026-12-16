@@ -4,8 +4,42 @@
    "id": "2026-12-16",
    "week": "תחילת דצמבר 2026 (עד 16.12)",
    "publishedAt": "2026-12-16T19:30+00:00",
-   "summary": "השבוע מסתכם בשתי מגמות שחוזרות בכל המספרים: הרבה כסף לסייבר ול-AI, אבל לפחות חברות, ובסבבים גדולים יותר. למייסדים בפעם הראשונה זה אומר שהרף לסבב סיד עלה, ושהדרך לעבור אותו היא ראיות מלקוחות, לא רק רעיון טוב.",
+   "summary": "השבוע מסתכם בשתי מגמות שחוזרות בכל המספרים: הרבה כסף לסייבר ול-AI, אבל לפחות חברות, ובסבבים גדולים יותר. באותו שבוע ראינו גם את הקצה השני: רכישות קטנות של חברות שלא גייסו כמעט כלום. למייסדים בפעם הראשונה זה אומר שהרף לסבב סיד עלה, ושהדרך לעבור אותו היא ראיות מלקוחות, לא רק רעיון טוב.",
    "items": [
+    {
+     "tag": "funding",
+     "title": "Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד",
+     "what": "חברת אבטחת המידע Cyera השלימה השבוע סבב של מיליארד דולר לפי שווי של 20 מיליארד דולר, ועקפה בשווי את Wiz. לפי דיווחים מוקדמים יותר, Cyberstarts, הקרן הישראלית שהשקיעה בסבב הסיד של Cyera לפני כחמש שנים, משקיעה גם בסבב הזה.",
+     "why": "זה המקרה הכי חד השנה של 'חוק החזקה' שלמדתם בשיעור הגיוס: קרן שמשקיעה בסיד צריכה שחברה אחת תחזיר לה את כל הקרן. Cyberstarts השקיעה בסיד של כמה מיליוני דולרים, והחברה שווה היום 20 מיליארד. בגלל זה משקיעי סיד שואלים 'האם זה יכול להיות ענק?', ולא רק 'האם זה עסק טוב?'.",
+     "lesson": "l8",
+     "sources": [
+      {
+       "title": "Geektime: Cyera גייסה מיליארד דולר",
+       "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/"
+      },
+      {
+       "title": "Dealroom: הדיווח על הסבב ועל Cyberstarts",
+       "url": "https://dealroom.co/news/info-1cu6poa-cyeras-800-million-haul-shows-cyber-fever-hasnt-broken/"
+      }
+     ]
+    },
+    {
+     "tag": "exit",
+     "title": "שתי רכישות קטנות: Vetric בלי משקיעים, ו-ITsMine עם 8 עובדים",
+     "what": "Cellebrite רוכשת את Vetric, סטארטאפ ישראלי שצמח בלי משקיעים חיצוניים (bootstrapped), תמורת 60 מיליון דולר. באותו יום CTERA רכשה את ITsMine, סטארטאפ של שמונה עובדים, תמורת כ-10 מיליון דולר.",
+     "why": "לא כל הצלחה היא חד-קרן. בלי משקיעים, 60 מיליון דולר הולכים כמעט כולם למייסדים ולעובדים. 10 מיליון לצוות של 8 זו יציאה מכובדת למייסדים שלא גייסו הרבה. אלה בדיוק 'נקודות היציאה' שבמפת הדרך, ושווה להחליט מוקדם איזו דרך מתאימה לכם: גיוס גדול ושאיפה לענק, או צמיחה חסכונית עם יציאה קטנה יותר.",
+     "lesson": "l0",
+     "sources": [
+      {
+       "title": "Globes: Cellebrite buys Vetric",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQallHVldISGkxSmM5b0tiYVhPVGR2RWYtTFdQeEhTajJrZ3Z5RjM5OUVKYmlBVXdPRHRWVzAtOG9XQ0haNEh0d2g4SXFKanYxS0txWlp0M3VEUDVMazdtYWpTUHFlZVlfYV81bXFaOE1PWnBfNFVyM1NpY21ZaGxvLU9YMExiRHptQ2pmZA?oc=5"
+      },
+      {
+       "title": "CTech: CTERA acquires ITsMine",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5"
+      }
+     ]
+    },
     {
      "tag": "cyber",
      "title": "דוח YL Ventures: הסייבר הישראלי גייס 5.1 מיליארד דולר ב-2026, בפחות סבבים",
