@@ -1,0 +1,1305 @@
+{
+ "updatedAt": "2026-12-16T18:48+00:00",
+ "sources": [
+  {
+   "name": "Geektime",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "name": "Google News · גיוסים בישראל",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Google News · Israeli startups",
+   "ok": true,
+   "items": 48
+  },
+  {
+   "name": "Google News · Cyber funding",
+   "ok": true,
+   "items": 39
+  },
+  {
+   "name": "Crunchbase News",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "TechCrunch Venture",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "TechCrunch Security",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "SecurityWeek",
+   "ok": true,
+   "items": 2
+  }
+ ],
+ "items": [
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
+   "source": "TechCrunch",
+   "region": "global",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-16T18:00+00:00"
+  },
+  {
+   "title": "Cyera raises $1B at $20B valuation, Israel's No. 2 startup",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORS14aTYxX2NBMFVsMlNrTWNnek5TQV95Y01zazVXNVV2OHA2M3BBV1pjdzk1anJmSThEblNSa1JQeWNIZXNITF9SU1RQbXNaZ3VQVEN4aEt0ZmdLWlZtejJvbmVMU1VOeWVlR0c5b0FvZUZERE1GbVVqUUhodlk0QUZ3YU9EUE96TG8xVEwwNHhXUQ?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T15:22+00:00"
+  },
+  {
+   "title": "Cyera raises $1B at $20B valuation, now Israel's No. 2 startup",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdGNFVVVjenlxVWNVekFOTGt0R1VsZGdNTklvYmRHVGlWdy04aEZGcl9DTm5uZXdjbHhPY3EwN0NfT2VTWXV1STZsbE9CSHY2VkVBZXF6TnZpMXUxRFMyQzVUUERHRXota1dCM0NoWkl1OFp4LWwweFY1T2EwRUFNVzNHSmVYMmduMElOcVhLVFk2c01BNXFN?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T15:22+00:00"
+  },
+  {
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "ai"
+   ],
+   "published": "2026-12-16T15:15+00:00"
+  },
+  {
+   "title": "​EU Court Annuls European Commission Order Probing Nvidia’s Acquisition of Run:ai",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnI2RDU1SFZCdmVhTWt4VVlnclRoTG4wM1kxaWJLM090dXBxVHlFUldCT0lWdklfampEeFBuOUJIVGNMYmtDY2N0azluZFFsMXJUVThQS0o3WFVVSnhYWFlyNFZBVUJFeVFPVzZ3WUE1eFVRU3pmT2JUd3FDdnlqbEZ4NTJ2akpwUVAyclZld1EzUEtIQmlKSW5VTkM1dw?oc=5",
+   "source": "The 420.in",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-16T15:04+00:00"
+  },
+  {
+   "title": "Constl raises $60 million from 360 ONE Asset to expand India's AI fibre backbone",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcFBVVUlzbEJsM2MzSWZ6NmJZWFEyaUxiTnBxVFltdFY5UXlaaTVhbHRYdEpoNXdPeGdDXzloempBamlSZ1dmMGtWNXYtbHVxaXZleFRJQXprZk5iN0F0LVNiR01kb1pwY2JwcS10Q3hYajhqQ3BNQTJNXzd3OE1pUTJGTkFIVzg5MWtfX0NObGdLV0lCMjJ1MW8xNS1Xbm1Sdkx4WTZEZ0tQTzhpNUh3SElvdXF6Ry13Q2dLVGljWlk1YzZrWUZKWmV6NS1tUdIB0wFBVV95cUxPeG84a2sydDRvZUhkZFJSMmpsMENrY0x4Z1FzQm54bDAya3djSjVscjF4d1YyVEVER1k1eXFGRFIxVklJcWIwMU44WEJpdXZHa3RBNkZ4dGxySzBiVWM4dGl4dXBHS1E3eEhCaEktc2dWZERPdzlLR1RHakMzVk9sSDV3TkJSTXRxZ21PX3R5bl9KbkRJLXFCSmU1d0s0eUpndlBGclg4TklETGY3Z1phSFBiaFlKNmpBRExuTFJjczlNbnlUZkpqWU40RGtoUkJST1Z3?oc=5",
+   "source": "CNBC TV18",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T14:34+00:00"
+  },
+  {
+   "title": "Cellebrite buys Israeli bootstrapped startup Vetric for $60m - Globes",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQallHVldISGkxSmM5b0tiYVhPVGR2RWYtTFdQeEhTajJrZ3Z5RjM5OUVKYmlBVXdPRHRWVzAtOG9XQ0haNEh0d2g4SXFKanYxS0txWlp0M3VEUDVMazdtYWpTUHFlZVlfYV81bXFaOE1PWnBfNFVyM1NpY21ZaGxvLU9YMExiRHptQ2pmZA?oc=5",
+   "source": "Israel Business News",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-16T14:25+00:00"
+  },
+  {
+   "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
+   "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-16T13:44+00:00"
+  },
+  {
+   "title": "Cyera Raises 1 Billion Dollars at 20 Billion Valuation",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMalJXQXlxb1V6ZzB3bV9BbHg0NnZ6TmZNX19ZYnRLdldDZTEyaDVoYkp6STFnYzdQSkpEWVZEM28tZW9BczVZX05QVmRWamdEaTRTb2tRUGV4Y2k3MkwtWmxB?oc=5",
+   "source": "Peradaban.id",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T13:36+00:00"
+  },
+  {
+   "title": "Cyera Raised $1 Billion As AI Redraws Data Security",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUzR1dkxLTHVxeE5WaHJKRU9XaFllV25QaHZtbC0zNnJ5SnpxS1gtYVpmQnI4c1ZsMHYzbTdRazNWSjBSM2FIVDItUEh5RVVMYmVRMmtXTlh5dnVlOS1vUmh5cWJ5T1BZWGd0UTZyWXNjSjJZSmZlcUdPbUZxS3JzN05lbEhPZw?oc=5",
+   "source": "Finimize",
+   "region": "global",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-16T13:04+00:00"
+  },
+  {
+   "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-16T13:02+00:00"
+  },
+  {
+   "title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzM1NldSUUtLaXpDaktQV0xEMDc0aVEyZnltbVNEN3RsMVdwTlNvZWR2ZmFwUi1aQ2dhN2RCcnBLRGQwTTh3bEgxQ3U0U3NaMHVkU3ktVFZzVkppbDF1a0hnZXhMZnBMRi1KN0xQUzJsX3dCRG1mYXVHRW5IaFlvbmplOHdhWFMtekc0WWJjcV93NEZBcF9JLVJxSDBpT2M?oc=5",
+   "source": "WSJ",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T13:00+00:00"
+  },
+  {
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T13:00+00:00"
+  },
+  {
+   "title": "Cyera raises $1B at $20B valuation in Cyberstarts-led round, bringing 2026 funding to $2.4B",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVh1c2hnV1VGd3Z5V2lGVnlmUnJsTXdObVFRaFdfVWx3YkM2NDFvcnpVN1hTMGRVcXdoVnZvV2J6YWpDRGtlV1JVZTFKaktId0hNYkQ2eW9zYVUwOFZmOWRhbUpBQlNOYlJ0ck43R2F4OTJXTUp6UTJJOEVJSHBSWGNKbWhVYWlDcmZPZEEyQnZJWkFKSGQyM2xYOGZUSkpLZElfYVVlWmxmMms?oc=5",
+   "source": "MLQ.ai",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T12:54+00:00"
+  },
+  {
+   "title": "Cyera raises another $1b at $20b company valuation - Globes",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWlJdnBFZjZTUEJKWnBzUTk5OHliclU0THhtZC1ZU0s2N08tank5RjhIbEU3T05DT0l3d0owYlhlanJLOE8xQTNLUFU1ZTBnQTZUZ0lfdTVnaHRKSWdoYW9QTmJ3VFY5VU9xa0lmWEF6QmVFTEJTVld4NFhyV3dRR1RaMm9wQjctWGhkT0p5N1VGcmlrWnJOc2JR?oc=5",
+   "source": "Israel Business News",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T12:34+00:00"
+  },
+  {
+   "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
+   "url": "https://www.geektime.co.il/cyber-job-offers-122026/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-16T12:00+00:00"
+  },
+  {
+   "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+   "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-16T12:00+00:00"
+  },
+  {
+   "title": "Cyera raises $1 billion at $20 billion valuation, bringing 2026 funding to $2.4 billion",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZeUN0UGFtMXl0NVg4aWVkWDl2SXZ4THZyY3AyZlFFRXk4LWZjR05WT3ByUGtGd3BwUmdNeF9ONGRsRkdvdkRrN1ZQdHM1S3I4eHZESHJnMVZFeWpORkppZktFR19iNHBu?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T11:36+00:00"
+  },
+  {
+   "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+   "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T11:30+00:00"
+  },
+  {
+   "title": "New Orleans startup raises $3.3M to bring health plans to hospitality workers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHdjTVVMQ3hPUThTZkdfc21HZ3pEZDZxSXEtemFKOUxpXzl5ZkFQLWNSVG13RDdKUE9RT1lBVS1nV1puN2ZHeXNhbHVaU3c3NExPNXlQdUk1b3h3TUN6U0VEOGlLZHVhRGJuSjl6MTJNMVJMY0l3MEo4WjhaeGhmclZtSzBiOFM4SkxR?oc=5",
+   "source": "Technical.ly",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T11:15+00:00"
+  },
+  {
+   "title": "Hydro X raises $6M to crack hydrogen's storage cost barrier",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTdLRml6VHZJV1Q5T1pHZGo0Qmp0V3FJRWFWNHdrb182X3dxUFppRUpkek1Db2hRc2lEYTdkVnJ5dzBKZU4tazFPX096SGViWjBETVZ2eHVDYmxMVm1PQ1VkZ3g1a1dNTy1sclAtQ1hHb2FJUGlyOXhFSGc3YWlpMk9YVFhBU1dvZEl5YVRCSkY2X1UxVUlF?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T09:42+00:00"
+  },
+  {
+   "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWVEZUS0NBWi1TTlpDb2dHUFB4dkZjUno2NmpIN2ZhaTZzaWszNWVudnplNmt3UGFpNXN1dmg1ZldhWlB4bTRDMUZtYy1iNmpKQTk0YTh3NmRaWmdFOVBtem80RmdKbllv?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T09:24+00:00"
+  },
+  {
+   "title": "Ship Automation Startup JJ&Companies Raises Series A to Expand into U.S. Maritime Market",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EMlVQQ05UQnJIczJhRkxXN2o4VzNDR3lSUUg5NnNoWmNoc0tXOGdfMDJNTEd4X2t3NGpNTDV6OFVBdVRJYjE3M1hkbGdQMklUbFFB?oc=5",
+   "source": "Wowtale",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T09:06+00:00"
+  },
+  {
+   "title": "nGrid Raises $14 Million to Build Virtual Power Plant",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NTHpPWkwtY2J4U1VFWG9GaUtGdnVIQ3FHdEs2bk5aVUJqLVQ1QXlZSG5BbGZsOWtfdHVCRUlJT1dHYzZJOHlYeDhLMjFwZVJlUXRDMTBaN0k?oc=5",
+   "source": "Israel Defense",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T08:00+00:00"
+  },
+  {
+   "title": "Defence Tech Startup Unmannd Raises Rs 47.65 Crore in Seed Round Led by Accel at Rs 306 Crore Valuation",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlFtZWhxbnNXTXota3lUaXVZVGdiTXg0VmhsSTNyXzJfQm1GTjBkU2puQmJnUEZicTdZd1E2LWUxWXdzR3NSVHBralVOQVJlNW1fTlFtbUt6RTlUY3FXX3kydkJQSGRScHN3S0xBTC1VLTRpcFZjeTJ3ZUZvUGxONEhPM0NaSEI0OTJJeXRxRlRXYzdHTzhXdTRWbENFQVp5MDUwQm5JRmUycmFXYlVKcHgwOVozVGwteGk4Ymg2Tkh4Y3liMVQ1RVJXbzdZb1BLQldFanp4M0tJbXdESVhFMWZyc1A4MUxDT1JSdEljdzdNQTVBdXRJLUsyMnNLX1Zz?oc=5",
+   "source": "SiliconIndia",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T06:10+00:00"
+  },
+  {
+   "title": "Startup News Today: Mettle Capital's $335M Fund, FreeFly Raises $2.2M",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSjl5MFR4d2tkVXgxbFY2LWlLZ2hYbmpaR2UtaXlkcGxabVhOSHpQMk1EX1dxTnZJQTFqUUZtOURwSGVvX0ppczdGLVRhckpoWjkxRUlZV3NjZTU0eDhaQ19wZW1iNnJROHpqZjRmYU9Ba2cyODg0TnhpSVR5ZjDSAX9BVV95cUxQUEo5eTBUeHdrZFV4MWxWNi1pS2doWG5qWkdlLWl5ZHBsWm1YTkh6UDJNRF9XcU52SUExalFGbTlEcEhlb19KaXM3Ri1UYXJKaFo5MUVJWVdzY2U1NHg4WkNfcGVtYjZyUTh6amY0ZmFPQWtnMjg4NE54aUlUeWYw?oc=5",
+   "source": "TICE News",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T02:27+00:00"
+  },
+  {
+   "title": "Doppel raises $150M at $1.25B valuation to defend AI agents from phishing",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeks3Q3B3R0xVMUF1RUdDczAyTlZ3MHpxLXpnX3d6SzV4WXVuWlJEZ21HTDUzcnBYNU1vWnd0MDdLWVZ0YnNySHpHRjFxb25RZmV1bVJ5ZzBOdjBKaWZXWldJWEw0MzkwTnNZWmdRcHFvLWRydHVSenJZNmQ2NURDdUFSMXZGLVdabE12aG9CMUNaLTd4R3dZbnM0dy1vNmlKbXc?oc=5",
+   "source": "news.lavx.hu",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T01:31+00:00"
+  },
+  {
+   "title": "Aurascape raises $55M to police what employees and AI agents do with AI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmFxamVHZFBXdkk4OE5ycGdvbXY0amtlU2F4Y0dKVy1lT1ZQNEd3akNCTW5WNlkteDhXYVJpU1c0cmJYMDRSZkQ2SWlMaDBMelJSUlJuWEk5ZXdUZU94ZHhuQjhNMTdfSjE3LVA4TjdSY29tbE1tSkJ4TXdiNTZ6alh4aWdma3NZZ0NsdXRMLThTQUx4aGc?oc=5",
+   "source": "MLQ.ai",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T00:35+00:00"
+  },
+  {
+   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T00:30+00:00"
+  },
+  {
+   "title": "Irregular raises $200 million to grow its AI security testing business",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNGJzTVZMdldITEE2Vk9YTU04NHRrOFEwMHRGUFUwaXZQam5NSWhjSXl3VkJwWFJLRW85NXVvTWRtV183aUQ2N0tSV3kydkw1TV9mYUIwTnMxM0ZwZWYtY0dxdXd2T2dvWHhkT2Nrb2tSd3h4LU9EY05BVlZxRXBKWjZ0RUV4alk2MlBfR2xZM1RuTEZLaGQxYWJmQUJrWWpwWUdKY09B?oc=5",
+   "source": "Superpower Daily",
+   "region": "global",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-15T23:59+00:00"
+  },
+  {
+   "title": "QIZ raises $19 million for post-quantum security, Axios reports",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tLXUtY29rR29MQU51NV9uSEVocWdvX1lwVWhZWFVfVkFNQzZ0Zktpbkt4Wks2Z0RTdFN4Z1ozTHRUS2Fa?oc=5",
+   "source": "Digg",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-15T21:39+00:00"
+  },
+  {
+   "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUklxX0hDM1hZLVBjb1Rpd2RBd2ZQSlJnQ01xZjdkWlQyaEN4emFER3V5bjc0U2NpRjl3LW1fV3lkVmVSbktqZHl6MW1GcVRfMGpkdmdkZzNBQy1wZmJzX0M3SndiNDJXWjAxYXpSZXRQd0k5THVoaW15NVNmRUk2YmQ4aVk0ZU94aHRQczE1NGxKWHl4bjJJelhUa1BQWXlRUWo2bUx1YjZ4NjA3?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T21:06+00:00"
+  },
+  {
+   "title": "Accenture acquires Indigo Consulting to expand identity cybersecurity services",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5",
+   "source": "Beinsure",
+   "region": "global",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-15T19:32+00:00"
+  },
+  {
+   "title": "Aurascape raises $55 mn in Series B to expand enterprise AI and agent cybersecurity",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rM0hBUWtiNzVXdTVHdVdwUzROcVlKVHVnWTFoRlhSaWZldm5VQXRoTHh1UkhkUkhWZnV5dUJMNFpoN1lWcXFUNTF3WXgtZkFFT1AtbnN6YzA1QkUwOWdyUjViU3d4clBn?oc=5",
+   "source": "Beinsure",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T19:27+00:00"
+  },
+  {
+   "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+   "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "ai"
+   ],
+   "published": "2026-12-15T19:09+00:00"
+  },
+  {
+   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "funding",
+    "exit"
+   ],
+   "published": "2026-12-15T18:44+00:00"
+  },
+  {
+   "title": "Interpretability Startup Goodfire Raises $200M at $2.1B Led by NEA, Earmarks $10M+ to Reverse-Engineer Alibaba Qwen",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkFGajRnV0MzTzVUVFNvV1Nsb08xMXU0b0RFblVmMFhpWmRUODJ6aTdLSlpzZnF2LUJvSXkwNmJNZXRhM0I0TUI0RTFPZDNwN2x6eUI2cW1SRU9LeG9hbUhoOVZ1WE5jWGpCbjZSTHUzYWdjdXVZNHJqNkVVRXllX1pfc21ZQlpRTnFBbTJSRTBVb1pHUTZLTTd6NlNHT1dRNVlaQ1dhU1pxZw?oc=5",
+   "source": "AI Weekly",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T18:27+00:00"
+  },
+  {
+   "title": "Doppel raises $150 million at a $1.25 billion valuation",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM2wyMmNyMzJMVWdDWnN3QWd1U2hySUdySUJna0IzcHRmb2V5TGdOeHNqRlVjajZkMnVZdXJpd2pnTHllUTVUdFBjWml0OS1ESmh2QWlWUmsxU2VXVjJFLURaNWZaQ1p4QTFUdXVmSWJGZDM0dG1wSGJidW5jT1hvV2NQaHBwdFlwZEJpT1E4YUZ2ZnhjTVY3REFka3I?oc=5",
+   "source": "MLQ.ai",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T18:09+00:00"
+  },
+  {
+   "title": "Irregular Raises $200M at $1.5B After Rogue Agent Breaches",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzQxRjZaaVAzN0hrSHNZdVhVaUE3NjRoLUdzdHUxSW9OU1JCNVJpbDNuOVlId1VjWWo0dUpIMHF6QUx4bkpEN0xkZFFKN09jcVRqUV9PVXFWZ2ZpREVKVGJuSVhhWktyZlZ4eVhiVlk2eEdTLUh4VHhjYzNnX3l0LVNBenJhQUsyTFRN?oc=5",
+   "source": "shattered.io",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T17:51+00:00"
+  },
+  {
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T17:26+00:00"
+  },
+  {
+   "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק",
+   "url": "https://www.geektime.co.il/irregular-founder-ceo-dan-lahav-interview/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T16:47+00:00"
+  },
+  {
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1A3aUw2RVphamg3ZE5KRlNBN1VhSmZ0cENWcWxzTVA5UDE1djY5bjJCOGs3b2txS18xZDA3aHJxNkRRZmh1Zl9TYWdVNHlkdk5ZR05yZlNMQmRwanNaQy1QcUZSQTd0QlB6VG42LVFpSElHQndSMkp1bE1JUVk5SEJxUdIBiAFBVV95cUxOWGp2ZjdtM1lNMkU3amFLajJqa2kyTjBmQUFnVlNRQzBKNEt0UjdoMThUdjJSb3hlYWlyYzBMWjlWYnlrN1VieDAtbm1JUFMtU0p3UEpsVUR1aFVhY3VENUtlUzFwdXBBcVZCNTJHRC0yNS1UZnZ0TlJCSUdGX0gyYkZla3c4c3U0?oc=5",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T16:32+00:00"
+  },
+  {
+   "title": "Aurascape raises $55M as Santa Clara operations expand",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0ZnTUtNLTdEUGlldTA4THdlS1ZIdy1mQV9zUlBnNmlBUWpfSHZMWWtOcEN2OW5Xb1hmWTdIaE9VQ1U1ck1yaFJQallMUjUwd0RBME5BZGEyMmFMRjZ0Vm0xSHh0dXBteTV4RUdKX0Zib0ZCNktkZHJyOUVqdG1Tdlp5eWVKb0FnLTFnUGtRNTJQS21IaW85bmw3VmJGN1RoYzBaV2hxVWd4b2M?oc=5",
+   "source": "The Business Journals",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T15:32+00:00"
+  },
+  {
+   "title": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
+   "source": "Fortune",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T14:31+00:00"
+  },
+  {
+   "title": "מגנה על גוגל ו-OpenAI: גיוס ענק לסטארט-אפ הישראלי אירגיולר",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IMmROZld1NHppRlp0SzhCS0xOZTBaMDVwWHFIa21aR3dMc2JJRHZ6X0oyV0I4OFg0WDBJU0NhSTY4eHNZU3VVQVRIQlU4Zw?oc=5",
+   "source": "C14",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T14:23+00:00"
+  },
+  {
+   "title": "Security lab Irregular, linked to rogue agent breaches, raises $200m - Globes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGhrY1BEcFh3OGxPQ0ctZDhlbFlkNXl6U0d1TUY0UkNYbGFJWlRrTHp1YVZXeldTVFJzeWhDR194MXlEOEZfRzRoVHU2UkhXVkNWV2hhOVh5ekp4ZE1QQ3RfNHJkdEFvR2RCeHZVdldGNmhkeExFLUpuNlRCUnJmOHRMYmtwMGhxWmxVNXJjQ2ctVy10di1HcXUtTERacjdWSHpMNTRDNTZITFg0R3gxLQ?oc=5",
+   "source": "Israel Business News",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-15T14:20+00:00"
+  },
+  {
+   "title": "AI testing firm Irregular raises $200M at a $1.5 billion valuation",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2JtUmMtZGRpdk9ueTJhVVREZjhJbko4VWc5Qnc0bTBjdnB1Tm1ZSkhsYkFCX3FnczQwSk0wczVldF9QVmw2VjNsZEVULWM0TDhqS3FiNUkwS3NZTW1YcXJwaFNKS096cVN1a2dwU3lFcGlXUzJTbE5Mb081WjBHbmRMUGY5UVBmY1BaVndvMEoyYWgwd3ptTnN1QUlxQ0N2S1RNTEhLMHJKT1U?oc=5",
+   "source": "MLQ.ai",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T14:09+00:00"
+  },
+  {
+   "title": "Irregular Raises $200M at $1.5B Valuation as AI Attack Capabilities Outpace Defenses",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZMHh2dkh1Ml85ZXc0QnpTQ1Zjd1VTRHR4LTVyRmQ0Z2czVmFMekxiUTcwUEJZdUZlVWNJcWptQTJNcWJ4QkRBbHVHNnJlSmFTZFZZYnRxNWlfZ2RmSm1Ga3RyVzJaWFpuTHNtWEhxZXZObjd0Q2c?oc=5",
+   "source": "BigGo Finance",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T14:05+00:00"
+  },
+  {
+   "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Z2Y0dFhUZXRvY0phNmJldTZ6Uk5LV2lqeWtBUnk3aXFzaXAyc0R0V004RVFJYVZuOWI5T05MVjdYcWNlbUtaN3VydVlkQi1ZNWNzVFJmZzZiSGo3YXpjT21n?oc=5",
+   "source": "Ynetnews",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T14:01+00:00"
+  },
+  {
+   "title": "AI Testing Startup Irregular Raises $200M Amid Safety Crisis",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOWx1RFEweXFUMmxRbmpFQWY1OFdoYWxZUVItZUYyWDhnTXNscnUwTy1BaThhcVRKbm9Yak0wSDJXVWVEYTg4SXJXVnotRVhQal9GWGpEeWlfUTVmT09iN3lqSzd3S0JwVEdERjRWdEk0QmFaY2J0S3dHUWE1cVB5S1Ntd3lFVmMwNklfd1F3RTJLejNPR1pZ?oc=5",
+   "source": "The Tech Buzz",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T14:00+00:00"
+  },
+  {
+   "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rX2RXdjZQT0piOUYyR0ZiTXNCdmtmdUY5eU1aVEljMGJyU3pESkY2X29CTkRWMEZXQkY3SUJLcGdBNWFXODVhR1U2cVhOZElIbXFEM1lWTnRVZ0VyZ042cFVQMlZmTHc?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-15T13:52+00:00"
+  },
+  {
+   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
+   "source": "CNBC",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T13:30+00:00"
+  },
+  {
+   "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZxbFhiQ01YZjlYRUhDb3lVaW9rQ3ZnMDg0aGN5VGhRbDAtc211bEwxaDNkRHJfTnl1NEdWLUFnbHFVM3BzRVlmeEZ6WldtVkZDME04ZGdaNkVnTS14WGJrRk51MUYwSkpfLXpHVWhoS1hsa1BhS2VSU0VYZlBaZUtTVzd6YUpPOWNWemJsam1VcHFBZFU5WjRJSdIBoAFBVV95cUxNTTd6SUJubzRuMl84UFpueTBJWDZXWDR5NmZJWXVhTjczYkhFa0Z4Q2lMMzRyX2JyeW5uby15aGNTaW1iMzVHN2owMkkyQWk0bzFaWUJWV3RUbUJjQlJqN2ozemYwWGZid1BTUmpsTV93RVNvc0Q5MHZhM002VUFDcFZObHpYVk02YXNENGFkQk9PQ0pRaWZ5T2lmV3RqWFIy?oc=5",
+   "source": "CNBC",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T13:00+00:00"
+  },
+  {
+   "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-15T12:00+00:00"
+  },
+  {
+   "title": "Mentiora Raises €12M Seed for Enterprise AI Data Layer",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUhXU1lXdmhQTF9ybVdSeVpaQVdzTnNobXlVelpxRkpyODJmcWpFam8tS2Jjb2Q2dHRXcVpEX1J4RWVPd25TOW9IaG13UTZIX000MlFtYmMzTTVZalJlMFA5anJrZjY1SEtlM2k2U24zUnVHMDlBNDlISmFvamxzM1htMmF6bkJ3UUpyTU9VUHBjS2xxT0ZwMmY0bjlNeTBQ?oc=5",
+   "source": "shattered.io",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T10:36+00:00"
+  },
+  {
+   "title": "Rogue AI Agent Breaches at Irregular Lead to Security Concerns and $200M Funding",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yMllmSEZjX2FhX2JtcVZMQk9ZOUR3WXA3SXJNYUh1U1ZZdzhGQnlTVjhCUXI2RjJjSHZuUUNNeDlRTWdvWnREanBfTWVsVno1SVF2bTliVQ?oc=5",
+   "source": "OECD AI Policy Observatory",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-15T08:00+00:00"
+  },
+  {
+   "title": "DGO Acquires Media Rights for First Three Editions of Nepal Football League",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2Z3dUYzFCaUlqVy1Ba19rSHVDaTVVZ0tvWDFNaUc4YVNHeW1jUDBNVm5FR3BQcnRLQV9nZnRzcFRpRU96NWRxYkxaSTE5M2FkZ1gtRGxScmNLZnllV0RIUGpTTUlnZm9OcVlv?oc=5",
+   "source": "TechPana",
+   "region": "global",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-15T05:42+00:00"
+  },
+  {
+   "title": "CrowdStrike Eyes 400 Million Dollar Deal to Acquire Israeli Startup Novee",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUp5c2djU1A5SllpeXRiN01zSU42YjdGaUVMRHVqRnV2MzE2NllBdWRISklKR09kclF5cmJDRU1wWFpOeURqYTg4a2xVX2V3Y2dSOEJndzBDZ3BHYWJiVTNQTXI3ejROc3ZQMzdtRDdnMFl1QVVrMmMtZ25DcThNT2pLS3RDanhTM0xiNG5XaVg1eUR4VTNqdm9Uell2MjhZWnY2THpaVE1ScGMtSnFYQ0pBazRRWGRmbFc5Skd4a0pwY21SNGh4N2F3?oc=5",
+   "source": "Asia Business Outlook",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-14T23:09+00:00"
+  },
+  {
+   "title": "Exclusive: Quantum startup QuamCore raises $34M",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnRKU0pjWkM2VTRhWlFkdnVkRTlORGZ3WXJlaXJEZDRTYWxjX0ZLbnBDeEpteEZTSmx4dHppaU9xN0o3ZXF4a2FIWHNqT3BMZTRBNTdEUmM5RzI2UElZcVJTdTFnNVdnSHZwamc4WTd4ZE9UeWxpbmVndGtmSjNJbEpYOV9UWGdDWmdhTHlGZXVPYzZlLTljcDNpZw?oc=5",
+   "source": "Axios",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T19:08+00:00"
+  },
+  {
+   "title": "Oxford Medical Products raises £14m to bring drug-free weight loss pill to market",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXNRakFIby1Nc1puVjRWeFJLUmJoQ1JiTV9PMHJsZTNMZWM4cFB4RE5nLTQ2d3dKVzUycGNITUlUVkNYMnFJeUd1cGdHemFzY252c2pkMFlzdUtXaGNLUTFjdk9xN3R2UlktcVpjbkxmOFZ3OFUtOEdWZTFEV3pBRzg5Uk04TW5WRC0tdXhOb1o3Wmk5bExXczdMeVhLRk5SOXBhZnNBVVhrMnR4NkFGWVE2ZUhPUmhwZlFtY19JVGhldmdWUjJLMXQxS2xGTUdEdEtrTjNtRHg?oc=5",
+   "source": "UKTN",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T18:17+00:00"
+  },
+  {
+   "title": "Healthtech compliance startup Assuric raises £2m seed round",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3IyVHIxTEZyZlRkR0ktVG1VY29UQUhQV05uVFZtdXlGV0x5SmFIM1F0eC1RVmZpNGNnOC1YejNXY0VjQkV2N2hhNFd3SkhaTEZnTUpBRWtPLVNKVGRDN2pybWlUeWszeTJ0Rmp0OHBwNEZ1a2lkRXUzMm9nUVhrR3VVUDVYclZERlpjWWtVZW5RSmVyRTZ2QmQ3LUczOFRZMGstRnFuUEFIODVv?oc=5",
+   "source": "UKTN",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T18:09+00:00"
+  },
+  {
+   "title": "Israeli startup QuamCore raises $34 million in bid to build million-qubit quantum computer",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5",
+   "source": "Ynetnews",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T17:38+00:00"
+  },
+  {
+   "title": "ShopperAI raises $9M to put AI on supermarket floors",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFk0SVlwRGhlMVczYm1rV1l3Q1c0S2drak5BVWVUY00yTVVFUHlsY3YwbkVGNjJFTlprbmdHQ3pnZXh5Q3kyZU41ZTV4d2xsVjItb0ZqcUczZGk0eTJUZ1NqaVJRaDBuY3F0Vzd2bnI4bHFva1E3TG1LcHdieVZfVmtPVUtTcWhqcU4xWXdn?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-14T16:11+00:00"
+  },
+  {
+   "title": "ShopperAI raises $9 million to bring AI into physical supermarkets",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZlQ2dERJM2h4Q3ppdERNRlJGR250R0NtU3Z1eGhWX2tIV0pjMUNfcENzbVJMUUJYUFZsUC1tdl96eG1qVjhCTk1fWVdMcXA2alRpS0c5SUZvQnVKalVHMnlLR0VEN1Rw?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-14T15:54+00:00"
+  },
+  {
+   "title": "Exa Raises $500 Million at $7 Billion Valuation in Series D",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QTnlWNFR1dEpEQTlCUVNNVzlBRFU5NWFaclBDNTZHM05qQk9OM0JSSzRnTUZtQmktY0k3SnlOU0ktTDlBaUNzNk5jVmZoNm1WTVRKU0JuLXM?oc=5",
+   "source": "www.tokenpost.com",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T15:43+00:00"
+  },
+  {
+   "title": "Singapore's AliciaBots Raises Series A Funding to Expand Autonomous Ship Hull Maintenance",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUxWRUl4Wnk1ZWQ4VEF5WmVJWlBGczN0RzBQT0ZJVTVUQ2p2RVRKdFlXTlhUdThYdEh3WEtXb3BKVmMxemN5NlFyQXA1bjl5a29XMUFLb09qX1AxNjBjSFpSZDZiVmtjRWMwVXJJMElTYnl3cGlmVTBDcHl3RkpNY1FaX3p3eTdnZVR5QlEyaW9NckVqTUR4MEw2a1hyQjZMWll4bVUtcHZSM2lMN1BXTThPR2FKd1dPZ2VWRFRfN0ZIX1pp?oc=5",
+   "source": "AI Insider",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T14:48+00:00"
+  },
+  {
+   "title": "Cisco acquires startup Crimson Ray to enhance Splunk AI security",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFZrUWdIRG1WQ0dQY1h5TUNNUy0yaC1manJJbHduTG55RlBBNnlJRXdhNTlTNFRPcnJMdFRfN0JPMUJWWE5aWUZJUVFiaFZ1Y2dCZ1NMQzN5LWJYN2IxakFfNEl0c1BqSVNLOWJkUUtZX2hrMHNCQUNiYnROdTFDSzVOT3J0Zkk2OTlGckhaT2V4VFY1ZFhYSjlISQ?oc=5",
+   "source": "MSSP Alert",
+   "region": "global",
+   "tags": [
+    "exit",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-14T14:08+00:00"
+  },
+  {
+   "title": "Israeli Startup QuamCore Raises $34 Million to Develop Smaller Quantum Computer",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZ3lKYlFfdm1LaC1mZHNURFdmUDA4ZzRWVmx6ZE9GOXhKcTBjZkFBRVhlRVBsZVJMYjV4am9HOXF0OWpXYlBlT2RhU0pIMFF1RnZ6ZEpod1BjMkF0Y0h5Rl9kNjNhQjN3ZGlHRWdWTHpwMTJSNmttd1pVXzJqeEJTWXVHOHVSc3NHWFpSWDlCOS13Y0JRY3hReVplVDJEaHZvR19nWGFEZFpZQkpzQzd0WkZwYXc4eXUwei16SXNZRndxNDduNTdwQjlhMWx5M0U2OU1nZ3dLX3dWcXdyUkN0cjEyTlBGWlVkWTVpTmh3S1REdDZrcXBxenVVcTJlSkZhODFIc3RuRXhRbUV0VThCOWJ6Y3FqRHJuRm9tTk5uZ0lkUmN3OWJxbmlxcG9TQUpV?oc=5",
+   "source": "Haaretz",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T13:44+00:00"
+  },
+  {
+   "title": "SciSparc jumps 60% on Israeli AI drone company acquisition plans",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlpUQzlkMFVFQlBjZTFQZjJHUnU2cE5GVC1QMEVsRkVhcnc0WGo0eW5JUFBMSDVlMkRHWlpqZ1dVUTNrazkyNUhRd1dSYTd3WlkwT1VyV21BN1BjSDlXM0NQQlNYWTlOdi12QkdOUVdydi1ndEpQVmE1M0RhSXlYV01qenJpRWlfZTJBMWE1YUNfc01hRGdxcnBfYWt5T09xaFJJYlFOTXBWS0U3bi02WGNVNk4tbDl4bXhyTk9LaHQ2Vll5?oc=5",
+   "source": "TradingView",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-14T12:48+00:00"
+  },
+  {
+   "title": "SciSparc Signs Non-Binding LOI for AI Drone Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWxYaHdpVWFuV2VEWjd6UGt2cmxlLXlaYVFkZFpMTC1NRkdna3FsanV3Nk1Uc3o1OG4waDFGOHQxRFNScFQzOTVLWkYwUjhfZ2U4S0lNT1J4NVl4MVdGcFllZHB0VlJtc3VTOXZRWnZQdGdhSndWUWZsVmZxYzZRY053YWJEUjUxSk05aVBpNTdFc2NFMnRIUjM0MERXdDNBSVd3MThnenB5Wl9OVzVFYVhRVDZXLTZjVnhnRA?oc=5",
+   "source": "StockTitan",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-14T12:32+00:00"
+  },
+  {
+   "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
+   "url": "https://www.geektime.co.il/quamcore-raises-34m/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding",
+    "exit"
+   ],
+   "published": "2026-12-14T12:00+00:00"
+  },
+  {
+   "title": "QuamCore raises $34 million to challenge IBM and Google with a new quantum architecture",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XMlJnZV9lODU2MGotaVFZWUdWRHA1UDk3b1loUFB1R3N3MGhiMTluWHNPY3B5aTFDeFkyaWdEUFFCQXFhTll2ak5RSlVvSWtSYTlTd0MwRlYxQ1E3THBnSmlaeHUtVjg?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T12:00+00:00"
+  },
+  {
+   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
+   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "ai"
+   ],
+   "published": "2026-12-14T12:00+00:00"
+  },
+  {
+   "title": "CrowdStrike on verge of acquiring 18-month-old Israeli cyber startup Novee in $350-400 million deal",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pelQzUlI0cy1jcDctVkc0dFZBeFpNbVVBOTNHTVlJdVY0Nk5aTWxOQWdlc21lSmJ0ZHlZNktqZUEtM2RLV2VpYURfOVZNdWlfVTBUTVRJUFpVUjk4a2doXzE4bzM2azg?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-14T11:17+00:00"
+  },
+  {
+   "title": "אילת רוצה את הסטארטאפ שלכם, ויש לה הצעה בשווי מיליון שקל בשנה",
+   "url": "https://www.geektime.co.il/open-seanovation-2026/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T09:23+00:00"
+  },
+  {
+   "title": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWWprS1ktOWtKcXlMLUVZNGFwNXo3a2JRLXUyR2llNGFvQS1TZ05kU2pXYUNMNXlpbUpMMG5VV2Y2SzVGS0QtX2FsSTlrRDRBMTY2V19Fam4xNkh3dTVma0xIb2JLQVE?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-14T08:36+00:00"
+  },
+  {
+   "title": "OpenAI Acquires NextSlide to Build Presentations in ChatGPT",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUko0cF9PYy1LaThPd2FxcGpNc0hXcGhRdk5QZFJKNEg3eVVKemh1bWhmbmhBaU9yaHlvV1gyVm5JNkpDMVBsY2ZCai1uc0h0dHhHRXRQMzc5UWhJcXV4YVNCaVZaS0l0NGI5cTNsWDNGaHphaVZqdmtTcmRhOFRCcllHWWh6R2EyZFVsLWo3LVlGZm9K?oc=5",
+   "source": "TechJuice",
+   "region": "global",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-14T08:05+00:00"
+  },
+  {
+   "title": "אחרי אקזיט של כ-400 מיליון דולר, יונתן לנגר גייס 60 מיליון לסטארטאפ הבא",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNllfUXB3eThqSUJWcVBtdDVpMldUNHc0MXhRbTd6bHhrLWRNYVVYYmVUbTBkUUJpM2dmN3kzRG4wZkprQWFRalByTjB0SFg4cmoxaDdqZUNzTGVzVHlGQTV6dllNMFZC?oc=5",
+   "source": "ביזפורטל",
+   "region": "il",
+   "tags": [
+    "funding",
+    "exit"
+   ],
+   "published": "2026-12-14T06:03+00:00"
+  },
+  {
+   "title": "Opmed raises $30 million Series B to put AI agents into hospital operations",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlhpdHg1Qllnb2ZSdTd5cFFobGJuOUlta2xYaW9JVkp3dkotdjlmVnVTYlpWOWlqM3VqMnMzZGpqeGNoaEtJZGdUY3NaQXlzZXBadXJGQkJkSzlUcDJLMkE0TklNYXAzNXEzYm4yRnhJbGUwdFpDcDV6R25mR25tQVc5Y3Rha1RINk8tQ3pCNFFUUzNOV19nX1lZSHB1LXhEUkZ0a3Jn?oc=5",
+   "source": "news.lavx.hu",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-14T04:16+00:00"
+  },
+  {
+   "title": "Octopus Energy acquires majority stake in Noida startup Flock Energy",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONEFpaVNIa2ZHbmYtRnpvM3BHU1JXeDNPNmNKVHMyajhOdE1sRFA1ckZKQWpIS0xqZWRtMW53bGdqak1ldmJ0elAwWnA4bllRcmpKRllpYWlWeExXdGduMVg2ak54OU93NGxGU2QxUG1WUEV2Mm9kdzU2RVN2VDI0WEFOYzJDWUJBZjR2OGFJbjc5bU40WUpuQW5IVG43UHNnQXh3N3N4XzJ5elluRlJkaFk3emh2QTg4WjdhTEJFZElWd2Q0Tjg1Zi1OdDhwMUVOWWd0MnZxdjhkaDNYcHVUU2lsWWNVTnPSAbcBQVVfeXFMTk5QZVB0NGh6NHlVLUJsZ1B5WkwwMTdObFNqUmtNYkFzNTFNbjFwSXpXZzJLQ2lBQ3F4blI5TE1DWmZCZUl4N244R2JuaTRSaERKcUpOb3FHc0UyM1FhNHN0QWx5REczdm44cTFUaTZWZVNrYnNjQk9NMm9uNC1FNlZTRUFqaVc1YW5TMUwtaEJFaDAxdmk1TEhhd1VQZXlqbC0yd1FLSHY5Z0FBdFN4VmV1bTFzckN3?oc=5",
+   "source": "TechGig",
+   "region": "global",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-14T00:05+00:00"
+  },
+  {
+   "title": "Zafran Security raising funds at $1b valuation",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzSVp3cklobjNMS3ktVG4zNkt1MDRtdjRSWXBuRzNwbEJyZEQ2b2FVQlpxUGlWdXNuOXB0dWl4N2M2WGs3LWtjM0JQVWJhU0w2RkZteEtLLWRtbU1rQmY3ZEE3SFM5bHlnSW1MZU5kZ1cwOUk?oc=5",
+   "source": "גלובס",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-13T18:04+00:00"
+  },
+  {
+   "title": "Zafran Security raising funds at $1b valuation - Globes",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFp5SVk5TUhDcXZBQ2xDYmZMS0F2WllyWF94RXBRMi1qMDRsVXpUb1I3cnc4SU1wMV8xd2llMjZhZG05V00tRXZkNWp3YnRNZUZwTjZyczczRlhCc2xHMDA0ZUJ0dmdMcUp4b1lzWVY4dmdIXzlSRWJqeE5JU252aEZWbXByM2c5WWNaZmNFdm1WR0ZUdVE?oc=5",
+   "source": "Israel Business News",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-13T16:26+00:00"
+  },
+  {
+   "title": "Kairos Materials raises nearly $100M Pre-A to scale AI-driven materials discovery",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUEyWHExWUVrTmVEWVVod0dQLTVheVZRLUxwUnlaWnE5aFI1YWZGcUd5VEFpdG0zNzFDN1BFTzk5Z09jMkRHQ1dPTG9ndFFDcmE0SllJejFkVjVreTM4NFI2anRya2w4eFZLSHpfcDJRVkJPbEhER2tkaUJiMWhmVl9VT1JSUGwxYkhtYzJ0Szh2dlpZSXFfaDg5S1ZMY2JScjJlTlNfcFFDUV9JNHc?oc=5",
+   "source": "news.lavx.hu",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-13T13:10+00:00"
+  },
+  {
+   "title": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVTZ0VEZqX1B6RmdKVTRRRGlGMUR5THZLbmNQRVVFeVpKS0xsejFyMzlRbUhqWWlBVzMtbVIySnZzTnIyZE1ZMl9lTUJVeUFJQVVFZ1htZ09jZm45TlB0Wl9ybzJFMFFa?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-13T12:02+00:00"
+  },
+  {
+   "title": "Crypto VC funding: QIZ raises $19M, Amadeus secures $8M",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFJQZHVRclRseGVtNDlmUEZUeS1Nam1PdjZxS0kxWmJodTR0aFJCdjZETkpQZ2E3OS1NUkRQY2M0c0xwMGVVb3ZFWVA1bk5xUEFXUFBSZlRmR3lZZmVZckN4bnNuck5Gc0ZmeDk5cUVreXVreGxQNnVqRUJnVl9WTzA1TVpXeHpVNW9xWmdpOTZ5aTI5aFZfa2I1YS1MT0JLUEFCQmJ2QjFXNXNNUmc?oc=5",
+   "source": "WEEX",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-13T09:21+00:00"
+  },
+  {
+   "title": "Chainalysis buys AI agent payments startup Gen Labs in reported $100M deal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEFYRDZpMGxJekxUOXVCVWY3dUxJaUg3VXZyOXgwUmIxdWI5OS1aMDNGQTBwZDhrOHk1R0hzV1Q3MXJWeHlpWGdSUHJOanh1QTZueWJqRW55bEhPOE5SUlJhdDQ4WVEwbUMtQy1FM3pzbzItNFZqT1phWUdFdVUzenBtcEdpVWt5MjE4OXZXb3ZxTExCbnRpdjNR?oc=5",
+   "source": "MLQ.ai",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-12T14:22+00:00"
+  },
+  {
+   "title": "Chainalysis Buys Stealth Israeli Startup Gen Labs for Estimated $100M to Track AI Agent Payments",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcFV0MElsR3ZDRjFzOUEwT0tTOFJxZUtOSDF1c2JXZUhtZk9jZlJzUzgxQm04bjdTeVJaUmU4bjc2MEtvMjdOLXBhUktXMVVvS0ZBWElacFZiRE50RVZpQlVYWTFnZmx5NHN5X2N4d245ZU1kcWJNNXA2WE9UQ3hDa2dWMzdRTWUzVFhzR2RvbHhybnJrNXpQN1AxbDZlSzFsc1Z2dlMwNkYxY2pHWUZUY1VocWoxd0t3cFlSX2JWM1ZDZw?oc=5",
+   "source": "news.lavx.hu",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-12T14:10+00:00"
+  },
+  {
+   "title": "Daily Digest: Anthropic co-founder Tom Brown donates stock as company raises 'catastrophic' AI risk assessment",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEt6UVZtMkpOcDY3VkxVMTB5VGlEYzNEMkVoNk8wTE05TUJDZ3o1NW93SGgwSlpCVXB3NmVHZjlROEdGYmd0TDB5Vlp1ZktuZDZfN2VSWEVKVVNveWZsQmd2OGwwVmZhTUlVMmdRVTEtejVDTGxHcHhESUNmcmFfSjBSZlNYcHl4QjJ2U09yZW42RzduTUhXanpZN3B3b0Y0NWJYOWZ6MW5weVpfSUxzN2Zn?oc=5",
+   "source": "The Business Journals",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-11T22:22+00:00"
+  },
+  {
+   "title": "Cisco Quietly Acquires AI Security Startup Crimson Ray in Fourth Deal Of 2026",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS3lleGRadTBCV1hsTTFFMVRDOFk0cy10cXFWdzBaVEd2cWhaUy03cmp1aURVeHBHczExeHFlVnRWWnFJa0ticld3Y2hrSEt5c3NhTllueVd2NUQwdW1IQklpSndIT2hmNDM1dmpvN0JuUWNzdW5OMUlmMFpzZUhwb19nR1YzNS1xOGVPUXREV0RsVTdjVEZTbnE1cUdDbzJKRFhDTjVlcjd2VTRUbkxqMWNmS3lYSHo0dGc?oc=5",
+   "source": "CRN",
+   "region": "global",
+   "tags": [
+    "exit",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-11T19:09+00:00"
+  },
+  {
+   "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-11T18:58+00:00"
+  },
+  {
+   "title": "FRAXIS Raises €1M - ArcticStartup",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMUh2YlRKaHdDY2RTUFgzb1QxcDduM1hDbG9WTEFEYVUxQVJfMFR5ZVM2R0JCczFvSlhHZjFRbnF4MnpFSkU3UXQ5QldYRUpXNDNINFl1MWhIY0Vyenp30gFfQVVfeXFMTVcxSHZiVEpod0NjZFNQWDNvVDFwN24zWENsb1ZMQURhVTFBUl8wVHllUzZHQkJzMW9KWEdmMVFucXgyekVKRTdRdDlCV1hFSlc0M0g0WXUxaEhjRXJ6enc?oc=5",
+   "source": "ArcticStartup",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-11T14:07+00:00"
+  },
+  {
+   "title": "AIR Security Raises $50 Million to Protect Agents",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZk1mR1NDVFNoTjE2aVVZX3NYNzVFTXQtdDhIS19IN3N3Vm9TeE1Qb3NXZnNKUGpMdERGNEtWeHRlUl9ETWtPa2dLTXRXTkZweXpYazUxZTFnb1MwTzUyTndvcHlVT0NGeGZUazlMVzZvbkpqX0pLeFNpd0Noak9tNlktM29DWFVPUkE?oc=5",
+   "source": "Brief IA",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-11T12:19+00:00"
+  },
+  {
+   "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+   "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-11T12:00+00:00"
+  },
+  {
+   "title": "Defense Tech Startup Funding Hits $38.6B in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMG1CLUJZOEhrRFNQa0N0UnhrSGtyc3N5ekw5UVluVkY0S0JxaFdQanBsVmQxVGZJX2N6SVpzSHRvTjdIdmRWLVB2dzZxd2lUYlNsWkpncDFzVUJOOC1zNmVRMmlWLWVKUWt5Z0JjSGVheFRLY2JCV2ttOVl5djNGdDVQRFNqMWRFVElzLXl0YUxDRXJLN3lkS3lKZjZVdVNjM3c?oc=5",
+   "source": "shattered.io",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-11T07:13+00:00"
+  },
+  {
+   "title": "Jefferies raises Palo Alto Networks stock price target to $550 from $450",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZTV0c0l1S2dsWnFOWkZNMUtrRzN4eElhcFo4SEZNMEpHUFNJMXFnenVIU1c3SUhPSzVuUFBBOW8xeFNoVzF4dXZIcWduWXdJLTFIbFFVY2JZQlQ2SVF1OFZOOXlqUV8tZHNvd3JBN2FSbHQzWllLR2thYmNacWpTWGljN2p2SFd3STFvUHBTenhWT3pDdUxXU1ViZG9vOGFQczhFbGNvQXBzOHdtNkJWTDJVaU9Fb2Y2SHZCVU9OMWg1aFhNaWo5NV9n?oc=5",
+   "source": "Investing.com",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-11T07:02+00:00"
+  },
+  {
+   "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-10T22:56+00:00"
+  },
+  {
+   "title": "Runlayer raises $90 million led by ICONIQ to govern company AI agents",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2hVUGlhVGV5cG1EZWM1RDg4VWVhN1FvbzNjekxqaE1nNy1VUERETmxwTjFJYm1ZMnl1SkxQZ3lSTDI1NEhCQkdzTm8zejIwUlU2RHNpMjF6MkdROGJiRWV6REhxNHJEcklUQkJZelp1ZldMakZhS2k3OFhud0hKeFQxV0JHeVQ0ZFBrX3NsOWo5OE0?oc=5",
+   "source": "MLQ.ai",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-10T19:42+00:00"
+  },
+  {
+   "title": "Oolka Raises $45M, Curium $9M in Startup News Today",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzBhNHRjYk5Mc3VSUXFzSjZKTjh6SFNvWWdJZFJLbHhBSGJqVDNoanp0MHM3bTM5X0EyQVNaNEkzSHhqc2VJMGpybXRabUpLU3laOEo0LTJJQWJoNFo1ckI1Y2dMX294TklaUzN5Ukg3SVctemVMZnZrMVNtdVpDTkhGdE9NSDBMTmQ3MGFuMnlVS00?oc=5",
+   "source": "shattered.io",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-10T18:30+00:00"
+  },
+  {
+   "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+   "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-10T18:24+00:00"
+  },
+  {
+   "title": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5",
+   "source": "The Times of Israel",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-10T16:06+00:00"
+  },
+  {
+   "title": "Palo Alto buys three Israeli cyber startups, including AI firm Beacon",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWh6b084MmdENU11dE1tdERzd2FPeGZqRTZpVEEyU0VBSlhhcmhRTGx3cGdPWHNHaW9mRmVJRExsdUJVRUw4eE5QWWdWdEt2bG9HeXNwX0U5UmhJeDdfTXRnQUFRamJFSnUzb0ZTWUh1cDNUTk1VTExTazBSbll0NFVpU2VhS2ZpSUJpTFJMWkE1Vk5YVC1JcFIxazZVNF9SNUZLYg?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-10T15:16+00:00"
+  },
+  {
+   "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+   "url": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-10T13:00+00:00"
+  },
+  {
+   "title": "ZutaCore expands Series C to $125 million as AI data centers face cooling constraints",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5djNqamZleXJDR3ZyNk1MWTVHUVpJTHZNMDZmZXdZbUFFZ09PU1JXRzJLOGFzdzJhRVhUZ0VlZGhNRGQ2UXZ1RzBvbVpmY1NQTDhpcHdyMV9zbHFVRTJvbm1Nb2xmMTg?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-10T12:14+00:00"
+  },
+  {
+   "title": "Public Companies Spent Record Sums Buying Startups This Year",
+   "url": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-10T12:00+00:00"
+  },
+  {
+   "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
+   "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-10T12:00+00:00"
+  },
+  {
+   "title": "Antwerp-based Beebop raises €18.4 million to ease power grid constraints and meet AI-driven energy demand - EU-Startups",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRk5wU1JUSUZZbkdzMjFza05wd1V5S2h2Q0plUUJreHlxYzNiYVpVVmFxWU85amp3ZFZZd1BtX25BbktLRVZEb1lQeHUtMVp4N3BkX254UTIza0pWeG91b29hTnBqRVVLNlgzLXNBdGlSSGJUVW9ZQ2NKWkVEUThMN1FlS1NxRjhLdTU3Mll0dlVVZGxJQnN1SWxqTDV4UW5hN2Z1WTZIWlpMUkhtZVZod2lHd2hmSUg4M2xBa0Rub0h2WGNUUDlyd2VQMldOYWdkd3VxUWUxUThNQQ?oc=5",
+   "source": "EU-Startups",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-10T11:26+00:00"
+  },
+  {
+   "title": "נראה שפאלו אלטו רכשה 3 סטארטאפים ישראלים במכה | גיקטיים",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CQ0phRzFmanZyMHRvMnZ1aG9HZzdoc3RSU3pESmlZU1NfSWVDYmNhSUp3dElKb2c3dk5TVEFSMGE2WVUxLUY2NFNCT0gxWFFET29nNEh6dlRBWXFGUG9IR3Y2MDB4dGw4MGJiWQ?oc=5",
+   "source": "גיקטיים",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-10T11:19+00:00"
+  },
+  {
+   "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-10T10:49+00:00"
+  },
+  {
+   "title": "פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה | גיקטיים",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YcjFoTElfTlFGekNlTGxFempPTjd3U3hOVmZ3NzMtSllvQjJDYWxfMjBNWmRTYk0tbEVkSzIyUGZqb1p2elkydWRnZHVnOXZsQzJ2b3JuVi1fQ2dZZHNFa1FudEdvQ0RlS18tazYxQ3RRSHpxWGlBWW1Qcw?oc=5",
+   "source": "גיקטיים",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-10T10:17+00:00"
+  },
+  {
+   "title": "Konkrd Raises A$2.9M for AI Health Insurance Broker",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa0o3TTJwNVotT2hINzIxZG8xM0FsOXhzOEY2VHdDS2x3SXNVT002NDQzMzFEck54c3RRXzd1OHA1NFpvOVBYQnB4UFE4akdHZDZWYy1qUlo1cU41NTNuVXFXQ21GSWZuaXNKMmpIQlRJb28ycDZzU3NzbVA3YnRrQmx1cXhTRWNWUURDOE1NRkp0VWpK?oc=5",
+   "source": "shattered.io",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-10T09:30+00:00"
+  },
+  {
+   "title": "Covenant Raises $500 Million to Produce Anthem Cruise Missiles",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VGNodGxlb3lSM21rVDhpcWN6aWhZZl9ocUZ4T3ZCT1lsQ05oLVQybFNlUjdCQ2JfclZCeWRJc04xLWQzc3FtbjdONUk1ZHRqVERJWTlMcUk?oc=5",
+   "source": "Israel Defense",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-10T09:11+00:00"
+  },
+  {
+   "title": "Palo Alto Networks acquires Israeli cybersecurity startup Tamnoon for $70 million",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tR041U0QzZkM1Slg4bVRKU29QYXFzREdNbkh3eTVwWm1QWFpGN1ZFb2FlUDl5MEpaYVZGSXUzb1Q2cnBZY3hWZ3RGajhqcXVIWThuS0M3eEw0Y3NhYzJWQXVhNkp4MjA?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-10T07:06+00:00"
+  },
+  {
+   "title": "Palo Alto acquires 10-person bootstrapped Israeli cyber firm Botanica for tens of millions of dollars",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wbjVKNlBuUHozME1OaEdmY25qb0N1QnlGWVNvQUdPWkVHQXpLOFRrV1pwVmt2ZlQxZDZHc0RCSkNicVYxQlZpVlE3V0c3NEV1MTJPQXkxSEt2NUNIZFphM05WWHZQb2hH?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-10T06:39+00:00"
+  },
+  {
+   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "source": "TechCrunch Security",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-08T16:41+00:00"
+  },
+  {
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-04T20:51+00:00"
+  },
+  {
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-04T00:38+00:00"
+  },
+  {
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "source": "TechCrunch Security",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-03T16:27+00:00"
+  },
+  {
+   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-02T07:00+00:00"
+  },
+  {
+   "title": "Khosla Ventures files to raise more than $6B across three new funds",
+   "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-01T14:20+00:00"
+  },
+  {
+   "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-01T08:00+00:00"
+  },
+  {
+   "title": "Africa’s LoftyInc Capital closes $60M fund to back early-stage startups",
+   "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "fund"
+   ],
+   "published": "2026-12-01T06:00+00:00"
+  }
+ ]
+}
