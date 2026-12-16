@@ -42,7 +42,7 @@ FEEDS = [  # direct publisher feeds first: when two feeds carry the same story, 
 ]
 
 TAGS = {
-    "funding": r"\b(rais(e|es|ed|ing)|funding|series [a-f]\b|seed round|pre-seed|seed funding|round|valuation)\b|גייס|גיוס|סבב|הון סיכון|שווי",
+    "funding": r"\b(rais(e|es|ed|ing)|funding|series [a-f]\b|seed round|pre-seed|seed funding|round|valuation)\b|(?<!מ)גייס(?!ת עובדים)|סבב|גיוס הון|גיוס של|הון סיכון|לפי שווי",
     "exit": r"\b(acquir(e|es|ed|ing)|acquisition|buys|bought|merger|ipo|goes public|spac)\b|רוכשת|רכשה|נרכשה|רכישה|אקזיט|הנפקה|מיזוג",
     "fund": r"\b(new fund|closes .{0,40}fund|venture fund|vc fund|limited partners|lps?)\b|קרן הון|קרן חדשה",
     "cyber": r"\b(cyber|security|ciso|identity|zero trust|threat|siem|soc|ransomware|cloud security)\b|סייבר|אבטחת",
