@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-16T18:51+00:00",
+ "updatedAt": "2026-12-16T18:52+00:00",
  "sources": [
   {
    "name": "Geektime",
    "ok": true,
-   "items": 6
+   "items": 3
   },
   {
    "name": "Crunchbase News",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "name": "Google News · Cyber funding",
@@ -104,17 +104,6 @@
     "exit"
    ],
    "published": "2026-12-16T13:02+00:00"
-  },
-  {
-   "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
-   "url": "https://www.geektime.co.il/cyber-job-offers-122026/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding",
-    "cyber"
-   ],
-   "published": "2026-12-16T12:00+00:00"
   },
   {
    "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
@@ -198,17 +187,6 @@
    "published": "2026-12-15T17:26+00:00"
   },
   {
-   "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק",
-   "url": "https://www.geektime.co.il/irregular-founder-ceo-dan-lahav-interview/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-15T16:47+00:00"
-  },
-  {
    "title": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
    "source": "Fortune",
@@ -217,6 +195,16 @@
     "funding"
    ],
    "published": "2026-12-15T14:31+00:00"
+  },
+  {
+   "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Z2Y0dFhUZXRvY0phNmJldTZ6Uk5LV2lqeWtBUnk3aXFzaXAyc0R0V004RVFJYVZuOWI5T05MVjdYcWNlbUtaN3VydVlkQi1ZNWNzVFJmZzZiSGo3YXpjT21n?oc=5",
+   "source": "Ynetnews",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T14:01+00:00"
   },
   {
    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
@@ -291,16 +279,6 @@
     "cyber"
    ],
    "published": "2026-12-14T11:17+00:00"
-  },
-  {
-   "title": "אילת רוצה את הסטארטאפ שלכם, ויש לה הצעה בשווי מיליון שקל בשנה",
-   "url": "https://www.geektime.co.il/open-seanovation-2026/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-14T09:23+00:00"
   },
   {
    "title": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since",
