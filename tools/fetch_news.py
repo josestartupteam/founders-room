@@ -30,15 +30,15 @@ def google_news(query: str, lang: str) -> str:
 
 
 # keep: "all" keeps every item; "business" keeps only items about money moving (rounds, exits, funds).
-FEEDS = [
+FEEDS = [  # direct publisher feeds first: when two feeds carry the same story, the first one is kept
     {"name": "Geektime", "url": "https://www.geektime.co.il/feed/", "region": "il", "keep": "business"},
-    {"name": "Google News · גיוסים בישראל", "url": google_news("סטארטאפ גייס OR סבב גיוס OR אקזיט when:7d", "he"), "region": "il", "keep": "business"},
-    {"name": "Google News · Israeli startups", "url": google_news("Israeli startup raises OR acquires OR acquisition when:7d", "en"), "region": "il", "keep": "business"},
-    {"name": "Google News · Cyber funding", "url": google_news("cybersecurity startup raises OR acquires when:7d", "en"), "region": "global", "keep": "business"},
     {"name": "Crunchbase News", "url": "https://news.crunchbase.com/feed/", "region": "global", "keep": "all"},
     {"name": "TechCrunch Venture", "url": "https://techcrunch.com/category/venture/feed/", "region": "global", "keep": "all"},
     {"name": "TechCrunch Security", "url": "https://techcrunch.com/category/security/feed/", "region": "global", "keep": "business"},
     {"name": "SecurityWeek", "url": "https://www.securityweek.com/feed/", "region": "global", "keep": "business"},
+    {"name": "Google News · גיוסים בישראל", "url": google_news("סטארטאפ גייס OR סבב גיוס OR אקזיט when:7d", "he"), "region": "il", "keep": "business"},
+    {"name": "Google News · Israeli startups", "url": google_news("Israeli startup raises OR acquires OR acquisition when:7d", "en"), "region": "il", "keep": "business"},
+    {"name": "Google News · Cyber funding", "url": google_news("cybersecurity startup raises OR acquires when:7d", "en"), "region": "global", "keep": "business"},
 ]
 
 TAGS = {
@@ -48,6 +48,16 @@ TAGS = {
     "cyber": r"\b(cyber|security|ciso|identity|zero trust|threat|siem|soc|ransomware|cloud security)\b|סייבר|אבטחת",
     "ai": r"\b(ai|artificial intelligence|llm|genai|agentic)\b|בינה מלאכותית",
 }
+# Google News pulls from thousands of sites; keep only publishers we trust (matched case-insensitively).
+TRUSTED_PUBLISHERS = [
+    "ctech", "calcalist", "כלכליסט", "globes", "גלובס", "israel business news", "themarker", "דה מרקר", "geektime",
+    "times of israel", "jerusalem post", "ynet", "haaretz", "ice", "techcrunch", "reuters", "bloomberg", "wsj",
+    "wall street journal", "financial times", "cnbc", "forbes", "fortune", "axios", "business insider", "venturebeat",
+    "siliconangle", "securityweek", "dark reading", "the record", "cyberscoop", "infosecurity", "crunchbase",
+    "dealroom", "pitchbook", "the information", "sifted", "tech.eu", "calcalistech", "no camels", "nocamels",
+]
+STOPWORDS = {"the", "and", "for", "with", "from", "its", "into", "after", "raises", "raised", "million", "billion",
+             "startup", "israeli", "series", "round", "funding", "valuation", "של", "את", "עם", "על", "מיליון", "דולר"}
 ISRAEL = r"\b(israel|israeli|tel aviv|herzliya|jerusalem|haifa)\b|ישראל|ישראלי|תל אביב|הרצליה"
 
 
@@ -79,6 +89,35 @@ def parse_date(s: str) -> dt.datetime | None:
     return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
 
 
+def trusted(source: str) -> bool:
+    s = source.lower()
+    return any(p in s for p in TRUSTED_PUBLISHERS)
+
+
+def words(title: str) -> set:
+    return {w for w in re.findall(r"[\w$]+", title.lower()) if len(w) > 2 and w not in STOPWORDS}
+
+
+COMMON_CAPS = {"series", "seed", "billion", "million", "funding", "round", "valuation", "exclusive", "startup", "startups",
+               "security", "cyber", "cybersecurity", "data", "israel", "israeli", "raises", "raised", "acquires", "with",
+               "from", "after", "report", "new", "global", "capital", "ventures", "venture", "partners", "fund", "agentic"}
+
+
+def entities(title: str) -> set:
+    """Capitalized names in an English headline (usually the company), minus common headline words."""
+    return {w.lower() for w in re.findall(r"\b[A-Z][\w-]{3,}", title)} - COMMON_CAPS
+
+
+def same_story(a: dict, b: dict) -> bool:
+    """Same event if most content words match, or the same company appears in a deal of the same kind within 3 days."""
+    wa, wb = a["_w"], b["_w"]
+    if wa and wb and len(wa & wb) / min(len(wa), len(wb)) >= 0.6:
+        return True
+    deal = {"funding", "exit"}
+    close = abs(dt.datetime.fromisoformat(a["published"]) - dt.datetime.fromisoformat(b["published"])) <= dt.timedelta(days=3)
+    return close and bool(a["_e"] & b["_e"]) and bool(deal & set(a["tags"]) & set(b["tags"]))
+
+
 def fetch(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/xml, text/xml"})
     with urllib.request.urlopen(req, timeout=25) as r:
@@ -99,7 +138,7 @@ def items_of(xml: bytes):
 def main() -> None:
     now = dt.datetime.now(dt.timezone.utc)
     cutoff = now - dt.timedelta(days=MAX_AGE_DAYS)
-    seen, items, status = set(), [], []
+    seen, items, status = set(), [], []  # items are collected per feed in FEEDS order (direct feeds win duplicates)
     for feed in FEEDS:
         try:
             raw = list(items_of(fetch(feed["url"])))
@@ -117,20 +156,26 @@ def main() -> None:
                         title, source = m.group(1).strip(), m.group(2).strip()
                     elif via:
                         source = clean(via, 60)
+                    if not trusted(source + " " + via):
+                        continue
                 tags = [t for t, rx in TAGS.items() if re.search(rx, title, re.I)]
                 if feed["keep"] == "business" and not {"funding", "exit", "fund"} & set(tags):
                     continue
                 key = re.sub(r"[^\w]+", "", title.lower())[:80]
-                if key in seen:
+                region = "il" if feed["region"] == "il" or re.search(ISRAEL, title, re.I) else "global"
+                item = {"title": title, "url": link, "source": source, "region": region, "tags": tags,
+                        "published": published.astimezone(dt.timezone.utc).isoformat(timespec="minutes"),
+                        "_w": words(title), "_e": entities(title)}
+                if key in seen or any(same_story(item, it) for it in items):
                     continue
                 seen.add(key)
-                region = "il" if feed["region"] == "il" or re.search(ISRAEL, title, re.I) else "global"
-                items.append({"title": title, "url": link, "source": source, "region": region,
-                              "tags": tags, "published": published.astimezone(dt.timezone.utc).isoformat(timespec="minutes")})
+                items.append(item)
                 kept += 1
             status.append({"name": feed["name"], "ok": True, "items": kept})
         except Exception as e:  # one broken feed must never stop the others
             status.append({"name": feed["name"], "ok": False, "error": type(e).__name__})
+    for it in items:
+        del it["_w"], it["_e"]
     items.sort(key=lambda x: x["published"], reverse=True)
     payload = {"updatedAt": now.isoformat(timespec="minutes"), "sources": status, "items": items[:MAX_ITEMS]}
     OUT.parent.mkdir(parents=True, exist_ok=True)
