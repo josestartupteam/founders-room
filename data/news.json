@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-16T18:52+00:00",
+ "updatedAt": "2026-12-16T18:54+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Crunchbase News",
@@ -24,7 +24,7 @@
   {
    "name": "SecurityWeek",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "Google News · גיוסים בישראל",
@@ -39,7 +39,7 @@
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 8
+   "items": 7
   }
  ],
  "items": [
@@ -86,16 +86,6 @@
    "published": "2026-12-16T14:25+00:00"
   },
   {
-   "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
-   "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-16T13:44+00:00"
-  },
-  {
    "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5",
    "source": "CTech",
@@ -104,6 +94,16 @@
     "exit"
    ],
    "published": "2026-12-16T13:02+00:00"
+  },
+  {
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T13:00+00:00"
   },
   {
    "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
@@ -116,16 +116,6 @@
    "published": "2026-12-16T12:00+00:00"
   },
   {
-   "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
-   "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T11:30+00:00"
-  },
-  {
    "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWVEZUS0NBWi1TTlpDb2dHUFB4dkZjUno2NmpIN2ZhaTZzaWszNWVudnplNmt3UGFpNXN1dmg1ZldhWlB4bTRDMUZtYy1iNmpKQTk0YTh3NmRaWmdFOVBtem80RmdKbllv?oc=5",
    "source": "CTech",
@@ -134,16 +124,6 @@
     "funding"
    ],
    "published": "2026-12-16T09:24+00:00"
-  },
-  {
-   "title": "Startup News Today: Mettle Capital's $335M Fund, FreeFly Raises $2.2M",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSjl5MFR4d2tkVXgxbFY2LWlLZ2hYbmpaR2UtaXlkcGxabVhOSHpQMk1EX1dxTnZJQTFqUUZtOURwSGVvX0ppczdGLVRhckpoWjkxRUlZV3NjZTU0eDhaQ19wZW1iNnJROHpqZjRmYU9Ba2cyODg0TnhpSVR5ZjDSAX9BVV95cUxQUEo5eTBUeHdrZFV4MWxWNi1pS2doWG5qWkdlLWl5ZHBsWm1YTkh6UDJNRF9XcU52SUExalFGbTlEcEhlb19KaXM3Ri1UYXJKaFo5MUVJWVdzY2U1NHg4WkNfcGVtYjZyUTh6amY0ZmFPQWtnMjg4NE54aUlUeWYw?oc=5",
-   "source": "TICE News",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T02:27+00:00"
   },
   {
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -228,6 +208,16 @@
    "published": "2026-12-15T13:00+00:00"
   },
   {
+   "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTWlKQndfVFhZWmM5c1AzcHo2R052ZGZPOGRlWGR5ektXdWdVdlZnRFRRemptY00xaU1UOGtXbFN5ZkdSQ2ZEaU1ERWpHV3ZZeVJKeGtIdUxLaHgxUlpIMXB3ZUtvdnBheGhzRmpoRVVoOU5KODFuNXVtMy1tYS13ZV9qRjl4ekhWUW9EVGl4ZkVrYVFZVlVfM1FYVTN3dDUxQzdfa1V6OA?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T21:05+00:00"
+  },
+  {
    "title": "ShopperAI raises $9 million to bring AI into physical supermarkets",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZlQ2dERJM2h4Q3ppdERNRlJGR250R0NtU3Z1eGhWX2tIV0pjMUNfcENzbVJMUUJYUFZsUC1tdl96eG1qVjhCTk1fWVdMcXA2alRpS0c5SUZvQnVKalVHMnlLR0VEN1Rw?oc=5",
    "source": "CTech",
@@ -247,17 +237,6 @@
     "funding"
    ],
    "published": "2026-12-14T13:44+00:00"
-  },
-  {
-   "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
-   "url": "https://www.geektime.co.il/quamcore-raises-34m/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding",
-    "exit"
-   ],
-   "published": "2026-12-14T12:00+00:00"
   },
   {
    "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
@@ -290,16 +269,6 @@
     "cyber"
    ],
    "published": "2026-12-14T08:36+00:00"
-  },
-  {
-   "title": "OpenAI Acquires NextSlide to Build Presentations in ChatGPT",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUko0cF9PYy1LaThPd2FxcGpNc0hXcGhRdk5QZFJKNEg3eVVKemh1bWhmbmhBaU9yaHlvV1gyVm5JNkpDMVBsY2ZCai1uc0h0dHhHRXRQMzc5UWhJcXV4YVNCaVZaS0l0NGI5cTNsWDNGaHphaVZqdmtTcmRhOFRCcllHWWh6R2EyZFVsLWo3LVlGZm9K?oc=5",
-   "source": "TechJuice",
-   "region": "global",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-14T08:05+00:00"
   },
   {
    "title": "Zafran Security raising funds at $1b valuation - Globes",
