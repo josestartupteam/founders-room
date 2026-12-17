@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-17T01:15+00:00",
+ "updatedAt": "2026-12-17T13:11+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": true,
-   "items": 3
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Crunchbase News",
@@ -24,7 +24,7 @@
   {
    "name": "SecurityWeek",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "Google News · גיוסים בישראל",
@@ -34,17 +34,45 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 13
+   "items": 12
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 7
+   "items": 6
   }
  ],
  "items": [
   {
-   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "title": "Why This VC Plans His Exit Before He Even Invests",
+   "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-17T12:00+00:00"
+  },
+  {
+   "title": "Enlight makes €370 million German acquisition in major European expansion",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KY2ROS0Jwc3RvdDZrQV95b3d4UXk0MEFsYThmX3Q1bHRvRXhNLWYxRFBxaGVEUV80YmtxU2FhUkZJMjBfMVd6YTVKa0x2dnQxcVpOX0dZZGVOMlJ4Z1htMmhxSGVNOVk?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-17T08:46+00:00"
+  },
+  {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-17T05:31+00:00"
+  },
+  {
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
    "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
    "source": "TechCrunch Venture",
    "region": "global",
@@ -112,16 +140,6 @@
    "published": "2026-12-16T14:25+00:00"
   },
   {
-   "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
-   "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-16T13:44+00:00"
-  },
-  {
    "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5",
    "source": "CTech",
@@ -132,6 +150,16 @@
    "published": "2026-12-16T13:02+00:00"
   },
   {
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T13:00+00:00"
+  },
+  {
    "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
    "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
    "source": "Crunchbase News",
@@ -140,16 +168,6 @@
     "exit"
    ],
    "published": "2026-12-16T12:00+00:00"
-  },
-  {
-   "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
-   "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T11:30+00:00"
   },
   {
    "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
@@ -168,6 +186,17 @@
    "region": "global",
    "tags": [
     "funding"
+   ],
+   "published": "2026-12-16T00:30+00:00"
+  },
+  {
+   "title": "nGrid raises $14M to scale AI virtual power plant in Israel",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZm5fVjVieS16a0lXTGU4b1ZnY2Q5WUlrdzZGdXI2ZVZyYUR1Yjc4RkFXcUpiczA4czhRNEh5TVd3UzNnV01rd3NhTGhtWlhNbTV3MkE0RUR5MXBWR3BORTN5cFZrRjZua3hidl9iS3pzN3VZcWF1dUF6bjYwWnRUQy1KOWpTdmlKMjlPSjluY1hxSmdxNmZV?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "funding",
+    "ai"
    ],
    "published": "2026-12-16T00:30+00:00"
   },
@@ -192,16 +221,6 @@
    "published": "2026-12-15T19:09+00:00"
   },
   {
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "source": "SecurityWeek",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-15T17:26+00:00"
-  },
-  {
    "title": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
    "source": "Fortune",
@@ -210,27 +229,6 @@
     "funding"
    ],
    "published": "2026-12-15T14:31+00:00"
-  },
-  {
-   "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Z2Y0dFhUZXRvY0phNmJldTZ6Uk5LV2lqeWtBUnk3aXFzaXAyc0R0V004RVFJYVZuOWI5T05MVjdYcWNlbUtaN3VydVlkQi1ZNWNzVFJmZzZiSGo3YXpjT21n?oc=5",
-   "source": "Ynetnews",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-15T14:01+00:00"
-  },
-  {
-   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
-   "source": "CNBC",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-15T13:30+00:00"
   },
   {
    "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
@@ -262,17 +260,6 @@
     "funding"
    ],
    "published": "2026-12-14T13:44+00:00"
-  },
-  {
-   "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
-   "url": "https://www.geektime.co.il/quamcore-raises-34m/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding",
-    "exit"
-   ],
-   "published": "2026-12-14T12:00+00:00"
   },
   {
    "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
@@ -379,41 +366,12 @@
    "published": "2026-12-10T13:00+00:00"
   },
   {
-   "title": "ZutaCore expands Series C to $125 million as AI data centers face cooling constraints",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5djNqamZleXJDR3ZyNk1MWTVHUVpJTHZNMDZmZXdZbUFFZ09PU1JXRzJLOGFzdzJhRVhUZ0VlZGhNRGQ2UXZ1RzBvbVpmY1NQTDhpcHdyMV9zbHFVRTJvbm1Nb2xmMTg?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-10T12:14+00:00"
-  },
-  {
    "title": "Public Companies Spent Record Sums Buying Startups This Year",
    "url": "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data/",
    "source": "Crunchbase News",
    "region": "global",
    "tags": [],
    "published": "2026-12-10T12:00+00:00"
-  },
-  {
-   "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
-   "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast/",
-   "source": "Crunchbase News",
-   "region": "global",
-   "tags": [],
-   "published": "2026-12-10T12:00+00:00"
-  },
-  {
-   "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-10T10:49+00:00"
   },
   {
    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
