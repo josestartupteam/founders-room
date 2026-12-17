@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-17T13:11+00:00",
+ "updatedAt": "2026-12-17T22:08+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 3
   },
   {
    "name": "Crunchbase News",
@@ -24,7 +24,7 @@
   {
    "name": "SecurityWeek",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "name": "Google News · גיוסים בישראל",
@@ -34,15 +34,38 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 6
+   "items": 7
   }
  ],
  "items": [
+  {
+   "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-17T14:37+00:00"
+  },
+  {
+   "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd3dFSUNXX3NkSE0teWtZWUxDMjRhVVVETGhNV1Vhd1BGRVNBb1VBYndXS1lJalhsN3YzeGlNRUtRZ1k0YnhIXzRjcUJySGZzV1FzUl9Db0N4ei1mWlNMcWVTSmQtNTQ?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-17T14:00+00:00"
+  },
   {
    "title": "Why This VC Plans His Exit Before He Even Invests",
    "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
@@ -140,6 +163,16 @@
    "published": "2026-12-16T14:25+00:00"
   },
   {
+   "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
+   "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-16T13:44+00:00"
+  },
+  {
    "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5",
    "source": "CTech",
@@ -150,9 +183,9 @@
    "published": "2026-12-16T13:02+00:00"
   },
   {
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "source": "SecurityWeek",
+   "title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzM1NldSUUtLaXpDaktQV0xEMDc0aVEyZnltbVNEN3RsMVdwTlNvZWR2ZmFwUi1aQ2dhN2RCcnBLRGQwTTh3bEgxQ3U0U3NaMHVkU3ktVFZzVkppbDF1a0hnZXhMZnBMRi1KN0xQUzJsX3dCRG1mYXVHRW5IaFlvbmplOHdhWFMtekc0WWJjcV93NEZBcF9JLVJxSDBpT2M?oc=5",
+   "source": "WSJ",
    "region": "global",
    "tags": [
     "funding"
@@ -168,6 +201,16 @@
     "exit"
    ],
    "published": "2026-12-16T12:00+00:00"
+  },
+  {
+   "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+   "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T11:30+00:00"
   },
   {
    "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
@@ -262,6 +305,17 @@
    "published": "2026-12-14T13:44+00:00"
   },
   {
+   "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
+   "url": "https://www.geektime.co.il/quamcore-raises-34m/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding",
+    "exit"
+   ],
+   "published": "2026-12-14T12:00+00:00"
+  },
+  {
    "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
    "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
    "source": "Crunchbase News",
@@ -343,17 +397,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-10T22:56+00:00"
-  },
-  {
-   "title": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5",
-   "source": "The Times of Israel",
-   "region": "il",
-   "tags": [
-    "exit",
-    "ai"
-   ],
-   "published": "2026-12-10T16:06+00:00"
   },
   {
    "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
