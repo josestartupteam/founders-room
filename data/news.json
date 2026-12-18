@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T22:08+00:00",
+ "updatedAt": "2026-12-18T05:28+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -33,13 +33,13 @@
   },
   {
    "name": "Google News · Israeli startups",
-   "ok": true,
-   "items": 13
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 7
+   "items": 11
   }
  ],
  "items": [
@@ -73,16 +73,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-17T12:00+00:00"
-  },
-  {
-   "title": "Enlight makes €370 million German acquisition in major European expansion",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KY2ROS0Jwc3RvdDZrQV95b3d4UXk0MEFsYThmX3Q1bHRvRXhNLWYxRFBxaGVEUV80YmtxU2FhUkZJMjBfMVd6YTVKa0x2dnQxcVpOX0dZZGVOMlJ4Z1htMmhxSGVNOVk?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-17T08:46+00:00"
   },
   {
    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
@@ -153,16 +143,6 @@
    "published": "2026-12-16T14:34+00:00"
   },
   {
-   "title": "Cellebrite buys Israeli bootstrapped startup Vetric for $60m - Globes",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQallHVldISGkxSmM5b0tiYVhPVGR2RWYtTFdQeEhTajJrZ3Z5RjM5OUVKYmlBVXdPRHRWVzAtOG9XQ0haNEh0d2g4SXFKanYxS0txWlp0M3VEUDVMazdtYWpTUHFlZVlfYV81bXFaOE1PWnBfNFVyM1NpY21ZaGxvLU9YMExiRHptQ2pmZA?oc=5",
-   "source": "Israel Business News",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-16T14:25+00:00"
-  },
-  {
    "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
    "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
    "source": "Geektime",
@@ -213,33 +193,12 @@
    "published": "2026-12-16T11:30+00:00"
   },
   {
-   "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWVEZUS0NBWi1TTlpDb2dHUFB4dkZjUno2NmpIN2ZhaTZzaWszNWVudnplNmt3UGFpNXN1dmg1ZldhWlB4bTRDMUZtYy1iNmpKQTk0YTh3NmRaWmdFOVBtem80RmdKbllv?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T09:24+00:00"
-  },
-  {
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
    "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
    "source": "TechCrunch Venture",
    "region": "global",
    "tags": [
     "funding"
-   ],
-   "published": "2026-12-16T00:30+00:00"
-  },
-  {
-   "title": "nGrid raises $14M to scale AI virtual power plant in Israel",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZm5fVjVieS16a0lXTGU4b1ZnY2Q5WUlrdzZGdXI2ZVZyYUR1Yjc4RkFXcUpiczA4czhRNEh5TVd3UzNnV01rd3NhTGhtWlhNbTV3MkE0RUR5MXBWR3BORTN5cFZrRjZua3hidl9iS3pzN3VZcWF1dUF6bjYwWnRUQy1KOWpTdmlKMjlPSjluY1hxSmdxNmZV?oc=5",
-   "source": "Dealroom",
-   "region": "il",
-   "tags": [
-    "funding",
-    "ai"
    ],
    "published": "2026-12-16T00:30+00:00"
   },
@@ -284,27 +243,6 @@
    "published": "2026-12-15T13:00+00:00"
   },
   {
-   "title": "ShopperAI raises $9 million to bring AI into physical supermarkets",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZlQ2dERJM2h4Q3ppdERNRlJGR250R0NtU3Z1eGhWX2tIV0pjMUNfcENzbVJMUUJYUFZsUC1tdl96eG1qVjhCTk1fWVdMcXA2alRpS0c5SUZvQnVKalVHMnlLR0VEN1Rw?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-14T15:54+00:00"
-  },
-  {
-   "title": "Israeli Startup QuamCore Raises $34 Million to Develop Smaller Quantum Computer",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZ3lKYlFfdm1LaC1mZHNURFdmUDA4ZzRWVmx6ZE9GOXhKcTBjZkFBRVhlRVBsZVJMYjV4am9HOXF0OWpXYlBlT2RhU0pIMFF1RnZ6ZEpod1BjMkF0Y0h5Rl9kNjNhQjN3ZGlHRWdWTHpwMTJSNmttd1pVXzJqeEJTWXVHOHVSc3NHWFpSWDlCOS13Y0JRY3hReVplVDJEaHZvR19nWGFEZFpZQkpzQzd0WkZwYXc4eXUwei16SXNZRndxNDduNTdwQjlhMWx5M0U2OU1nZ3dLX3dWcXdyUkN0cjEyTlBGWlVkWTVpTmh3S1REdDZrcXBxenVVcTJlSkZhODFIc3RuRXhRbUV0VThCOWJ6Y3FqRHJuRm9tTk5uZ0lkUmN3OWJxbmlxcG9TQUpV?oc=5",
-   "source": "Haaretz",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-14T13:44+00:00"
-  },
-  {
    "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
    "url": "https://www.geektime.co.il/quamcore-raises-34m/",
    "source": "Geektime",
@@ -324,39 +262,6 @@
     "ai"
    ],
    "published": "2026-12-14T12:00+00:00"
-  },
-  {
-   "title": "CrowdStrike on verge of acquiring 18-month-old Israeli cyber startup Novee in $350-400 million deal",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pelQzUlI0cy1jcDctVkc0dFZBeFpNbVVBOTNHTVlJdVY0Nk5aTWxOQWdlc21lSmJ0ZHlZNktqZUEtM2RLV2VpYURfOVZNdWlfVTBUTVRJUFpVUjk4a2doXzE4bzM2azg?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-14T11:17+00:00"
-  },
-  {
-   "title": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWWprS1ktOWtKcXlMLUVZNGFwNXo3a2JRLXUyR2llNGFvQS1TZ05kU2pXYUNMNXlpbUpMMG5VV2Y2SzVGS0QtX2FsSTlrRDRBMTY2V19Fam4xNkh3dTVma0xIb2JLQVE?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-14T08:36+00:00"
-  },
-  {
-   "title": "Zafran Security raising funds at $1b valuation - Globes",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFp5SVk5TUhDcXZBQ2xDYmZMS0F2WllyWF94RXBRMi1qMDRsVXpUb1I3cnc4SU1wMV8xd2llMjZhZG05V00tRXZkNWp3YnRNZUZwTjZyczczRlhCc2xHMDA0ZUJ0dmdMcUp4b1lzWVY4dmdIXzlSRWJqeE5JU252aEZWbXByM2c5WWNaZmNFdm1WR0ZUdVE?oc=5",
-   "source": "Israel Business News",
-   "region": "il",
-   "tags": [
-    "funding",
-    "cyber"
-   ],
-   "published": "2026-12-13T16:26+00:00"
   },
   {
    "title": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
