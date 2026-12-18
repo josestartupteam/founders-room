@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:51+00:00",
+ "updatedAt": "2026-12-18T22:02+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -28,8 +28,8 @@
   },
   {
    "name": "Google News · גיוסים בישראל",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Google News · Israeli startups",
@@ -38,11 +38,21 @@
   },
   {
    "name": "Google News · Cyber funding",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "HTTPError"
   }
  ],
  "items": [
+  {
+   "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-18T20:53+00:00"
+  },
   {
    "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
    "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
@@ -112,27 +122,6 @@
    "published": "2026-12-16T21:51+00:00"
   },
   {
-   "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
-   "source": "Forbes",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T19:04+00:00"
-  },
-  {
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
-   "source": "TechCrunch",
-   "region": "global",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-16T18:00+00:00"
-  },
-  {
    "title": "Orange Collective has a new playbook for AI-native venture capital",
    "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
    "source": "TechCrunch Venture",
@@ -141,17 +130,6 @@
     "ai"
    ],
    "published": "2026-12-16T15:15+00:00"
-  },
-  {
-   "title": "Constl raises $60 million from 360 ONE Asset to expand India's AI fibre backbone",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcFBVVUlzbEJsM2MzSWZ6NmJZWFEyaUxiTnBxVFltdFY5UXlaaTVhbHRYdEpoNXdPeGdDXzloempBamlSZ1dmMGtWNXYtbHVxaXZleFRJQXprZk5iN0F0LVNiR01kb1pwY2JwcS10Q3hYajhqQ3BNQTJNXzd3OE1pUTJGTkFIVzg5MWtfX0NObGdLV0lCMjJ1MW8xNS1Xbm1Sdkx4WTZEZ0tQTzhpNUh3SElvdXF6Ry13Q2dLVGljWlk1YzZrWUZKWmV6NS1tUdIB0wFBVV95cUxPeG84a2sydDRvZUhkZFJSMmpsMENrY0x4Z1FzQm54bDAya3djSjVscjF4d1YyVEVER1k1eXFGRFIxVklJcWIwMU44WEJpdXZHa3RBNkZ4dGxySzBiVWM4dGl4dXBHS1E3eEhCaEktc2dWZERPdzlLR1RHakMzVk9sSDV3TkJSTXRxZ21PX3R5bl9KbkRJLXFCSmU1d0s0eUpndlBGclg4TklETGY3Z1phSFBiaFlKNmpBRExuTFJjczlNbnlUZkpqWU40RGtoUkJST1Z3?oc=5",
-   "source": "CNBC TV18",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-16T14:34+00:00"
   },
   {
    "title": "Cellebrite buys Israeli bootstrapped startup Vetric for $60m - Globes",
@@ -182,16 +160,6 @@
     "exit"
    ],
    "published": "2026-12-16T13:02+00:00"
-  },
-  {
-   "title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVzM1NldSUUtLaXpDaktQV0xEMDc0aVEyZnltbVNEN3RsMVdwTlNvZWR2ZmFwUi1aQ2dhN2RCcnBLRGQwTTh3bEgxQ3U0U3NaMHVkU3ktVFZzVkppbDF1a0hnZXhMZnBMRi1KN0xQUzJsX3dCRG1mYXVHRW5IaFlvbmplOHdhWFMtekc0WWJjcV93NEZBcF9JLVJxSDBpT2M?oc=5",
-   "source": "WSJ",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T13:00+00:00"
   },
   {
    "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
@@ -245,16 +213,6 @@
    "published": "2026-12-16T00:30+00:00"
   },
   {
-   "title": "Halter hits $8 billion as 2026’s biggest startup raises revealed",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTFwdEdIbXdQRFIxdlppNGtVcmk4b1diQkV6bVMzMWZyUDBfVXpLbjY3QWFkRzlFLTA0NUs2ZV9xaVRzSHYtUHpsdVNmUVNVMTEtOHpHNFJFNzJwczNJamVlWlpoUUFpcWVHTlZsb2t5cm5qOW05WE50Q0VfeFZsVkNXZFY1N29MSW4tbmtyM2FHTjJu?oc=5",
-   "source": "Forbes Australia",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-15T23:10+00:00"
-  },
-  {
    "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
    "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
    "source": "Crunchbase News",
@@ -263,16 +221,6 @@
     "ai"
    ],
    "published": "2026-12-15T19:09+00:00"
-  },
-  {
-   "title": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
-   "source": "Fortune",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-15T14:31+00:00"
   },
   {
    "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
@@ -294,16 +242,6 @@
     "ai"
    ],
    "published": "2026-12-15T13:30+00:00"
-  },
-  {
-   "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZxbFhiQ01YZjlYRUhDb3lVaW9rQ3ZnMDg0aGN5VGhRbDAtc211bEwxaDNkRHJfTnl1NEdWLUFnbHFVM3BzRVlmeEZ6WldtVkZDME04ZGdaNkVnTS14WGJrRk51MUYwSkpfLXpHVWhoS1hsa1BhS2VSU0VYZlBaZUtTVzd6YUpPOWNWemJsam1VcHFBZFU5WjRJSdIBoAFBVV95cUxNTTd6SUJubzRuMl84UFpueTBJWDZXWDR5NmZJWXVhTjczYkhFa0Z4Q2lMMzRyX2JyeW5uby15aGNTaW1iMzVHN2owMkkyQWk0bzFaWUJWV3RUbUJjQlJqN2ozemYwWGZid1BTUmpsTV93RVNvc0Q5MHZhM002VUFDcFZObHpYVk02YXNENGFkQk9PQ0pRaWZ5T2lmV3RqWFIy?oc=5",
-   "source": "CNBC",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-15T13:00+00:00"
   },
   {
    "title": "ShopperAI raises $9 million to bring AI into physical supermarkets",
@@ -381,17 +319,6 @@
    "published": "2026-12-13T12:02+00:00"
   },
   {
-   "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-   "source": "Crunchbase News",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-11T18:58+00:00"
-  },
-  {
    "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
    "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
    "source": "Crunchbase News",
@@ -410,14 +337,14 @@
    "published": "2026-12-10T22:56+00:00"
   },
   {
-   "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
-   "url": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+   "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+   "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
    "source": "Crunchbase News",
    "region": "global",
    "tags": [
     "funding"
    ],
-   "published": "2026-12-10T13:00+00:00"
+   "published": "2026-12-10T18:24+00:00"
   },
   {
    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
