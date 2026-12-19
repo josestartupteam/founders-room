@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:17+00:00",
+ "updatedAt": "2026-12-19T12:16+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -39,7 +39,7 @@
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 6
+   "items": 9
   }
  ],
  "items": [
@@ -82,6 +82,16 @@
     "ai"
    ],
    "published": "2026-12-18T12:00+00:00"
+  },
+  {
+   "title": "Infrastructure financing startup Crux raises $100M in funding",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-17T23:48+00:00"
   },
   {
    "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
@@ -203,6 +213,17 @@
    "published": "2026-12-16T13:44+00:00"
   },
   {
+   "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUJGcDQ3am9hSDZnTWlWbHZNRllQMHZGMWxQRnRyeEllOVZ5YjFoLWZlMmlIUmFGeXJpcjRRYzZyZkpDRS13T21KcVhNZHpBQjdMVjhTUE9EWmZ2X0FJYkkyNUQ5clVvUUFXRkZuVnFyREZDX1E2VklpQnMzeTBNZUhGNlNqV1I0ai1WRHRkckg4enhiWVVQU2tLSjZhQQ?oc=5",
+   "source": "Fortune",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T13:30+00:00"
+  },
+  {
    "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5",
    "source": "CTech",
@@ -282,6 +303,17 @@
     "funding"
    ],
    "published": "2026-12-15T23:10+00:00"
+  },
+  {
+   "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUklxX0hDM1hZLVBjb1Rpd2RBd2ZQSlJnQ01xZjdkWlQyaEN4emFER3V5bjc0U2NpRjl3LW1fV3lkVmVSbktqZHl6MW1GcVRfMGpkdmdkZzNBQy1wZmJzX0M3SndiNDJXWjAxYXpSZXRQd0k5THVoaW15NVNmRUk2YmQ4aVk0ZU94aHRQczE1NGxKWHl4bjJJelhUa1BQWXlRUWo2bUx1YjZ4NjA3?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-15T21:06+00:00"
   },
   {
    "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
