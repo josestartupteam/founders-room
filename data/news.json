@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T22:02+00:00",
+ "updatedAt": "2026-12-19T05:17+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -14,12 +14,12 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 11
+   "items": 13
   },
   {
    "name": "TechCrunch Security",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "name": "SecurityWeek",
@@ -28,21 +28,40 @@
   },
   {
    "name": "Google News · גיוסים בישראל",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 0
   },
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "name": "Google News · Cyber funding",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 6
   }
  ],
  "items": [
+  {
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-18T23:43+00:00"
+  },
+  {
+   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-18T22:30+00:00"
+  },
   {
    "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
@@ -122,6 +141,27 @@
    "published": "2026-12-16T21:51+00:00"
   },
   {
+   "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+   "source": "Forbes",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T19:04+00:00"
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
+   "source": "TechCrunch",
+   "region": "global",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-16T18:00+00:00"
+  },
+  {
    "title": "Orange Collective has a new playbook for AI-native venture capital",
    "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
    "source": "TechCrunch Venture",
@@ -130,6 +170,17 @@
     "ai"
    ],
    "published": "2026-12-16T15:15+00:00"
+  },
+  {
+   "title": "Constl raises $60 million from 360 ONE Asset to expand India's AI fibre backbone",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcFBVVUlzbEJsM2MzSWZ6NmJZWFEyaUxiTnBxVFltdFY5UXlaaTVhbHRYdEpoNXdPeGdDXzloempBamlSZ1dmMGtWNXYtbHVxaXZleFRJQXprZk5iN0F0LVNiR01kb1pwY2JwcS10Q3hYajhqQ3BNQTJNXzd3OE1pUTJGTkFIVzg5MWtfX0NObGdLV0lCMjJ1MW8xNS1Xbm1Sdkx4WTZEZ0tQTzhpNUh3SElvdXF6Ry13Q2dLVGljWlk1YzZrWUZKWmV6NS1tUdIB0wFBVV95cUxPeG84a2sydDRvZUhkZFJSMmpsMENrY0x4Z1FzQm54bDAya3djSjVscjF4d1YyVEVER1k1eXFGRFIxVklJcWIwMU44WEJpdXZHa3RBNkZ4dGxySzBiVWM4dGl4dXBHS1E3eEhCaEktc2dWZERPdzlLR1RHakMzVk9sSDV3TkJSTXRxZ21PX3R5bl9KbkRJLXFCSmU1d0s0eUpndlBGclg4TklETGY3Z1phSFBiaFlKNmpBRExuTFJjczlNbnlUZkpqWU40RGtoUkJST1Z3?oc=5",
+   "source": "CNBC TV18",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T14:34+00:00"
   },
   {
    "title": "Cellebrite buys Israeli bootstrapped startup Vetric for $60m - Globes",
@@ -170,6 +221,16 @@
     "exit"
    ],
    "published": "2026-12-16T12:00+00:00"
+  },
+  {
+   "title": "Full list of Israeli high-tech funding rounds in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hV1d2c0FZTk5qeF85dGpPZE95SndRQVhRRTJySkh6NjJwNklHenJzNHFKSGlodUJndy0ydzBobVYycGt3TUxHZ1k1VC0zcTI5OVdOOXhhN0JOTWpiaTJFeEpvM24yeGs?oc=5",
+   "source": "calcalistech.com",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T11:39+00:00"
   },
   {
    "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
@@ -213,6 +274,16 @@
    "published": "2026-12-16T00:30+00:00"
   },
   {
+   "title": "Halter hits $8 billion as 2026’s biggest startup raises revealed",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTFwdEdIbXdQRFIxdlppNGtVcmk4b1diQkV6bVMzMWZyUDBfVXpLbjY3QWFkRzlFLTA0NUs2ZV9xaVRzSHYtUHpsdVNmUVNVMTEtOHpHNFJFNzJwczNJamVlWlpoUUFpcWVHTlZsb2t5cm5qOW05WE50Q0VfeFZsVkNXZFY1N29MSW4tbmtyM2FHTjJu?oc=5",
+   "source": "Forbes Australia",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T23:10+00:00"
+  },
+  {
    "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
    "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
    "source": "Crunchbase News",
@@ -221,6 +292,16 @@
     "ai"
    ],
    "published": "2026-12-15T19:09+00:00"
+  },
+  {
+   "title": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
+   "source": "Fortune",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T14:31+00:00"
   },
   {
    "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
@@ -242,6 +323,16 @@
     "ai"
    ],
    "published": "2026-12-15T13:30+00:00"
+  },
+  {
+   "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZxbFhiQ01YZjlYRUhDb3lVaW9rQ3ZnMDg0aGN5VGhRbDAtc211bEwxaDNkRHJfTnl1NEdWLUFnbHFVM3BzRVlmeEZ6WldtVkZDME04ZGdaNkVnTS14WGJrRk51MUYwSkpfLXpHVWhoS1hsa1BhS2VSU0VYZlBaZUtTVzd6YUpPOWNWemJsam1VcHFBZFU5WjRJSdIBoAFBVV95cUxNTTd6SUJubzRuMl84UFpueTBJWDZXWDR5NmZJWXVhTjczYkhFa0Z4Q2lMMzRyX2JyeW5uby15aGNTaW1iMzVHN2owMkkyQWk0bzFaWUJWV3RUbUJjQlJqN2ozemYwWGZid1BTUmpsTV93RVNvc0Q5MHZhM002VUFDcFZObHpYVk02YXNENGFkQk9PQ0pRaWZ5T2lmV3RqWFIy?oc=5",
+   "source": "CNBC",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T13:00+00:00"
   },
   {
    "title": "ShopperAI raises $9 million to bring AI into physical supermarkets",
@@ -374,16 +465,6 @@
     "funding"
    ],
    "published": "2026-12-04T00:38+00:00"
-  },
-  {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "source": "TechCrunch Security",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-03T16:27+00:00"
   },
   {
    "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
