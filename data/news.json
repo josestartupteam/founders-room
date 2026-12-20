@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-20T05:07+00:00",
+ "updatedAt": "2026-12-20T12:24+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 2
   },
   {
    "name": "Crunchbase News",
@@ -34,12 +34,12 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 18
+   "items": 15
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 6
+   "items": 8
   }
  ],
  "items": [
@@ -94,6 +94,17 @@
    "published": "2026-12-17T23:48+00:00"
   },
   {
+   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0F2RHhNd2F6N0hQSEpCWnotU21MVVFYWERFM1pldmI2d3ptQURDTnlUMG9CLU5RUUIta1RDYmlRNnJZVDEzNFdQTTgtUHBydlNidVllUFlmTTFwVGpQeXlKSTEtOE4tcWRlbU5IMFMxQ0J0VVNlLVlELTMzN2o5elNBZURMNWpVckJuRUpqODVYZXFfb1p6N0pXUmhfcVg0Rkh0bjl1dmJaT0lhRmg1VQ?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-17T23:25+00:00"
+  },
+  {
    "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
    "source": "CTech",
@@ -125,16 +136,6 @@
    "published": "2026-12-17T12:00+00:00"
   },
   {
-   "title": "Deel launches 'layoffs as a service,' raising questions about who it really protects",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqb3ZESDJSNm5nTExDdVN1LU1yRlphQ1NFUVB6TERWYm9zMVZyaDdscHRGTmd4VlJBTWhVNjVXUlp5UjV1MmlVczRIQXRYbzhLMWJ2RVZtSVRuTGo2UGV6UUFrNVdQdG8?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-17T09:58+00:00"
-  },
-  {
    "title": "Enlight makes €370 million German acquisition in major European expansion",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KY2ROS0Jwc3RvdDZrQV95b3d4UXk0MEFsYThmX3Q1bHRvRXhNLWYxRFBxaGVEUV80YmtxU2FhUkZJMjBfMVd6YTVKa0x2dnQxcVpOX0dZZGVOMlJ4Z1htMmhxSGVNOVk?oc=5",
    "source": "CTech",
@@ -159,17 +160,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-16T21:51+00:00"
-  },
-  {
-   "title": "Israeli firm Cyera hits $20 billion valuation, a record for local cyber startups",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbHdYX1NDM3dHQXp4ZTd3aXNFamxGRzRGTkRtVFRES1o3MFBOa2ZBWm5OWk81M1RwUVNjb1hsa0ZYcElHWlNKZUhFdzIzRkJyc3VreF9MUmk1RUUxbU9PNE11ZnNHRmZkRzliekU4RGJXUVh6YlZrakRaUXZjVFhsOThJam9YMWdWWF80cW9qZ1VTLXVfN3haT2xuaDlNQW9VOVl4d20zSGVzTkxsbDJVTUFHbmdQRVh6UVV0UkstRnAtZWt2YjZ0NkVkRmszT2dpTHdJRVppbXVlV1dicVI3d21VX3VPcTVLcWd3Sk1PbDFYQVg3WG14ZGFPaGUzVkVQY3pJQm54cmhFX0RHVFVxaFprelF4NGJ3TEJabEVrbV92UndkSWxMdHBvZXZYYmJa?oc=5",
-   "source": "Haaretz",
-   "region": "il",
-   "tags": [
-    "funding",
-    "cyber"
-   ],
-   "published": "2026-12-16T19:56+00:00"
   },
   {
    "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
@@ -203,17 +193,6 @@
    "published": "2026-12-16T15:15+00:00"
   },
   {
-   "title": "Constl raises $60 million from 360 ONE Asset to expand India's AI fibre backbone",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcFBVVUlzbEJsM2MzSWZ6NmJZWFEyaUxiTnBxVFltdFY5UXlaaTVhbHRYdEpoNXdPeGdDXzloempBamlSZ1dmMGtWNXYtbHVxaXZleFRJQXprZk5iN0F0LVNiR01kb1pwY2JwcS10Q3hYajhqQ3BNQTJNXzd3OE1pUTJGTkFIVzg5MWtfX0NObGdLV0lCMjJ1MW8xNS1Xbm1Sdkx4WTZEZ0tQTzhpNUh3SElvdXF6Ry13Q2dLVGljWlk1YzZrWUZKWmV6NS1tUdIB0wFBVV95cUxPeG84a2sydDRvZUhkZFJSMmpsMENrY0x4Z1FzQm54bDAya3djSjVscjF4d1YyVEVER1k1eXFGRFIxVklJcWIwMU44WEJpdXZHa3RBNkZ4dGxySzBiVWM4dGl4dXBHS1E3eEhCaEktc2dWZERPdzlLR1RHakMzVk9sSDV3TkJSTXRxZ21PX3R5bl9KbkRJLXFCSmU1d0s0eUpndlBGclg4TklETGY3Z1phSFBiaFlKNmpBRExuTFJjczlNbnlUZkpqWU40RGtoUkJST1Z3?oc=5",
-   "source": "CNBC TV18",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-16T14:34+00:00"
-  },
-  {
    "title": "Cellebrite buys Israeli bootstrapped startup Vetric for $60m - Globes",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQallHVldISGkxSmM5b0tiYVhPVGR2RWYtTFdQeEhTajJrZ3Z5RjM5OUVKYmlBVXdPRHRWVzAtOG9XQ0haNEh0d2g4SXFKanYxS0txWlp0M3VEUDVMazdtYWpTUHFlZVlfYV81bXFaOE1PWnBfNFVyM1NpY21ZaGxvLU9YMExiRHptQ2pmZA?oc=5",
    "source": "Israel Business News",
@@ -222,6 +201,27 @@
     "exit"
    ],
    "published": "2026-12-16T14:25+00:00"
+  },
+  {
+   "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
+   "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-16T13:44+00:00"
+  },
+  {
+   "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUJGcDQ3am9hSDZnTWlWbHZNRllQMHZGMWxQRnRyeEllOVZ5YjFoLWZlMmlIUmFGeXJpcjRRYzZyZkpDRS13T21KcVhNZHpBQjdMVjhTUE9EWmZ2X0FJYkkyNUQ5clVvUUFXRkZuVnFyREZDX1E2VklpQnMzeTBNZUhGNlNqV1I0ai1WRHRkckg4enhiWVVQU2tLSjZhQQ?oc=5",
+   "source": "Fortune",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T13:30+00:00"
   },
   {
    "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
@@ -262,6 +262,16 @@
     "funding"
    ],
    "published": "2026-12-16T11:35+00:00"
+  },
+  {
+   "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+   "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-16T11:30+00:00"
   },
   {
    "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
@@ -313,6 +323,16 @@
     "ai"
    ],
    "published": "2026-12-15T19:09+00:00"
+  },
+  {
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1A3aUw2RVphamg3ZE5KRlNBN1VhSmZ0cENWcWxzTVA5UDE1djY5bjJCOGs3b2txS18xZDA3aHJxNkRRZmh1Zl9TYWdVNHlkdk5ZR05yZlNMQmRwanNaQy1QcUZSQTd0QlB6VG42LVFpSElHQndSMkp1bE1JUVk5SEJxUdIBiAFBVV95cUxOWGp2ZjdtM1lNMkU3amFLajJqa2kyTjBmQUFnVlNRQzBKNEt0UjdoMThUdjJSb3hlYWlyYzBMWjlWYnlrN1VieDAtbm1JUFMtU0p3UEpsVUR1aFVhY3VENUtlUzFwdXBBcVZCNTJHRC0yNS1UZnZ0TlJCSUdGX0gyYkZla3c4c3U0?oc=5",
+   "source": "SecurityWeek",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T16:32+00:00"
   },
   {
    "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
@@ -408,17 +428,6 @@
     "cyber"
    ],
    "published": "2026-12-13T16:26+00:00"
-  },
-  {
-   "title": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVTZ0VEZqX1B6RmdKVTRRRGlGMUR5THZLbmNQRVVFeVpKS0xsejFyMzlRbUhqWWlBVzMtbVIySnZzTnIyZE1ZMl9lTUJVeUFJQVVFZ1htZ09jZm45TlB0Wl9ybzJFMFFa?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-13T12:02+00:00"
   },
   {
    "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
