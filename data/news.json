@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-20T12:24+00:00",
+ "updatedAt": "2026-12-20T21:39+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": true,
-   "items": 2
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Crunchbase News",
@@ -14,7 +14,7 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "name": "TechCrunch Security",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 15
+   "items": 17
   },
   {
    "name": "Google News · Cyber funding",
@@ -43,6 +43,27 @@
   }
  ],
  "items": [
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [
+    "ai"
+   ],
+   "published": "2026-12-20T16:10+00:00"
+  },
+  {
+   "title": "Spin Master buys Israeli AI startup UG Labs, doubles local R&D",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalBiOExrWXJ6YnNocXh3LUpGcTFoYThIaGtsVXdRYWhJLUpBN0Q2ODF0N19odEhIbGYxaDJYZWthdTJGQXFYTExGNUNDdHhqVjFaNjZvLXBYckY1R0syY2JpbXFPWC11d1Q5Mm1ELXdNa2MtUHVzaGEta0NNckpXZFkzMkptVjJZczdhNjZteFVLODRxWTNSSWRpTQ?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-20T12:24+00:00"
+  },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -92,17 +113,6 @@
     "funding"
    ],
    "published": "2026-12-17T23:48+00:00"
-  },
-  {
-   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0F2RHhNd2F6N0hQSEpCWnotU21MVVFYWERFM1pldmI2d3ptQURDTnlUMG9CLU5RUUIta1RDYmlRNnJZVDEzNFdQTTgtUHBydlNidVllUFlmTTFwVGpQeXlKSTEtOE4tcWRlbU5IMFMxQ0J0VVNlLVlELTMzN2o5elNBZURMNWpVckJuRUpqODVYZXFfb1p6N0pXUmhfcVg0Rkh0bjl1dmJaT0lhRmg1VQ?oc=5",
-   "source": "SiliconANGLE",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-17T23:25+00:00"
   },
   {
    "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
@@ -162,6 +172,17 @@
    "published": "2026-12-16T21:51+00:00"
   },
   {
+   "title": "Israeli firm Cyera hits $20 billion valuation, a record for local cyber startups",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbHdYX1NDM3dHQXp4ZTd3aXNFamxGRzRGTkRtVFRES1o3MFBOa2ZBWm5OWk81M1RwUVNjb1hsa0ZYcElHWlNKZUhFdzIzRkJyc3VreF9MUmk1RUUxbU9PNE11ZnNHRmZkRzliekU4RGJXUVh6YlZrakRaUXZjVFhsOThJam9YMWdWWF80cW9qZ1VTLXVfN3haT2xuaDlNQW9VOVl4d20zSGVzTkxsbDJVTUFHbmdQRVh6UVV0UkstRnAtZWt2YjZ0NkVkRmszT2dpTHdJRVppbXVlV1dicVI3d21VX3VPcTVLcWd3Sk1PbDFYQVg3WG14ZGFPaGUzVkVQY3pJQm54cmhFX0RHVFVxaFprelF4NGJ3TEJabEVrbV92UndkSWxMdHBvZXZYYmJa?oc=5",
+   "source": "Haaretz",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber"
+   ],
+   "published": "2026-12-16T19:56+00:00"
+  },
+  {
    "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
    "source": "Forbes",
@@ -201,16 +222,6 @@
     "exit"
    ],
    "published": "2026-12-16T14:25+00:00"
-  },
-  {
-   "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
-   "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-16T13:44+00:00"
   },
   {
    "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
@@ -262,16 +273,6 @@
     "funding"
    ],
    "published": "2026-12-16T11:35+00:00"
-  },
-  {
-   "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
-   "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T11:30+00:00"
   },
   {
    "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
@@ -366,6 +367,16 @@
    "published": "2026-12-15T13:00+00:00"
   },
   {
+   "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTWlKQndfVFhZWmM5c1AzcHo2R052ZGZPOGRlWGR5ektXdWdVdlZnRFRRemptY00xaU1UOGtXbFN5ZkdSQ2ZEaU1ERWpHV3ZZeVJKeGtIdUxLaHgxUlpIMXB3ZUtvdnBheGhzRmpoRVVoOU5KODFuNXVtMy1tYS13ZV9qRjl4ekhWUW9EVGl4ZkVrYVFZVlVfM1FYVTN3dDUxQzdfa1V6OA?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-14T21:05+00:00"
+  },
+  {
    "title": "Israeli startup QuamCore raises $34 million in bid to build million-qubit quantum computer",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5",
    "source": "Ynetnews",
@@ -419,15 +430,15 @@
    "published": "2026-12-14T08:36+00:00"
   },
   {
-   "title": "Zafran Security raising funds at $1b valuation - Globes",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFp5SVk5TUhDcXZBQ2xDYmZMS0F2WllyWF94RXBRMi1qMDRsVXpUb1I3cnc4SU1wMV8xd2llMjZhZG05V00tRXZkNWp3YnRNZUZwTjZyczczRlhCc2xHMDA0ZUJ0dmdMcUp4b1lzWVY4dmdIXzlSRWJqeE5JU252aEZWbXByM2c5WWNaZmNFdm1WR0ZUdVE?oc=5",
-   "source": "Israel Business News",
+   "title": "Zafran Security raising funds at $1b valuation",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tVVh2RDBTTGVnb05zdXZCS080WmZHNjRiOFgycHR5X3pBWUdORHV6cmNYdGgxRmpEVW1sRlpGdVJQeEpxWWljS05WN2hWSmg5OF9icEpLclU0alF5V2oyLW54emJ4OEcw?oc=5",
+   "source": "גלובס",
    "region": "il",
    "tags": [
     "funding",
     "cyber"
    ],
-   "published": "2026-12-13T16:26+00:00"
+   "published": "2026-12-14T07:18+00:00"
   },
   {
    "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
