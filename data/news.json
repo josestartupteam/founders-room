@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-21T05:44+00:00",
+ "updatedAt": "2026-12-21T15:29+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 2
   },
   {
    "name": "Crunchbase News",
@@ -34,15 +34,45 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 8
+   "items": 9
   }
  ],
  "items": [
+  {
+   "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
+   "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T14:54+00:00"
+  },
+  {
+   "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+   "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "ai"
+   ],
+   "published": "2026-12-21T12:00+00:00"
+  },
+  {
+   "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
+   "url": "https://www.geektime.co.il/fenix-health-exit/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T10:03+00:00"
+  },
   {
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -52,6 +82,17 @@
     "ai"
    ],
    "published": "2026-12-20T16:10+00:00"
+  },
+  {
+   "title": "Spin Master buys Israeli AI startup UG Labs, doubles local R&D",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalBiOExrWXJ6YnNocXh3LUpGcTFoYThIaGtsVXdRYWhJLUpBN0Q2ODF0N19odEhIbGYxaDJYZWthdTJGQXFYTExGNUNDdHhqVjFaNjZvLXBYckY1R0syY2JpbXFPWC11d1Q5Mm1ELXdNa2MtUHVzaGEta0NNckpXZFkzMkptVjJZczdhNjZteFVLODRxWTNSSWRpTQ?oc=5",
+   "source": "Dealroom",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-20T12:24+00:00"
   },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -94,15 +135,25 @@
    "published": "2026-12-18T12:00+00:00"
   },
   {
-   "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
-   "source": "CTech",
+   "title": "Infrastructure financing startup Crux raises $100M in funding",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-17T23:48+00:00"
+  },
+  {
+   "title": "Palo Alto Networks acquiring Israeli startup Clutch Security - Globes",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10NE9lV1JXNW90THZxWUljVl9xV0xCOW5oQVp1QU96OWwxbFFJaXpNMkFRRmlXd2VqU01IaDlzeHhUYnNlS2xERzEyMW9hS0ZBT1dPSko1akRUOTZnZG5CUGlFZTRKWWpRS3ZMWGgtdkpCQQ?oc=5",
+   "source": "Israel Business News",
    "region": "il",
    "tags": [
     "exit",
     "cyber"
    ],
-   "published": "2026-12-17T14:37+00:00"
+   "published": "2026-12-17T16:07+00:00"
   },
   {
    "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
@@ -123,6 +174,16 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-17T12:00+00:00"
+  },
+  {
+   "title": "Deel launches 'layoffs as a service,' raising questions about who it really protects",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqb3ZESDJSNm5nTExDdVN1LU1yRlphQ1NFUVB6TERWYm9zMVZyaDdscHRGTmd4VlJBTWhVNjVXUlp5UjV1MmlVczRIQXRYbzhLMWJ2RVZtSVRuTGo2UGV6UUFrNVdQdG8?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-17T09:58+00:00"
   },
   {
    "title": "Enlight makes €370 million German acquisition in major European expansion",
@@ -191,16 +252,6 @@
     "ai"
    ],
    "published": "2026-12-16T15:15+00:00"
-  },
-  {
-   "title": "Cellebrite buys Israeli bootstrapped startup Vetric for $60m - Globes",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQallHVldISGkxSmM5b0tiYVhPVGR2RWYtTFdQeEhTajJrZ3Z5RjM5OUVKYmlBVXdPRHRWVzAtOG9XQ0haNEh0d2g4SXFKanYxS0txWlp0M3VEUDVMazdtYWpTUHFlZVlfYV81bXFaOE1PWnBfNFVyM1NpY21ZaGxvLU9YMExiRHptQ2pmZA?oc=5",
-   "source": "Israel Business News",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-16T14:25+00:00"
   },
   {
    "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
@@ -305,14 +356,24 @@
    "published": "2026-12-15T19:09+00:00"
   },
   {
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1A3aUw2RVphamg3ZE5KRlNBN1VhSmZ0cENWcWxzTVA5UDE1djY5bjJCOGs3b2txS18xZDA3aHJxNkRRZmh1Zl9TYWdVNHlkdk5ZR05yZlNMQmRwanNaQy1QcUZSQTd0QlB6VG42LVFpSElHQndSMkp1bE1JUVk5SEJxUdIBiAFBVV95cUxOWGp2ZjdtM1lNMkU3amFLajJqa2kyTjBmQUFnVlNRQzBKNEt0UjdoMThUdjJSb3hlYWlyYzBMWjlWYnlrN1VieDAtbm1JUFMtU0p3UEpsVUR1aFVhY3VENUtlUzFwdXBBcVZCNTJHRC0yNS1UZnZ0TlJCSUdGX0gyYkZla3c4c3U0?oc=5",
-   "source": "SecurityWeek",
+   "title": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can’t",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
+   "source": "Fortune",
    "region": "global",
    "tags": [
     "funding"
    ],
-   "published": "2026-12-15T16:32+00:00"
+   "published": "2026-12-15T14:31+00:00"
+  },
+  {
+   "title": "After raising $120 million, Israeli chip startup Chain Reaction turns to court to avoid collapse",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80QmJ3YjlHY041RTJNb0xOQk1SbW1CRXVITFV6YWh2OGZzVU54RU9EY00xcDd6dkw0Y1RqNUd4cERQZF91bVRRU1Eyd3pybEJyMjdZemdPZllxYlA0S29fZ25oLThvU1k?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-15T14:04+00:00"
   },
   {
    "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
@@ -399,39 +460,6 @@
    "published": "2026-12-14T12:00+00:00"
   },
   {
-   "title": "CrowdStrike on verge of acquiring 18-month-old Israeli cyber startup Novee in $350-400 million deal",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pelQzUlI0cy1jcDctVkc0dFZBeFpNbVVBOTNHTVlJdVY0Nk5aTWxOQWdlc21lSmJ0ZHlZNktqZUEtM2RLV2VpYURfOVZNdWlfVTBUTVRJUFpVUjk4a2doXzE4bzM2azg?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-14T11:17+00:00"
-  },
-  {
-   "title": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWWprS1ktOWtKcXlMLUVZNGFwNXo3a2JRLXUyR2llNGFvQS1TZ05kU2pXYUNMNXlpbUpMMG5VV2Y2SzVGS0QtX2FsSTlrRDRBMTY2V19Fam4xNkh3dTVma0xIb2JLQVE?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-14T08:36+00:00"
-  },
-  {
-   "title": "Zafran Security raising funds at $1b valuation",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tVVh2RDBTTGVnb05zdXZCS080WmZHNjRiOFgycHR5X3pBWUdORHV6cmNYdGgxRmpEVW1sRlpGdVJQeEpxWWljS05WN2hWSmg5OF9icEpLclU0alF5V2oyLW54emJ4OEcw?oc=5",
-   "source": "גלובס",
-   "region": "il",
-   "tags": [
-    "funding",
-    "cyber"
-   ],
-   "published": "2026-12-14T07:18+00:00"
-  },
-  {
    "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
    "url": "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/",
    "source": "Crunchbase News",
@@ -448,16 +476,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-10T22:56+00:00"
-  },
-  {
-   "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
-   "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
-   "source": "Crunchbase News",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-10T18:24+00:00"
   },
   {
    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
