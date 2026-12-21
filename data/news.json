@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:39+00:00",
+ "updatedAt": "2026-12-21T05:44+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 17
+   "items": 16
   },
   {
    "name": "Google News · Cyber funding",
@@ -52,17 +52,6 @@
     "ai"
    ],
    "published": "2026-12-20T16:10+00:00"
-  },
-  {
-   "title": "Spin Master buys Israeli AI startup UG Labs, doubles local R&D",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalBiOExrWXJ6YnNocXh3LUpGcTFoYThIaGtsVXdRYWhJLUpBN0Q2ODF0N19odEhIbGYxaDJYZWthdTJGQXFYTExGNUNDdHhqVjFaNjZvLXBYckY1R0syY2JpbXFPWC11d1Q5Mm1ELXdNa2MtUHVzaGEta0NNckpXZFkzMkptVjJZczdhNjZteFVLODRxWTNSSWRpTQ?oc=5",
-   "source": "Dealroom",
-   "region": "il",
-   "tags": [
-    "exit",
-    "ai"
-   ],
-   "published": "2026-12-20T12:24+00:00"
   },
   {
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -103,16 +92,6 @@
     "ai"
    ],
    "published": "2026-12-18T12:00+00:00"
-  },
-  {
-   "title": "Infrastructure financing startup Crux raises $100M in funding",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
-   "source": "SiliconANGLE",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-17T23:48+00:00"
   },
   {
    "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
@@ -336,14 +315,16 @@
    "published": "2026-12-15T16:32+00:00"
   },
   {
-   "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Z2Y0dFhUZXRvY0phNmJldTZ6Uk5LV2lqeWtBUnk3aXFzaXAyc0R0V004RVFJYVZuOWI5T05MVjdYcWNlbUtaN3VydVlkQi1ZNWNzVFJmZzZiSGo3YXpjT21n?oc=5",
-   "source": "Ynetnews",
+   "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rX2RXdjZQT0piOUYyR0ZiTXNCdmtmdUY5eU1aVEljMGJyU3pESkY2X29CTkRWMEZXQkY3SUJLcGdBNWFXODVhR1U2cVhOZElIbXFEM1lWTnRVZ0VyZ042cFVQMlZmTHc?oc=5",
+   "source": "CTech",
    "region": "il",
    "tags": [
-    "funding"
+    "funding",
+    "cyber",
+    "ai"
    ],
-   "published": "2026-12-15T14:01+00:00"
+   "published": "2026-12-15T13:52+00:00"
   },
   {
    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
@@ -365,6 +346,16 @@
     "funding"
    ],
    "published": "2026-12-15T13:00+00:00"
+  },
+  {
+   "title": "TAT Technologies to acquire U.S. aircraft maintenance business for $264 million",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWX2E5ZEFGUFdrOU1pcktJTGFpSHpaTGtoRkVVX3E3b2FlT0U5RzBkTjYwWi1QWWNwb0NHSzZ4QnRUZUhud1oxOTFGeDBjR3NUUWdhQzFrcTZuUFJ1WVNJelBUUE5pdlU?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-15T11:03+00:00"
   },
   {
    "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
