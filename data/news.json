@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:29+00:00",
+ "updatedAt": "2026-12-22T00:40+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -14,7 +14,7 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "name": "TechCrunch Security",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "name": "Google News · Cyber funding",
@@ -43,6 +43,25 @@
   }
  ],
  "items": [
+  {
+   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGdfM01tdGZoVGVpLVhxQmdoeTJLZHpCRXNwb3RtS210bTFYVlNMcVdqOW5lWFdGNHVGQzk0eWhMSzNxWG5KNTlqZ3FVNjZwUjBDb2VETWpiYVpTMlBUdW9WeDUyMEVYOWxfalJrWFgyd3hvU29SdVc0ZnE5eVVKOWtYZEFCNU1FQ0R1TnppZ25LZw?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-21T23:42+00:00"
+  },
+  {
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-21T21:41+00:00"
+  },
   {
    "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
    "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
@@ -62,6 +81,16 @@
     "ai"
    ],
    "published": "2026-12-21T12:00+00:00"
+  },
+  {
+   "title": "Harel moves to acquire fintech Cover in deal valued at up to NIS 600 million",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oQ1hsT3FZeHVTVGY1UHNuVkpnemU0UndEdlE4UmF3aEtvTllRTXVkVjhXOUw5RXpnMjgxcTBxZjgxRWQtX3YtS001ME5FV05aSDFBOGFSdjZEaEZyRmg5SEJCZUUxSjQ?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T11:39+00:00"
   },
   {
    "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
@@ -154,6 +183,16 @@
     "cyber"
    ],
    "published": "2026-12-17T16:07+00:00"
+  },
+  {
+   "title": "Bean Raises $15 Million To Transform Childhood Obesity Care",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYndxeUFMVUJkYko3eFlfa1JuLXNUNGFSUEdRWmJJQkQ4TVlKUFZWeks2bVZYSU5WQVpLUnBFUUpYRVI3aWFxbGZYUnFkeFdEZHozemRnYVRWcUdIckhoZUpPQkQyU0xaZ1BZWURoZGx3ejNWdDZXVWY5djNVUWRoM1N1ZHlrN213akJRYTVNbUtjTWUwX2xRcEQ2RzFGMWhEdE1oYzQ3c05sMTRlLXBaRWNMTk5waTZqa2dZ?oc=5",
+   "source": "Forbes",
+   "region": "global",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-17T15:41+00:00"
   },
   {
    "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
@@ -366,26 +405,14 @@
    "published": "2026-12-15T14:31+00:00"
   },
   {
-   "title": "After raising $120 million, Israeli chip startup Chain Reaction turns to court to avoid collapse",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80QmJ3YjlHY041RTJNb0xOQk1SbW1CRXVITFV6YWh2OGZzVU54RU9EY00xcDd6dkw0Y1RqNUd4cERQZF91bVRRU1Eyd3pybEJyMjdZemdPZllxYlA0S29fZ25oLThvU1k?oc=5",
-   "source": "CTech",
+   "title": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Z2Y0dFhUZXRvY0phNmJldTZ6Uk5LV2lqeWtBUnk3aXFzaXAyc0R0V004RVFJYVZuOWI5T05MVjdYcWNlbUtaN3VydVlkQi1ZNWNzVFJmZzZiSGo3YXpjT21n?oc=5",
+   "source": "Ynetnews",
    "region": "il",
    "tags": [
     "funding"
    ],
-   "published": "2026-12-15T14:04+00:00"
-  },
-  {
-   "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rX2RXdjZQT0piOUYyR0ZiTXNCdmtmdUY5eU1aVEljMGJyU3pESkY2X29CTkRWMEZXQkY3SUJLcGdBNWFXODVhR1U2cVhOZElIbXFEM1lWTnRVZ0VyZ042cFVQMlZmTHc?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding",
-    "cyber",
-    "ai"
-   ],
-   "published": "2026-12-15T13:52+00:00"
+   "published": "2026-12-15T14:01+00:00"
   },
   {
    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
@@ -417,37 +444,6 @@
     "exit"
    ],
    "published": "2026-12-15T11:03+00:00"
-  },
-  {
-   "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTWlKQndfVFhZWmM5c1AzcHo2R052ZGZPOGRlWGR5ektXdWdVdlZnRFRRemptY00xaU1UOGtXbFN5ZkdSQ2ZEaU1ERWpHV3ZZeVJKeGtIdUxLaHgxUlpIMXB3ZUtvdnBheGhzRmpoRVVoOU5KODFuNXVtMy1tYS13ZV9qRjl4ekhWUW9EVGl4ZkVrYVFZVlVfM1FYVTN3dDUxQzdfa1V6OA?oc=5",
-   "source": "SiliconANGLE",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-14T21:05+00:00"
-  },
-  {
-   "title": "Israeli startup QuamCore raises $34 million in bid to build million-qubit quantum computer",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5",
-   "source": "Ynetnews",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-14T17:38+00:00"
-  },
-  {
-   "title": "ShopperAI raises $9 million to bring AI into physical supermarkets",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZlQ2dERJM2h4Q3ppdERNRlJGR250R0NtU3Z1eGhWX2tIV0pjMUNfcENzbVJMUUJYUFZsUC1tdl96eG1qVjhCTk1fWVdMcXA2alRpS0c5SUZvQnVKalVHMnlLR0VEN1Rw?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-14T15:54+00:00"
   },
   {
    "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
