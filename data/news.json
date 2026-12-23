@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-23T06:05+00:00",
+ "updatedAt": "2026-12-23T13:53+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": true,
-   "items": 2
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Crunchbase News",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 12
+   "items": 11
   },
   {
    "name": "TechCrunch Security",
@@ -29,20 +29,61 @@
   {
    "name": "Google News · גיוסים בישראל",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 6
+   "items": 5
   }
  ],
  "items": [
+  {
+   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-23T12:00+00:00"
+  },
+  {
+   "title": "Varonis shareholders approve $6.3 billion Proofpoint acquisition after challenge to sale price",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUzkwdGltMWd3YnhibEsyN19uRzRTYk83UHp3ai1FTWRVYVhtQmZoZVp6MkN5ajVRZnY4Y2JqWWhlNmdlZjdOOV9GOVAzYU5tbU1yeTktRWVJSHhNb0NxSVZmWUdqWEk?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-23T10:09+00:00"
+  },
+  {
+   "title": "From a $2.3 billion Intel deal to $153 million in funding, Israel’s quantum sector hits a milestone year",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiVDdqWWpyY3hMSWNSeEVTRVNyc0UwbUtPNFJKdmV4X1FsRGZuN3pyZ2JfMmNPWHMwaEZUQnJnOWhqMS05MjEtT09nLUNFV3FpVXNYSmItN1gyajlDZDJzdmpJbDBPQWc?oc=5",
+   "source": "www.calcalistech.com",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-23T10:03+00:00"
+  },
+  {
+   "title": "FIMI 8’s first acquisition: \"We can restore Maytronics to the position it deserves\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yMlFycTBxcC1UTDQxeExSbkNxNXlSbVdweVlseXJOSFQyZzlEM19KazM2V3NLUFFyWi14ckpKdk5aSTYwaE1UbzdGRjRfZXMzOFYtWUdUUnhRV2JieXdiVFloajFKSUU?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-23T08:37+00:00"
+  },
   {
    "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
    "url": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
@@ -91,16 +132,6 @@
    "published": "2026-12-21T21:41+00:00"
   },
   {
-   "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
-   "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-21T14:54+00:00"
-  },
-  {
    "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
    "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
    "source": "Crunchbase News",
@@ -119,16 +150,6 @@
     "exit"
    ],
    "published": "2026-12-21T11:39+00:00"
-  },
-  {
-   "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
-   "url": "https://www.geektime.co.il/fenix-health-exit/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-21T10:03+00:00"
   },
   {
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -322,27 +343,6 @@
    "published": "2026-12-16T15:15+00:00"
   },
   {
-   "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUJGcDQ3am9hSDZnTWlWbHZNRllQMHZGMWxQRnRyeEllOVZ5YjFoLWZlMmlIUmFGeXJpcjRRYzZyZkpDRS13T21KcVhNZHpBQjdMVjhTUE9EWmZ2X0FJYkkyNUQ5clVvUUFXRkZuVnFyREZDX1E2VklpQnMzeTBNZUhGNlNqV1I0ai1WRHRkckg4enhiWVVQU2tLSjZhQQ?oc=5",
-   "source": "Fortune",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-16T13:30+00:00"
-  },
-  {
-   "title": "CTERA acquires eight-person Israeli startup ITsMine for approximately $10 million",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82VTJ3NktnbHhjTFphRzNreFpFY09iUTVMTEVGLUlwdkRSZFEwRVA2R256VkpXdVlSSTAydngxN3hrUEdlanZIb3Y5UDdpNXNHMzdzbklUd0h2cjNlM0RHNWVIcFkxaHM2R0E?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-16T13:02+00:00"
-  },
-  {
    "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
    "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
    "source": "Crunchbase News",
@@ -351,26 +351,6 @@
     "exit"
    ],
    "published": "2026-12-16T12:00+00:00"
-  },
-  {
-   "title": "שיא וויז נשבר: סייארה הישראלית מגייסת סבב ענק בשווי של 20 מיליארד דולר",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmZBclkwVHdWUUlKdkFuOFBuNFZBY0JwMDh1SnJ2MmloYnIxMEZ2VV94XzBNTl96LXpxWHFJOVpRbFc2TGNPX20xRHpTT3RzLU55aHpNd2FrSEEwQ3Y5QWhpb21YcnFNcVlDZkdDR2pHZWtDcWdGZ0FlMFFvSUd5MmtUQWtnNXB3VmlsRk80LW9USzEtaGp0YklobEFZekRHSWlWeG4wTXhkQQ?oc=5",
-   "source": "TheMarker",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T11:35+00:00"
-  },
-  {
-   "title": "Israeli startup raises $6 million to tackle hydrogen's biggest cost barrier",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWVEZUS0NBWi1TTlpDb2dHUFB4dkZjUno2NmpIN2ZhaTZzaWszNWVudnplNmt3UGFpNXN1dmg1ZldhWlB4bTRDMUZtYy1iNmpKQTk0YTh3NmRaWmdFOVBtem80RmdKbllv?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T09:24+00:00"
   },
   {
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -438,14 +418,6 @@
     "funding"
    ],
    "published": "2026-12-04T00:38+00:00"
-  },
-  {
-   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-   "source": "TechCrunch Venture",
-   "region": "global",
-   "tags": [],
-   "published": "2026-12-02T07:00+00:00"
   }
  ]
 }
