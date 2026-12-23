@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-23T13:53+00:00",
+ "updatedAt": "2026-12-23T23:00+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 3
   },
   {
    "name": "Crunchbase News",
@@ -19,7 +19,7 @@
   {
    "name": "TechCrunch Security",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "SecurityWeek",
@@ -28,8 +28,8 @@
   },
   {
    "name": "Google News · גיוסים בישראל",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Google News · Israeli startups",
@@ -39,10 +39,32 @@
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 5
+   "items": 4
   }
  ],
  "items": [
+  {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch Security",
+   "region": "global",
+   "tags": [
+    "exit",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-23T18:12+00:00"
+  },
+  {
+   "title": "פאלו אלטו רוכשת עוד סטארטאפ ישראלי במאות מיליוני דולרים",
+   "url": "https://www.geektime.co.il/palo-alto-networks-acquires-terra-security/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-23T14:23+00:00"
+  },
   {
    "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
    "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
@@ -67,7 +89,7 @@
   {
    "title": "From a $2.3 billion Intel deal to $153 million in funding, Israel’s quantum sector hits a milestone year",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiVDdqWWpyY3hMSWNSeEVTRVNyc0UwbUtPNFJKdmV4X1FsRGZuN3pyZ2JfMmNPWHMwaEZUQnJnOWhqMS05MjEtT09nLUNFV3FpVXNYSmItN1gyajlDZDJzdmpJbDBPQWc?oc=5",
-   "source": "www.calcalistech.com",
+   "source": "CTech",
    "region": "il",
    "tags": [
     "funding"
@@ -132,6 +154,26 @@
    "published": "2026-12-21T21:41+00:00"
   },
   {
+   "title": "Finance Ministry raises growth outlook for Israel’s 2026-2027 economy",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl94Y2wwUlkyYlJhN2RIUkhkOTRYVjRBYTdJWWNrcE9JV2pENllpZnpCeFNrSGxPdkJMbjhJa0c3SEkxNXExSTJDUHV0N3NRWTNEM00xbHpiVTFJLU50aEk0NlNtNktzN3UyNGxWdzhiaVZyMDhpeVN4QThVcUNEdkRGRTI1OWYzLUs1eHlQX2pGQlBIbXVWVmQ5WGYtRU81aVFkeF9yUWRqaGVvNGFGR0NxV0M?oc=5",
+   "source": "The Times of Israel",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-21T15:46+00:00"
+  },
+  {
+   "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
+   "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T14:54+00:00"
+  },
+  {
    "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
    "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
    "source": "Crunchbase News",
@@ -150,6 +192,16 @@
     "exit"
    ],
    "published": "2026-12-21T11:39+00:00"
+  },
+  {
+   "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
+   "url": "https://www.geektime.co.il/fenix-health-exit/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T10:03+00:00"
   },
   {
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -309,28 +361,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-16T21:51+00:00"
-  },
-  {
-   "title": "Israeli firm Cyera hits $20 billion valuation, a record for local cyber startups",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbHdYX1NDM3dHQXp4ZTd3aXNFamxGRzRGTkRtVFRES1o3MFBOa2ZBWm5OWk81M1RwUVNjb1hsa0ZYcElHWlNKZUhFdzIzRkJyc3VreF9MUmk1RUUxbU9PNE11ZnNHRmZkRzliekU4RGJXUVh6YlZrakRaUXZjVFhsOThJam9YMWdWWF80cW9qZ1VTLXVfN3haT2xuaDlNQW9VOVl4d20zSGVzTkxsbDJVTUFHbmdQRVh6UVV0UkstRnAtZWt2YjZ0NkVkRmszT2dpTHdJRVppbXVlV1dicVI3d21VX3VPcTVLcWd3Sk1PbDFYQVg3WG14ZGFPaGUzVkVQY3pJQm54cmhFX0RHVFVxaFprelF4NGJ3TEJabEVrbV92UndkSWxMdHBvZXZYYmJa?oc=5",
-   "source": "Haaretz",
-   "region": "il",
-   "tags": [
-    "funding",
-    "cyber"
-   ],
-   "published": "2026-12-16T19:56+00:00"
-  },
-  {
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2tlTHNZcnZFY0NWdDJpMGQ1OENSQ20ya1JPVWZYWEZfRTBiNG9sTFNqMmtFd0UwQ25veFBxQlU5eVpPZDBaNEIxMmpMZ1VIQ3kxWGIzWlNqQlQxMHRfdndMMllqRFAyQUIzYUtYMnAzYW1zYlRqbllIMk9VZms4cDB3NkhsWFRWbUpZQm5lWHVKaXlodk9LSXUwMDZVZ3VQMU1OYnlDdlgzRzg?oc=5",
-   "source": "TechCrunch",
-   "region": "global",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-16T18:00+00:00"
   },
   {
    "title": "Orange Collective has a new playbook for AI-native venture capital",
