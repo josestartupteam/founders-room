@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T23:10+00:00",
+ "updatedAt": "2026-12-23T06:05+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -39,7 +39,7 @@
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 7
+   "items": 6
   }
  ],
  "items": [
@@ -202,17 +202,6 @@
    "published": "2026-12-17T23:48+00:00"
   },
   {
-   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0F2RHhNd2F6N0hQSEpCWnotU21MVVFYWERFM1pldmI2d3ptQURDTnlUMG9CLU5RUUIta1RDYmlRNnJZVDEzNFdQTTgtUHBydlNidVllUFlmTTFwVGpQeXlKSTEtOE4tcWRlbU5IMFMxQ0J0VVNlLVlELTMzN2o5elNBZURMNWpVckJuRUpqODVYZXFfb1p6N0pXUmhfcVg0Rkh0bjl1dmJaT0lhRmg1VQ?oc=5",
-   "source": "SiliconANGLE",
-   "region": "global",
-   "tags": [
-    "funding",
-    "ai"
-   ],
-   "published": "2026-12-17T23:25+00:00"
-  },
-  {
    "title": "Palo Alto Networks acquiring Israeli startup Clutch Security - Globes",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10NE9lV1JXNW90THZxWUljVl9xV0xCOW5oQVp1QU96OWwxbFFJaXpNMkFRRmlXd2VqU01IaDlzeHhUYnNlS2xERzEyMW9hS0ZBT1dPSko1akRUOTZnZG5CUGlFZTRKWWpRS3ZMWGgtdkpCQQ?oc=5",
    "source": "Israel Business News",
@@ -274,6 +263,17 @@
    "published": "2026-12-17T08:46+00:00"
   },
   {
+   "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "funding",
+    "ai"
+   ],
+   "published": "2026-12-16T23:42+00:00"
+  },
+  {
    "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
    "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
    "source": "TechCrunch Venture",
@@ -299,16 +299,6 @@
     "cyber"
    ],
    "published": "2026-12-16T19:56+00:00"
-  },
-  {
-   "title": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
-   "source": "Forbes",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-16T19:04+00:00"
   },
   {
    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
