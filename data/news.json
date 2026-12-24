@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-24T06:11+00:00",
+ "updatedAt": "2026-12-24T13:57+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 3
   },
   {
    "name": "Crunchbase News",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 12
+   "items": 10
   },
   {
    "name": "Google News · Cyber funding",
@@ -54,6 +54,16 @@
     "ai"
    ],
    "published": "2026-12-23T18:12+00:00"
+  },
+  {
+   "title": "פאלו אלטו רוכשת עוד סטארטאפ ישראלי במאות מיליוני דולרים",
+   "url": "https://www.geektime.co.il/palo-alto-networks-acquires-terra-security/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-23T14:23+00:00"
   },
   {
    "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
@@ -154,6 +164,16 @@
    "published": "2026-12-21T15:46+00:00"
   },
   {
+   "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
+   "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T14:54+00:00"
+  },
+  {
    "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
    "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
    "source": "Crunchbase News",
@@ -172,6 +192,16 @@
     "exit"
    ],
    "published": "2026-12-21T11:39+00:00"
+  },
+  {
+   "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
+   "url": "https://www.geektime.co.il/fenix-health-exit/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-21T10:03+00:00"
   },
   {
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -284,26 +314,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-17T12:00+00:00"
-  },
-  {
-   "title": "Deel launches 'layoffs as a service,' raising questions about who it really protects",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqb3ZESDJSNm5nTExDdVN1LU1yRlphQ1NFUVB6TERWYm9zMVZyaDdscHRGTmd4VlJBTWhVNjVXUlp5UjV1MmlVczRIQXRYbzhLMWJ2RVZtSVRuTGo2UGV6UUFrNVdQdG8?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-17T09:58+00:00"
-  },
-  {
-   "title": "Enlight makes €370 million German acquisition in major European expansion",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KY2ROS0Jwc3RvdDZrQV95b3d4UXk0MEFsYThmX3Q1bHRvRXhNLWYxRFBxaGVEUV80YmtxU2FhUkZJMjBfMVd6YTVKa0x2dnQxcVpOX0dZZGVOMlJ4Z1htMmhxSGVNOVk?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-17T08:46+00:00"
   },
   {
    "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
