@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:57+00:00",
+ "updatedAt": "2026-12-24T22:58+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -34,15 +34,26 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "name": "Google News · Cyber funding",
    "ok": true,
-   "items": 3
+   "items": 1
   }
  ],
  "items": [
+  {
+   "title": "Tenable in advanced talks to acquire 18-month-old cyber startup Novee for $400 million",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xWGFxMWNacVhMb1ByUjdaNjRPbV96bnhXcmJ6UDNIN1d4bEktU2V1cVJpMGRkOUNsREthZWtEVDJHWlRFRF84dVhYX0ZTU0dheTFyOVhiNWl1UDRmVkUwcUJ5Y2dnTkE?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-24T07:06+00:00"
+  },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
@@ -97,16 +108,6 @@
    "published": "2026-12-23T10:03+00:00"
   },
   {
-   "title": "FIMI 8’s first acquisition: \"We can restore Maytronics to the position it deserves\"",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yMlFycTBxcC1UTDQxeExSbkNxNXlSbVdweVlseXJOSFQyZzlEM19KazM2V3NLUFFyWi14ckpKdk5aSTYwaE1UbzdGRjRfZXMzOFYtWUdUUnhRV2JieXdiVFloajFKSUU?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-23T08:37+00:00"
-  },
-  {
    "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
    "url": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
    "source": "Crunchbase News",
@@ -133,17 +134,6 @@
     "funding"
    ],
    "published": "2026-12-22T07:48+00:00"
-  },
-  {
-   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGdfM01tdGZoVGVpLVhxQmdoeTJLZHpCRXNwb3RtS210bTFYVlNMcVdqOW5lWFdGNHVGQzk0eWhMSzNxWG5KNTlqZ3FVNjZwUjBDb2VETWpiYVpTMlBUdW9WeDUyMEVYOWxfalJrWFgyd3hvU29SdVc0ZnE5eVVKOWtYZEFCNU1FQ0R1TnppZ25LZw?oc=5",
-   "source": "SiliconANGLE",
-   "region": "global",
-   "tags": [
-    "exit",
-    "ai"
-   ],
-   "published": "2026-12-21T23:42+00:00"
   },
   {
    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
@@ -273,39 +263,6 @@
     "funding"
    ],
    "published": "2026-12-17T23:48+00:00"
-  },
-  {
-   "title": "Palo Alto Networks acquiring Israeli startup Clutch Security - Globes",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10NE9lV1JXNW90THZxWUljVl9xV0xCOW5oQVp1QU96OWwxbFFJaXpNMkFRRmlXd2VqU01IaDlzeHhUYnNlS2xERzEyMW9hS0ZBT1dPSko1akRUOTZnZG5CUGlFZTRKWWpRS3ZMWGgtdkpCQQ?oc=5",
-   "source": "Israel Business News",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-17T16:07+00:00"
-  },
-  {
-   "title": "Bean Raises $15 Million To Transform Childhood Obesity Care",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYndxeUFMVUJkYko3eFlfa1JuLXNUNGFSUEdRWmJJQkQ4TVlKUFZWeks2bVZYSU5WQVpLUnBFUUpYRVI3aWFxbGZYUnFkeFdEZHozemRnYVRWcUdIckhoZUpPQkQyU0xaZ1BZWURoZGx3ejNWdDZXVWY5djNVUWRoM1N1ZHlrN213akJRYTVNbUtjTWUwX2xRcEQ2RzFGMWhEdE1oYzQ3c05sMTRlLXBaRWNMTk5waTZqa2dZ?oc=5",
-   "source": "Forbes",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-17T15:41+00:00"
-  },
-  {
-   "title": "Transmit Security acquires Israeli AI startup RainGuard to hunt malicious agents",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vd3dFSUNXX3NkSE0teWtZWUxDMjRhVVVETGhNV1Vhd1BGRVNBb1VBYndXS1lJalhsN3YzeGlNRUtRZ1k0YnhIXzRjcUJySGZzV1FzUl9Db0N4ei1mWlNMcWVTSmQtNTQ?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber",
-    "ai"
-   ],
-   "published": "2026-12-17T14:00+00:00"
   },
   {
    "title": "Why This VC Plans His Exit Before He Even Invests",
