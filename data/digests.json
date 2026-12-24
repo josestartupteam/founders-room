@@ -1,6 +1,138 @@
 {
  "digests": [
   {
+   "id": "2026-12-24",
+   "week": "17–24 בדצמבר 2026",
+   "publishedAt": "2026-12-24T05:40+00:00",
+   "summary": "השבוע של סוף השנה היה שבוע של יציאות: פאלו אלטו קנתה עוד שני סטארטאפים ישראליים צעירים מתחום אבטחת סוכני AI, בעלי המניות של Varonis אישרו את המכירה ב-6.3 מיליארד דולר, ויזם ישראלי אחד מכר מוצר שבנה לבד. דוחות סוף השנה מראים את אותה תמונה בישראל ובעולם: יותר כסף בסך הכול, אבל לפחות חברות, וסכום ממוצע גבוה הרבה יותר לכל עסקה.",
+   "items": [
+    {
+     "tag": "exit",
+     "title": "פאלו אלטו קונה את Terra ואת Clutch, שתיהן בנות פחות משלוש שנים",
+     "what": "פאלו אלטו הודיעה ב-23 בדצמבר שתרכוש את Terra Security, שבונה סוכני AI שמבצעים מבחני חדירה רציפים. החברה לא פרסמה את המחיר, ולפי כלכליסט מדובר בכ-550 מיליון דולר. Terra נוסדה ב-2024 וגייסה 38 מיליון דולר בסך הכול. חמישה ימים קודם לכן הודיעה פאלו אלטו גם על רכישת Clutch Security, שמאבטחת את הזהויות וההרשאות של סוכני AI. Clutch נוסדה ב-2023 וגייסה 28.5 מיליון דולר, והמחיר שדווח הוא כ-500 מיליון דולר.",
+     "why": "לפי החישוב שלנו, אם המחיר המדווח נכון, Terra נמכרה בכ-14 פעמים מהכסף שגייסה, ותוך כשנתיים. ענקיות הסייבר קונות היום יכולת חדשה במקום לבנות אותה בעצמן, ובמיוחד בכל מה שקשור לאבטחת סוכני AI. אבל שימו לב מי המייסדים: אנשים עם ניסיון קודם ורשת קשרים חזקה. מתן, שאלה בשבילך: איזו בעיה בסוכני AI אתה רואה בעבודה שעוד אף אחד לא פותר טוב?",
+     "lesson": "l0",
+     "sources": [
+      {
+       "title": "CTech: Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million",
+       "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+      },
+      {
+       "title": "CyberScoop: Palo Alto Networks to buy offensive AI security startup Terra Security",
+       "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+      },
+      {
+       "title": "SecurityWeek: Palo Alto Networks confirms Clutch Security deal",
+       "url": "https://securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks"
+      }
+     ]
+    },
+    {
+     "tag": "cyber",
+     "title": "Transmit Security רוכשת את RainGuard, סטארטאפ קטן שמזהה סוכני AI",
+     "what": "חברת הזהויות הישראלית Transmit Security רכשה את RainGuard AI, שהוקמה בתל אביב ומזהה סוכני AI בתוך תעבורת האתר בזמן אמת. הצדדים לא פרסמו את תנאי העסקה. שני המייסדים, רון אקרמן ואיתי נדיר, ינהלו יחידה חדשה בשם Transmit Agentic Labs.",
+     "why": "זו לא עסקה של מאות מיליונים, וזה בדיוק מה שמעניין בה. סטארטאפ קטן פתר בעיה צרה אחת, לזהות אם מי שגולש באתר הוא אדם או סוכן, וזה הספיק כדי שחברה גדולה תקנה אותו ותיתן למייסדים לנהל יחידה. רוב האקזיטים בעולם נראים ככה, ולא כמו הכותרות הגדולות. כשאתם מחפשים רעיון, בעיה צרה וכואבת שווה יותר מחזון רחב.",
+     "lesson": "l2",
+     "sources": [
+      {
+       "title": "Biometric Update: Transmit Security, Palo Alto Networks expand AI agent security with acquisitions",
+       "url": "https://www.biometricupdate.com/202612/transmit-security-palo-alto-networks-expand-ai-agent-security-with-acquisitions"
+      }
+     ]
+    },
+    {
+     "tag": "cyber",
+     "title": "Island: עובדים יוכלו למכור מניות בכ-100 מיליון דולר בלי לחכות לאקזיט",
+     "what": "חברת הדפדפן הארגוני Island הודיעה ב-21 בדצמבר על תוכנית שלישית שבה עובדים יכולים למכור חלק ממניותיהם. לפי גלובס מדובר בכ-100 מיליון דולר לאורך כמה שנים. את הרכישה מובילים קרן Cyberstarts וקרן Archer Capital, שמתמחה בקניית מניות מבעלי מניות קיימים. בספטמבר גייסה Island 400 מיליון דולר לפי שווי של 6.5 מיליארד, ויש בה כ-1,000 עובדים.",
+     "why": "אופציות שוות כסף רק כשאפשר למכור אותן, ובדרך כלל זה קורה רק באקזיט או בהנפקה. מכירה כזו, שנקראת סקנדרי, נותנת לעובדים כסף אמיתי כבר עכשיו, וזה כלי חזק לשמור על אנשים טובים. כשתחלקו ביניכם מניות ותבנו מאגר אופציות לעובדים, תבינו שהשאלה היא לא רק כמה אחוזים, אלא גם מתי ואיך אפשר להפוך אותם לכסף.",
+     "lesson": "l1",
+     "sources": [
+      {
+       "title": "גלובס: איילנד וסייברסטארס יאפשרו לעובדים לממש מניות בהיקף של כ־100 מיליון דולר",
+       "url": "https://www.globes.co.il/news/article.aspx?did=1001568323"
+      },
+      {
+       "title": "GlobeNewswire: Island Extends Its Third Liquidity Program to Employees",
+       "url": "https://www.globenewswire.com/news-release/2026/12/21/3425193/0/en/island-extends-its-third-liquidity-program-to-employees-backed-by-cyberstarts-and-archer-capital-group.html"
+      }
+     ]
+    },
+    {
+     "tag": "exit",
+     "title": "אקזיט של יזם אחד, בלי גיוס, תוך חצי שנה",
+     "what": "דורון לוי הקים את Fenix Health אחרי שליווה את אמו בבית חולים וראה שמידע על הטיפול בה לא עבר כמו שצריך בין אנשי הצוות. הוא בנה לבד, בלי לגייס כסף, מערכת AI לניהול נתונים בניסויים קליניים. תוך כחצי שנה מההקמה קנתה אותה Bioforum הישראלית, שמספקת שירותי ניהול נתונים לניסויים קליניים. המחיר לא פורסם, ולפי ההערכה בכלכליסט מדובר בכמה מיליוני דולרים.",
+     "why": "הרעיון התחיל מכאב אישי, אבל המכירה הצליחה כי לוי מצא קונה שהבעיה הזאת היא העסק שלו. זה מסלול שקל לפספס: לא כל מוצר צריך להפוך לחברה של מאות עובדים, ולפעמים הלקוח הכי טוב הוא גם הקונה. לכם, עם ניסיון מהשטח ומהמבצעים, כדאי לשאול איזו חברה כבר מוכרת לגופים שאתם מכירים ותרצה כלי שאתם יכולים לבנות.",
+     "lesson": "l2",
+     "sources": [
+      {
+       "title": "כלכליסט: Fenix Health נרכשה על ידי Bioforum",
+       "url": "https://www.calcalist.co.il/calcalistech/article/hy0cjolzqg"
+      }
+     ]
+    },
+    {
+     "tag": "exit",
+     "title": "בעלי המניות של Varonis אישרו מכירה ב-6.3 מיליארד דולר",
+     "what": "באסיפה מיוחדת ב-22 בדצמבר אישרו בעלי המניות של Varonis, חברת אבטחת המידע שנוסדה בישראל, את מכירתה ל-Proofpoint, שבבעלות קרן Thoma Bravo. העסקה היא במזומן, 49.75 דולר למניה, בסך כ-6.3 מיליארד דולר. לפי מסמכי העסקה, הדירקטוריון ביקש בשלב מסוים 54 דולר למניה, ודחה הצעה ראשונה של 36 דולר.",
+     "why": "זה אקזיט מסוג אחר: חברה ציבורית ותיקה שנמכרת לקרן פרייבט אקוויטי, לא סטארטאפ צעיר. ההבדל בין 36 ל-49.75 דולר למניה מראה שהמחיר נקבע במשא ומתן, וכוח המיקוח הגדול ביותר הוא האפשרות לסרב. גם בסטארטאפ קטן זה נכון: מי שחייב למכור מקבל פחות.",
+     "lesson": "l0",
+     "sources": [
+      {
+       "title": "SEC: Varonis Form 8-K, results of the special meeting",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001361113/000121390026131948/ea0316198-8k_varonis.htm"
+      },
+      {
+       "title": "CTech: Varonis sought $54 a share. Thoma Bravo ultimately got it for $49.75",
+       "url": "https://www.calcalistech.com/ctechnews/article/rd7rowdku"
+      },
+      {
+       "title": "Proofpoint: Proofpoint to acquire Varonis",
+       "url": "https://www.proofpoint.com/uk/newsroom/press-releases/proofpoint-acquire-varonis-creating-global-leader-data-and-ai-security.md"
+      }
+     ]
+    },
+    {
+     "tag": "market",
+     "title": "ישראל 2026: כ-20 מיליארד דולר, אבל בלי הסבבים הענקיים יש ירידה",
+     "what": "לפי דוח סוף שנה של פועלים טק וחברת המחקר Dealigence, ההייטק הישראלי גייס ב-2026 כ-20 מיליארד דולר, עלייה של כמעט 40%. היו 52 סבבים של יותר מ-100 מיליון דולר, לעומת 22 ב-2025. בלי הסבבים הגדולים האלה, הגיוסים ירדו בכ-25%, מכ-9.4 ל-7.1 מיליארד. יזמים חוזרים קיבלו כ-45% מהכסף, ובשנה היו כ-150 רכישות בשווי של יותר מ-100 מיליארד דולר.",
+     "why": "המספר הגדול מסתיר את מה שחשוב לכם: לחברות שאינן ענקיות נכנס פחות כסף, ומשקיעים מעדיפים מייסדים שכבר עשו את זה. כמייסדים בפעם הראשונה, אתם צריכים להוכיח במשהו אחר, כמו לקוחות אמיתיים או שותפי פיתוח, את מה שליזם חוזר נותן הרזומה. אל תבנו תוכנית שמתחילה בגיוס.",
+     "lesson": "l8",
+     "sources": [
+      {
+       "title": "Ynetnews: Israeli high-tech raises $20 billion, but fewer companies share in the boom",
+       "url": "https://www.ynetnews.com/business/article/hycxapdzmg"
+      }
+     ]
+    },
+    {
+     "tag": "market",
+     "title": "רכישות סטארטאפים בעולם: יותר מ-320 מיליארד דולר, אבל לא יותר עסקאות",
+     "what": "לפי נתוני Crunchbase עד אמצע דצמבר, נרכשו ב-2026 סטארטאפים בגיבוי הון סיכון בסכום מוצהר של יותר מ-320 מיליארד דולר, עלייה של כ-40% לעומת 2025. מספר החברות שנרכשו כמעט לא השתנה: 2,509 השנה, לעומת 2,631 בכל 2025. עסקה אחת, רכישת Cursor בידי SpaceX ב-60 מיליארד, היא כ-19% מהסכום.",
+     "why": "קונים משלמים יותר על כל חברה, אבל לא קונים יותר חברות. זה אומר שהפער בין החברות המבוקשות לכל השאר גדל. כשקוראים דוח כזה, כדאי לבדוק תמיד גם את מספר העסקאות ולא רק את הסכום, כי עסקה ענקית אחת יכולה לעוות את כל התמונה.",
+     "lesson": "l0",
+     "sources": [
+      {
+       "title": "Crunchbase News: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+       "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/"
+      }
+     ]
+    },
+    {
+     "tag": "fund",
+     "title": "Ribbit Capital רשמה שלוש קרנות חדשות של עד 1.5 מיליארד דולר",
+     "what": "קרן ההון סיכון Ribbit Capital, שמתמחה בפינטק, הגישה ב-16 בדצמבר לרשות ניירות הערך האמריקאית מסמכים על שלוש קרנות חדשות, כל אחת של 500 מיליון דולר. במועד ההגשה עוד לא דווח על כסף שגויס בפועל. בין ההשקעות הקודמות של Ribbit: Coinbase, Robinhood ו-Nubank.",
+     "why": "קרן היא בעצמה עסק שמגייס כסף ממשקיעים שלה, וצריכה להחזיר להם. לכן קרן גדולה מחפשת חברות שיכולות להיות ענקיות, וצ׳ק קטן לא מעניין אותה. כשתגיעו לגיוס, התאימו את הקרן לשלב שלכם: לסיד מתאימות קרנות סיד, לא קרנות של מיליארדים.",
+     "lesson": "l8",
+     "sources": [
+      {
+       "title": "TechCrunch: Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+       "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-16",
    "week": "תחילת דצמבר 2026 (עד 16.12)",
    "publishedAt": "2026-12-16T19:30+00:00",
