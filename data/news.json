@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:53+00:00",
+ "updatedAt": "2026-12-25T22:58+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -14,7 +14,7 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "name": "TechCrunch Security",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "name": "Google News · Cyber funding",
@@ -163,16 +163,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-21T21:41+00:00"
-  },
-  {
-   "title": "Finance Ministry raises growth outlook for Israel’s 2026-2027 economy",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl94Y2wwUlkyYlJhN2RIUkhkOTRYVjRBYTdJWWNrcE9JV2pENllpZnpCeFNrSGxPdkJMbjhJa0c3SEkxNXExSTJDUHV0N3NRWTNEM00xbHpiVTFJLU50aEk0NlNtNktzN3UyNGxWdzhiaVZyMDhpeVN4QThVcUNEdkRGRTI1OWYzLUs1eHlQX2pGQlBIbXVWVmQ5WGYtRU81aVFkeF9yUWRqaGVvNGFGR0NxV0M?oc=5",
-   "source": "The Times of Israel",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-21T15:46+00:00"
   },
   {
    "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
@@ -357,14 +347,6 @@
     "ai"
    ],
    "published": "2026-12-08T16:41+00:00"
-  },
-  {
-   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-   "source": "TechCrunch Venture",
-   "region": "global",
-   "tags": [],
-   "published": "2026-12-04T20:51+00:00"
   }
  ]
 }
