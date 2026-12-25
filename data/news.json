@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:58+00:00",
+ "updatedAt": "2026-12-25T06:07+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -14,7 +14,7 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 11
+   "items": 10
   },
   {
    "name": "TechCrunch Security",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "name": "Google News · Cyber funding",
@@ -43,6 +43,17 @@
   }
  ],
  "items": [
+  {
+   "title": "amazon acquires Israeli AI startup Decart for billions",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXFFTzNTUE1iOVVXNW1sSHZWVkVKWmdEbWplOWVOWjhQMWlQRHAwQmRuazNiRHQxRzBCVnNSSGs4bTZGRkM4cm9zUlRNdW8xMzhZU3BzNzA0SlJPaDNDUHVSSGhxNVE5bkRKUXBtZWt1c2xfdkdGcHFPZHFXbEJxR0dGN0txSnUwdnB5NnhxRQ?oc=5",
+   "source": "Startup Fortune",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-24T22:08+00:00"
+  },
   {
    "title": "Tenable in advanced talks to acquire 18-month-old cyber startup Novee for $400 million",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xWGFxMWNacVhMb1ByUjdaNjRPbV96bnhXcmJ6UDNIN1d4bEktU2V1cVJpMGRkOUNsREthZWtEVDJHWlRFRF84dVhYX0ZTU0dheTFyOVhiNWl1UDRmVkUwcUJ5Y2dnTkE?oc=5",
@@ -126,6 +137,16 @@
    "published": "2026-12-22T10:19+00:00"
   },
   {
+   "title": "Full list of Israeli high-tech funding rounds in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hV1d2c0FZTk5qeF85dGpPZE95SndRQVhRRTJySkh6NjJwNklHenJzNHFKSGlodUJndy0ydzBobVYycGt3TUxHZ1k1VC0zcTI5OVdOOXhhN0JOTWpiaTJFeEpvM24yeGs?oc=5",
+   "source": "calcalistech.com",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-22T07:51+00:00"
+  },
+  {
    "title": "Israeli biotech Elixrbio raises $15 million Seed to build a business around delaying gray hair",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12MmVBSjdHbHZtam80MkU3UzZNeE9DeW9MaG9yYTJtd1JVZGctWHRsWXY2SnlRck5zYlQ2aE5icUJfQnk4VVY1bnBPb2M5S2RLQWxzN1FkZzdMXzVHbWJjTFVldXBDS0Nh?oc=5",
    "source": "CTech",
@@ -136,22 +157,23 @@
    "published": "2026-12-22T07:48+00:00"
   },
   {
+   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeGdfM01tdGZoVGVpLVhxQmdoeTJLZHpCRXNwb3RtS210bTFYVlNMcVdqOW5lWFdGNHVGQzk0eWhMSzNxWG5KNTlqZ3FVNjZwUjBDb2VETWpiYVpTMlBUdW9WeDUyMEVYOWxfalJrWFgyd3hvU29SdVc0ZnE5eVVKOWtYZEFCNU1FQ0R1TnppZ25LZw?oc=5",
+   "source": "SiliconANGLE",
+   "region": "global",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-21T23:42+00:00"
+  },
+  {
    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
    "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
    "source": "TechCrunch Venture",
    "region": "global",
    "tags": [],
    "published": "2026-12-21T21:41+00:00"
-  },
-  {
-   "title": "Finance Ministry raises growth outlook for Israel’s 2026-2027 economy",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQl94Y2wwUlkyYlJhN2RIUkhkOTRYVjRBYTdJWWNrcE9JV2pENllpZnpCeFNrSGxPdkJMbjhJa0c3SEkxNXExSTJDUHV0N3NRWTNEM00xbHpiVTFJLU50aEk0NlNtNktzN3UyNGxWdzhiaVZyMDhpeVN4QThVcUNEdkRGRTI1OWYzLUs1eHlQX2pGQlBIbXVWVmQ5WGYtRU81aVFkeF9yUWRqaGVvNGFGR0NxV0M?oc=5",
-   "source": "The Times of Israel",
-   "region": "il",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-21T15:46+00:00"
   },
   {
    "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
@@ -255,16 +277,6 @@
    "published": "2026-12-18T12:00+00:00"
   },
   {
-   "title": "Infrastructure financing startup Crux raises $100M in funding",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
-   "source": "SiliconANGLE",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-17T23:48+00:00"
-  },
-  {
    "title": "Why This VC Plans His Exit Before He Even Invests",
    "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
    "source": "Crunchbase News",
@@ -364,16 +376,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-04T20:51+00:00"
-  },
-  {
-   "title": "T. Rowe Price raises $880M for late-stage startups",
-   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-   "source": "TechCrunch Venture",
-   "region": "global",
-   "tags": [
-    "funding"
-   ],
-   "published": "2026-12-04T00:38+00:00"
   }
  ]
 }
