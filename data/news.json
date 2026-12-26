@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-25T22:58+00:00",
+ "updatedAt": "2026-12-26T21:53+00:00",
  "sources": [
   {
    "name": "Geektime",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "name": "Crunchbase News",
@@ -163,16 +163,6 @@
    "region": "global",
    "tags": [],
    "published": "2026-12-21T21:41+00:00"
-  },
-  {
-   "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
-   "url": "https://www.geektime.co.il/island-100m-secondary-deal/",
-   "source": "Geektime",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-21T14:54+00:00"
   },
   {
    "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
