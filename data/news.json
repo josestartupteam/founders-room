@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-27T22:20+00:00",
+ "updatedAt": "2026-12-28T22:31+00:00",
  "sources": [
   {
    "name": "Geektime",
    "ok": true,
-   "items": 1
+   "items": 3
   },
   {
    "name": "Crunchbase News",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "name": "Google News · Cyber funding",
@@ -43,6 +43,59 @@
   }
  ],
  "items": [
+  {
+   "title": "Palo Alto bought Koi for $300 million. Eight months later, two of its founders are gone",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeE9UVXB2MUFFR2FzbERIY0ZTUHFXSzV2cE55WjAtNDN4bEZoN0ROVEhUY1NvQWJLbVZ0UGFSSklzUjY3bzQ4d2FpQVlENVBkRWhhU0MtckMxaGk4NnpnTzRnSkdvLW8?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-28T16:02+00:00"
+  },
+  {
+   "title": "Google adds encryption safeguards to its public AI models, raising new security concerns",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWQ3ZiemxhVXhVd3FZcmhfOTdpaW9zSHIxWXh6RWdRR0ROc0tRbDFTSjZZT3FuN3hrc1l5WHhsS1haN2VpZ21QMmpoZ0g4V3E4WUNlUDVKdEJEUHowVmdSQzBscFRrWFk?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-28T15:00+00:00"
+  },
+  {
+   "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "source": "Crunchbase News",
+   "region": "global",
+   "tags": [
+    "funding",
+    "exit"
+   ],
+   "published": "2026-12-28T12:00+00:00"
+  },
+  {
+   "title": "האם הגיע הזמן להפסיק לגייס עובדים לפי קורות החיים שלהם?",
+   "url": "https://www.geektime.co.il/devhope-podcast-jobify/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-28T10:19+00:00"
+  },
+  {
+   "title": "האקזיט הפחות מדובר של עולם הטכנולוגיה",
+   "url": "https://www.geektime.co.il/devhope-podcast-multi/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-28T10:09+00:00"
+  },
   {
    "title": "CAL prepares for IPO at NIS 4 billion valuation as Discount Bank weighs sale options",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ma20xcWNwSHVoSDdNNVRhSDhFQXFMaGk1ZXR2WFdtWk4tRzMwM3p6MTVDQ3N6WEZaRF8tZHZ0Sm44SjBDekNVbWNtMndWNTFnZUFxbFF2S21TdXBCSVBWTzdZODRqNTQ?oc=5",
@@ -197,16 +250,6 @@
    "published": "2026-12-21T12:00+00:00"
   },
   {
-   "title": "Harel moves to acquire fintech Cover in deal valued at up to NIS 600 million",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oQ1hsT3FZeHVTVGY1UHNuVkpnemU0UndEdlE4UmF3aEtvTllRTXVkVjhXOUw5RXpnMjgxcTBxZjgxRWQtX3YtS001ME5FV05aSDFBOGFSdjZEaEZyRmg5SEJCZUUxSjQ?oc=5",
-   "source": "CTech",
-   "region": "il",
-   "tags": [
-    "exit"
-   ],
-   "published": "2026-12-21T11:39+00:00"
-  },
-  {
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
    "source": "TechCrunch Venture",
@@ -319,16 +362,6 @@
     "ai"
    ],
    "published": "2026-12-15T19:09+00:00"
-  },
-  {
-   "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
-   "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/",
-   "source": "Crunchbase News",
-   "region": "global",
-   "tags": [
-    "ai"
-   ],
-   "published": "2026-12-14T12:00+00:00"
   },
   {
    "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
