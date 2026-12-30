@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:00+00:00",
+ "updatedAt": "2026-12-30T06:35+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -14,7 +14,7 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "name": "TechCrunch Security",
@@ -28,8 +28,8 @@
   },
   {
    "name": "Google News · גיוסים בישראל",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 0
   },
   {
    "name": "Google News · Israeli startups",
@@ -43,6 +43,14 @@
   }
  ],
  "items": [
+  {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch Venture",
+   "region": "global",
+   "tags": [],
+   "published": "2026-12-29T23:23+00:00"
+  },
   {
    "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
    "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
@@ -84,14 +92,14 @@
    "published": "2026-12-29T11:05+00:00"
   },
   {
-   "title": "Palo Alto bought Koi for $300 million. Eight months later, two of its founders are gone",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeE9UVXB2MUFFR2FzbERIY0ZTUHFXSzV2cE55WjAtNDN4bEZoN0ROVEhUY1NvQWJLbVZ0UGFSSklzUjY3bzQ4d2FpQVlENVBkRWhhU0MtckMxaGk4NnpnTzRnSkdvLW8?oc=5",
-   "source": "CTech",
+   "title": "Two Koi founders leave Palo Alto 8 months after acquisition - Globes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUJwT3cxQ1V2eTVBbVFvajNWQ0w4Z3RIZlFrRHF5eHFuaFNybTlKUTZ5a1NuV1ZvRHl3UHF2anlRVkVORGcwMHJQRWhZdGFhZnNabHo4akE4cmZhN3hlTVdENWhhWnBMZUEwY2NncVdkWEFaX2lqZl9CUE1Ldk5GNWNPdDVLY2F2M0hGb3RLZHFPYXRtcHp0Ni1uLTl0MFdkZFQtYmcxTWo?oc=5",
+   "source": "Israel Business News",
    "region": "il",
    "tags": [
     "exit"
    ],
-   "published": "2026-12-28T16:02+00:00"
+   "published": "2026-12-29T09:10+00:00"
   },
   {
    "title": "Google adds encryption safeguards to its public AI models, raising new security concerns",
