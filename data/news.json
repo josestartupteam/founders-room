@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T19:37+00:00",
+ "updatedAt": "2026-12-31T06:28+00:00",
  "sources": [
   {
    "name": "Geektime",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 3
   },
   {
    "name": "Crunchbase News",
@@ -28,21 +28,31 @@
   },
   {
    "name": "Google News · גיוסים בישראל",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 0
   },
   {
    "name": "Google News · Israeli startups",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 6
   },
   {
    "name": "Google News · Cyber funding",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 1
   }
  ],
  "items": [
+  {
+   "title": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3J2d3RHbkFKekt2and0Wmw2cTgwLWhZOTdpVnBRdEw3SDF0Nk9xajhxU2phVHhsS2QwaHZVZ1dKTzZlczRXUmR6Qjl0RklkR1BKdDEtUHRkR0hHa0xSNU9NZjFNRG1aVjl3M1ZUc3BMbXo2Sm5EZ2JxRG01VGdMVlp6SDdpWGJOSTB4NUNHVVNSWFdZ?oc=5",
+   "source": "The Information",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-30T14:01+00:00"
+  },
   {
    "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&A Boom",
    "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
@@ -52,6 +62,16 @@
     "ai"
    ],
    "published": "2026-12-30T12:00+00:00"
+  },
+  {
+   "title": "אקזיט אחרון ל-2026: הסטארטאפ PlainID נרכש על ידי חברה אמריקאית",
+   "url": "https://www.geektime.co.il/entrust-acquires-plainid/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-30T06:42+00:00"
   },
   {
    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -80,6 +100,40 @@
    "published": "2026-12-29T12:00+00:00"
   },
   {
+   "title": "NoxBastion raises $3.5M seed to build AI security agents",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT2R5Tnhlc19WSW5ISC1fMGFHMnlIeV9nUjNvSEtxelJmcDJGMTdDQVhRWV9sUTlTMzRjLTZqb1B2ZmhUYlJtMXpIVndFSzhIWGw2U2UwRG1WTEFlRTdLQklkOGtUS0x3SDl6cEpPNEt4M25UaWVnY3h1aUo4UnA0WWQ1Ui1rNEtDM2JlS0dmMDB2STQ?oc=5",
+   "source": "Dealroom",
+   "region": "global",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-29T11:05+00:00"
+  },
+  {
+   "title": "Two Koi founders leave Palo Alto 8 months after acquisition - Globes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNUJwT3cxQ1V2eTVBbVFvajNWQ0w4Z3RIZlFrRHF5eHFuaFNybTlKUTZ5a1NuV1ZvRHl3UHF2anlRVkVORGcwMHJQRWhZdGFhZnNabHo4akE4cmZhN3hlTVdENWhhWnBMZUEwY2NncVdkWEFaX2lqZl9CUE1Ldk5GNWNPdDVLY2F2M0hGb3RLZHFPYXRtcHp0Ni1uLTl0MFdkZFQtYmcxTWo?oc=5",
+   "source": "Israel Business News",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-29T09:10+00:00"
+  },
+  {
+   "title": "Google adds encryption safeguards to its public AI models, raising new security concerns",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWQ3ZiemxhVXhVd3FZcmhfOTdpaW9zSHIxWXh6RWdRR0ROc0tRbDFTSjZZT3FuN3hrc1l5WHhsS1haN2VpZ21QMmpoZ0g4V3E4WUNlUDVKdEJEUHowVmdSQzBscFRrWFk?oc=5",
+   "source": "CTech",
+   "region": "il",
+   "tags": [
+    "funding",
+    "cyber",
+    "ai"
+   ],
+   "published": "2026-12-28T15:00+00:00"
+  },
+  {
    "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
    "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
    "source": "Crunchbase News",
@@ -89,6 +143,59 @@
     "exit"
    ],
    "published": "2026-12-28T12:00+00:00"
+  },
+  {
+   "title": "האם הגיע הזמן להפסיק לגייס עובדים לפי קורות החיים שלהם?",
+   "url": "https://www.geektime.co.il/devhope-podcast-jobify/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "funding"
+   ],
+   "published": "2026-12-28T10:19+00:00"
+  },
+  {
+   "title": "האקזיט הפחות מדובר של עולם הטכנולוגיה",
+   "url": "https://www.geektime.co.il/devhope-podcast-multi/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-28T10:09+00:00"
+  },
+  {
+   "title": "CAL prepares for IPO at NIS 4 billion valuation as Discount Bank weighs sale options",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ma20xcWNwSHVoSDdNNVRhSDhFQXFMaGk1ZXR2WFdtWk4tRzMwM3p6MTVDQ3N6WEZaRF8tZHZ0Sm44SjBDekNVbWNtMndWNTFnZUFxbFF2S21TdXBCSVBWTzdZODRqNTQ?oc=5",
+   "source": "CTech by Calcalist",
+   "region": "il",
+   "tags": [
+    "funding",
+    "exit"
+   ],
+   "published": "2026-12-27T12:26+00:00"
+  },
+  {
+   "title": "amazon acquires Israeli AI startup Decart for billions",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXFFTzNTUE1iOVVXNW1sSHZWVkVKWmdEbWplOWVOWjhQMWlQRHAwQmRuazNiRHQxRzBCVnNSSGs4bTZGRkM4cm9zUlRNdW8xMzhZU3BzNzA0SlJPaDNDUHVSSGhxNVE5bkRKUXBtZWt1c2xfdkdGcHFPZHFXbEJxR0dGN0txSnUwdnB5NnhxRQ?oc=5",
+   "source": "Startup Fortune",
+   "region": "il",
+   "tags": [
+    "exit",
+    "ai"
+   ],
+   "published": "2026-12-24T22:08+00:00"
+  },
+  {
+   "title": "Tenable in advanced talks to acquire 18-month-old cyber startup Novee for $400 million",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xWGFxMWNacVhMb1ByUjdaNjRPbV96bnhXcmJ6UDNIN1d4bEktU2V1cVJpMGRkOUNsREthZWtEVDJHWlRFRF84dVhYX0ZTU0dheTFyOVhiNWl1UDRmVkUwcUJ5Y2dnTkE?oc=5",
+   "source": "CTech by Calcalist",
+   "region": "il",
+   "tags": [
+    "exit",
+    "cyber"
+   ],
+   "published": "2026-12-24T07:06+00:00"
   },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
