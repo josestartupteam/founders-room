@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:28+00:00",
+ "updatedAt": "2026-12-31T19:53+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -34,7 +34,7 @@
   {
    "name": "Google News · Israeli startups",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "name": "Google News · Cyber funding",
@@ -185,17 +185,6 @@
     "ai"
    ],
    "published": "2026-12-24T22:08+00:00"
-  },
-  {
-   "title": "Tenable in advanced talks to acquire 18-month-old cyber startup Novee for $400 million",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xWGFxMWNacVhMb1ByUjdaNjRPbV96bnhXcmJ6UDNIN1d4bEktU2V1cVJpMGRkOUNsREthZWtEVDJHWlRFRF84dVhYX0ZTU0dheTFyOVhiNWl1UDRmVkUwcUJ5Y2dnTkE?oc=5",
-   "source": "CTech by Calcalist",
-   "region": "il",
-   "tags": [
-    "exit",
-    "cyber"
-   ],
-   "published": "2026-12-24T07:06+00:00"
   },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
