@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T19:53+00:00",
+ "updatedAt": "2027-01-01T06:59+00:00",
  "sources": [
   {
    "name": "Geektime",
@@ -14,7 +14,7 @@
   {
    "name": "TechCrunch Venture",
    "ok": true,
-   "items": 11
+   "items": 10
   },
   {
    "name": "TechCrunch Security",
@@ -43,6 +43,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Israeli Tech in 2027: Buy, Not Just Be Bought",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3FYa2FXVkpEUllRcHk0cUdwYTZ6STVCZG9VOXFIWXh5dUFvRlM5eG1tT2xCLTU2YzAxQ183MGl1b2cyTmUyVHNJU3pEa3plLWRXbFJBVFZQNy1YSU9aeGMwb21mTmtvd1d0YVZaWF9xQmw2YTZiS2VjaGRWZDdoekx3?oc=5",
+   "source": "The Times of Israel",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2026-12-31T20:29+00:00"
+  },
   {
    "title": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM3J2d3RHbkFKekt2and0Wmw2cTgwLWhZOTdpVnBRdEw3SDF0Nk9xajhxU2phVHhsS2QwaHZVZ1dKTzZlczRXUmR6Qjl0RklkR1BKdDEtUHRkR0hHa0xSNU9NZjFNRG1aVjl3M1ZUc3BMbXo2Sm5EZ2JxRG01VGdMVlp6SDdpWGJOSTB4NUNHVVNSWFdZ?oc=5",
@@ -174,17 +184,6 @@
     "exit"
    ],
    "published": "2026-12-27T12:26+00:00"
-  },
-  {
-   "title": "amazon acquires Israeli AI startup Decart for billions",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXFFTzNTUE1iOVVXNW1sSHZWVkVKWmdEbWplOWVOWjhQMWlQRHAwQmRuazNiRHQxRzBCVnNSSGs4bTZGRkM4cm9zUlRNdW8xMzhZU3BzNzA0SlJPaDNDUHVSSGhxNVE5bkRKUXBtZWt1c2xfdkdGcHFPZHFXbEJxR0dGN0txSnUwdnB5NnhxRQ?oc=5",
-   "source": "Startup Fortune",
-   "region": "il",
-   "tags": [
-    "exit",
-    "ai"
-   ],
-   "published": "2026-12-24T22:08+00:00"
   },
   {
    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -338,14 +337,6 @@
     "funding"
    ],
    "published": "2026-12-16T00:30+00:00"
-  },
-  {
-   "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
-   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-   "source": "TechCrunch Venture",
-   "region": "global",
-   "tags": [],
-   "published": "2026-12-10T22:56+00:00"
   }
  ]
 }
