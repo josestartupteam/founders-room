@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-01T06:59+00:00",
+ "updatedAt": "2027-01-01T19:54+00:00",
  "sources": [
   {
    "name": "Geektime",
    "ok": true,
-   "items": 3
+   "items": 4
   },
   {
    "name": "Crunchbase News",
@@ -43,6 +43,16 @@
   }
  ],
  "items": [
+  {
+   "title": "אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין",
+   "url": "https://www.geektime.co.il/top-startups-israeli-high-tech-stories-of-2026/",
+   "source": "Geektime",
+   "region": "il",
+   "tags": [
+    "exit"
+   ],
+   "published": "2027-01-01T12:31+00:00"
+  },
   {
    "title": "Israeli Tech in 2027: Buy, Not Just Be Bought",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV3FYa2FXVkpEUllRcHk0cUdwYTZ6STVCZG9VOXFIWXh5dUFvRlM5eG1tT2xCLTU2YzAxQ183MGl1b2cyTmUyVHNJU3pEa3plLWRXbFJBVFZQNy1YSU9aeGMwb21mTmtvd1d0YVZaWF9xQmw2YTZiS2VjaGRWZDdoekx3?oc=5",
